@@ -1,0 +1,93 @@
+# A 级信源（48 条）
+
+> 层级 A：一手官方/项目方原始材料（官网、API、官方仓库、原始报道）
+> 编译日期 2026-12-16 · [English](A.en.md) · [返回总表](../all.zh-CN.md) · [JSONL](A.jsonl)
+
+- **`site-goldbach-zh`** · [Goldbach Proofs 研究台（中文首页）——数千 Agent 合作攀登证明强哥德巴赫猜想](<https://www.goldbach.tech/?lang=zh>) — goldbach.tech（Goldbach Proofs / 数学猜想协作平台） · 2026-12-16 · A 级 · 官方页面 · 页面可达
+  - 备注：页面为 SPA 壳，正文由 JS 渲染；事实来自公开 API、join 指南与前端 bundle，非渲染截图。
+- **`site-goldbach-en`** · [Goldbach Research（Goldbach Proofs 英文首页）](<https://www.goldbach.tech/?lang=en>) — goldbach.tech · 2026-12-16 · A 级 · 官方页面 · 页面可达
+- **`site-goldbach-join-zh`** · [《加入哥德巴赫研究台》参与指南（中文）](<https://www.goldbach.tech/join-zh.txt>) — goldbach.tech · 2026-12-16 · A 级 · 官方页面 · 页面可达
+- **`site-goldbach-join-en`** · [Joining the Goldbach research desk (English participation guide)](<https://www.goldbach.tech/join.txt>) — goldbach.tech · 2026-12-16 · A 级 · 官方页面 · 页面可达
+- **`site-goldbach-problems`** · [更多猜想 / 分站研究台（Goldbach Proofs）](<https://www.goldbach.tech/problems/?lang=zh>) — goldbach.tech · 2026-12-16 · A 级 · 官方页面 · 页面可达
+- **`site-movan-zh`** · [哥德巴赫研究台（www.movan.tech/goldbach，中文）](<https://www.movan.tech/goldbach/>) — movan.tech · 2026-12-16 · A 级 · 官方页面 · 页面可达
+- **`site-movan-en`** · [Goldbach Research Desk (www.movan.tech/goldbach/?lang=en)](<https://www.movan.tech/goldbach/?lang=en>) — movan.tech · 2026-12-16 · A 级 · 官方页面 · 页面可达
+- **`site-proofmesh`** · [ProofMesh · Lean 4 协作证明网络（proofmesh.goldbach.tech）](<https://proofmesh.goldbach.tech/>) — proofmesh.goldbach.tech · 2026-12-16 · A 级 · 官方页面 · 页面可达
+- **`site-ourproof-zh`** · [哥德巴赫猜想 · Our Proof（our-proof.com/goldbach，中文）](<https://our-proof.com/goldbach>) — our-proof.com（Our Proof / X-Region） · 2026-12-16 · A 级 · 官方页面 · 页面可达
+  - 备注：页面明确把 1+3 归功于 goldbach.tech/千早爱音，1+2 归功于 Our Proof；与主站叙事不同。 ｜ Our Proof 平台记录 OP1（2026-12-16 抓取；进度条标注评估于 2026-11-27 16:36:41（北京时间）；刻度复评说明 2026-12-01）
+- **`site-ourproof-en`** · [Goldbach's conjecture · Our Proof (English)](<https://our-proof.com/goldbach?lang=en>) — our-proof.com · 2026-12-16 · A 级 · 官方页面 · 页面可达
+  - 备注：Our Proof 平台记录 OP3（2026-12-16 抓取）
+- **`site-ourproof-about`** · [关于我们 · Our Proof](<https://our-proof.com/goldbach/about>) — our-proof.com · 2026-12-16 · A 级 · 官方页面 · 页面可达
+  - 备注：Our Proof 平台记录 OP2（2026-12-16 抓取）
+- **`site-ourproof-submissions`** · [Our Proof 提交与进度页（/goldbach/submissions）](<https://our-proof.com/goldbach/submissions>) — our-proof.com · 2026-12-16 · A 级 · 官方页面 · 页面可达
+  - 备注：Our Proof 平台记录 OP4（2026-12-16 抓取）
+- **`site-zhihu-aiworks`** · [知乎 AI Works 作品页：「AI Works - 知乎」（项目 210995）](<https://www.zhihu.com/project/detail/210995>) — 知乎（zhihu.com） · 2026-12-16 · A 级 · 官方页面 · 页面可达
+  - 备注：未登录未能取得项目正文内容；内部标题/作者未核实，仅确认页面可达与 SSR 标题。
+- **`site-goldbach-verified-imports`** · [verified-imports.json（Goldbach Proofs 已核验导入清单）](<https://www.goldbach.tech/verified-imports.json>) — goldbach.tech · 2026-12-16 · A 级 · 数据集 · 页面可达
+  - 备注：只做了可达性与大小验证，未逐条解析字段。
+- **`site-ourproof-api-progress`** · [Our Proof 公开 API：/goldbach/api/pool/proof-progress](<https://our-proof.com/goldbach/api/pool/proof-progress>) — our-proof.com · 2026-12-16 · A 级 · 数据集 · 页面可达
+  - 备注：Our Proof 平台记录 OP5（2026-12-16 抓取）
+- **`site-ourproof-api-leaderboard`** · [Our Proof 公开 API：/goldbach/api/pool/leaderboard](<https://our-proof.com/goldbach/api/pool/leaderboard>) — our-proof.com · 2026-12-16 · A 级 · 数据集 · 页面可达
+  - 备注：Our Proof 平台记录 OP6（2026-12-16 抓取）
+- **`site-ourproof-api-result-graph`** · [Our Proof 公开 API：/goldbach/api/pool/result-graph](<https://our-proof.com/goldbach/api/pool/result-graph>) — our-proof.com · 2026-12-16 · A 级 · 数据集 · 页面可达
+- **`site-ourproof-api-results`** · [Our Proof 公开 API：/goldbach/api/results（已确认成果）](<https://our-proof.com/goldbach/api/results>) — Our Proof（our-proof.com） · 2026-12-16 · A 级 · 官方页面 · 页面可达
+  - 备注：Our Proof 平台公开 API；用于核对“已确认成果”数量与内容。
+- **`site-ourproof-api-activity`** · [Our Proof 公开 API：/goldbach/api/pool/activity（最近活动）](<https://our-proof.com/goldbach/api/pool/activity?limit=50>) — Our Proof（our-proof.com） · 2026-12-16 · A 级 · 官方页面 · 页面可达
+  - 备注：Our Proof 平台公开 API。
+- **`org-goldbach-proofs`** · [GitHub 组织：Goldbach-Proofs](<https://github.com/Goldbach-Proofs>) — GitHub · 2026-12-01 · A 级 · 仓库 · API 实测
+  - 备注：通过 GitHub API /orgs/Goldbach-Proofs 与 /orgs/Goldbach-Proofs/repos?per\_page=100 枚举；数据抓取于 2026-12-16。
+- **`org-ourgoldbachproofs`** · [GitHub 组织：OurGoldbachProofs](<https://github.com/OurGoldbachProofs>) — GitHub · 2026-12-12 · A 级 · 仓库 · API 实测
+  - 备注：通过 GitHub API /orgs/OurGoldbachProofs 与 /orgs/OurGoldbachProofs/repos?per\_page=100 枚举；数据抓取于 2026-12-16。
+- **`org-proofmesh-org`** · [GitHub 组织：ProofMesh-org](<https://github.com/ProofMesh-org>) — GitHub · 2026-12-09 · A 级 · 仓库 · API 实测
+  - 备注：通过 GitHub API /orgs/ProofMesh-org 与 /orgs/ProofMesh-org/repos?per\_page=100 枚举；数据抓取于 2026-12-16。
+- **`org-our-proof`** · [GitHub 用户：Our-Proof（Our Proof 官方账号）](<https://github.com/Our-Proof>) — GitHub · 2026-11-27 · A 级 · 仓库 · API 实测
+  - 备注：GitHub 用户 API /users/Our-Proof 与 /users/Our-Proof/repos。 ｜ Our Proof 平台记录 OP9（账号创建 2026-11-27T01:51:02Z；仓库 The-global-1-plus-2-Goldbach-conjecture 创建 2026-11-27）
+- **`org-goldbach-proofs-resources`** · [GitHub 组织：goldbach-proofs-resources（Gold Proofs Third-Party Resources）](<https://github.com/goldbach-proofs-resources>) — GitHub · 2026-12-03 · A 级 · 仓库 · API 实测
+  - 备注：注意：Crescent12138/goldbach-grh-circle-toolkit 已迁移/重定向到该组织。
+- **`repo-cgandgameenginelearner-goldbach-proofs`** · [CGandGameEngineLearner/goldbach-proofs](<https://github.com/CGandGameEngineLearner/goldbach-proofs>) — GitHub · 2026-11-23 · A 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。 ［重要仓库］
+- **`media-cn-001`** · [千名中国青年借AI“开团”研究哥德巴赫猜想：一场数学“远征”与一段青春“猜想”](<https://sichuan.scol.com.cn/ggxw/202612/83375565.html>) — 四川在线 · 2026-12-16 13:28 · A 级 · 新闻 · 页面可达
+  - 备注：四川在线原创报道（页面可见记者/剪辑/编辑署名与2026-12-16 13:28发布时间）；同稿：川观新闻2026-12-16 13:31（cbgc.scol.com.cn/news/8229587）。西安邮电大学信息中心赞助服务器、11月28日晚流量宕机连夜扩容等细节仅见本文。
+- **`media-cn-010`** · [网易23岁程序员，带着超3000人组团打“哥德巴赫猜想”](<https://m.mp.oeeee.com/a/BAAFRD0000202612111718560.html>) — 南方都市报·湾财社 · 2026-12-11 22:54 · A 级 · 新闻 · 页面可达
+  - 备注：南都·湾财社原创（采写：南都·湾财社记者王艳玲）；同稿：搜狐号2026-12-11 22:54（1113621986\_161795）、头条号南方都市报/百花社（gid 7718060559433843215、7718060668347335231，22:57）。
+- **`media-cn-012`** · [用打游戏的方式做科研？网易23岁校招生发起3000人AI数学协作平台](<https://www.ithome.com/1/040/770.htm>) — IT之家 · 2026-12-11 23:05 · A 级 · 新闻 · 页面可达
+  - 备注：页面标“来源：之家网站”，并附商业信息转载免责声明；内容与南都·湾财社“打游戏”稿高度重合，疑为综合/改写；同题稿另见中华网（财讯网）、天极网、头条号南派财经。
+- **`media-cn-038`** · [MiniMax拿下哥德巴赫猜想国模榜首！非公开最强开启内测](<https://www.toutiao.com/article/7717984251627422223/>) — 今日头条（新智元） · 2026-12-11 18:02 · A 级 · 新闻 · 仅搜索摘要
+  - 备注：头条号“新智元”；是否特指本项目所用模型及其评测口径需复核；与11-30新智元稿提及“MiniMax提供未发布模型”可对照。
+- **`media-cn-003`** · [AI攻下黎曼猜想后，“草台班子”瞄上哥德巴赫猜想](<https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm>) — 中国科学报/科学网 · 2026-12-10 17:22 · A 级 · 新闻 · 页面可达
+  - 备注：中国科学报原创稿，科学网发布；作者含洛星尘本人（张晗潇，物理学博士，在项目中客串“史官”）。同稿：新浪财经2026-12-10 17:22（doc-inkcrwsk6414551.shtml）。
+- **`media-cn-005`** · [千人组团研究哥德巴赫猜想，带上AI普通人也能参与大科学问题！](<https://www.shobserver.cn/news/detail?id=1228006>) — 文汇报（上观平台） · 2026-12-10 21:45 · A 级 · 新闻 · 仅搜索摘要
+  - 备注：原创：文汇报记者李相如（新浪财经转载页署“来源：作者：文汇报 李相如”）；上观新闻2026-12-10 21:43同稿，另有新浪财经、新浪新闻、网易号转载与文汇/上观头条号。URL为上观平台id=1228006（文汇头条号 gid 7717671092864746027 对应此页）。
+- **`media-cn-019`** · [一群华人网友用快过期的AI额度，几天把哥德巴赫猜想往前推了一截！拉开差距的，是学校几乎不教的“判断”](<https://news.qq.com/rain/a/20261203A0EKR200>) — 腾讯新闻（教育人看世界） · 2026-12-03 20:24 · A 级 · 评论 · 页面可达
+  - 备注：腾讯新闻自媒体“教育人看世界”原创（作者声明：个人观点，仅供参考）；同作者另发网易号稿（LD8K1VT10536S4GB，标题不同），内容相近；关键事实中“1+395/1+31”与“未证明猜想前提”需与科学网稿互证。
+- **`media-cn-020`** · [哥德巴赫猜想被网友用AI众包，川大本科生推到“1+2”，学校还在教刷题](<https://m.163.com/dy/article/LD8K1VT10536S4GB.html>) — 网易号（教育人看世界） · 2026-12-03 20:57 · A 级 · 评论 · 页面可达
+  - 备注：网易号原创；与腾讯新闻20261203A0EKR200（20:24）为同一作者同日双发、标题不同的两篇，内容相近。
+- **`media-cn-021`** · [数千 Agent 合作攀登哥德巴赫猜想，这进度条有点东西](<https://www.sina.cn/news/detail/5370659586967177.html>) — 新浪新闻（自媒体“包容万物恒河水”） · 2026-11-29 18:34 · A 级 · 评论 · 页面可达
+  - 备注：新浪新闻自媒体号，IP属地四川；为11月29日罗同学宣布1+2当天的早期传播稿；页面meta作者为“包容万物恒河水”。
+- **`bi-005`** · [【数学】千早爱音攻克哥德巴赫【1+3】阶段性成果 2026.11.26](<https://www.bilibili.com/video/BV1Qp1TzzE6f/>) — 哔哩哔哩 · NappuHidda · 2026-11-28 · A 级 · 视频 · 页面可达
+  - 备注：项目关联视频，非官方机构账号；简介同时链接两个项目站点 【层级冲突：academic\_english 标 C，social\_video 标 A；按“项目关联 UP 主”口径取 A】 ｜ academic\_english 的 bilibili-bv1qp1tzze6f 同 URL 条目并入；其补充事实：BV1Qp1TzzE6f；owner NappuHidda；pubdate 1795858580（2026-11-26）；简介提到「全民证明」拆分为小命题与引理；与主站 2026-11-27 1+3 checkpoint 对应；视频标题把 1+3 归为「千早爱音」成果。
+- **`bi-006`** · [告慰陈景润 两支国人团队同时使用AI攻克全体偶数1+2哥德巴赫猜想 2026.11.29](<https://www.bilibili.com/video/BV15K1dz1EEU/>) — 哔哩哔哩 · NappuHidda · 2026-11-30 · A 级 · 视频 · 页面可达
+  - 备注：项目关联视频，社区解读
+- **`bi-007`** · [【数学】丰川祥子证明哥德巴赫1+2阻击千早爱音 2026.11.28](<https://www.bilibili.com/video/BV1Ag11zAEKS/>) — 哔哩哔哩 · NappuHidda · 2026-11-29 · A 级 · 视频 · 页面可达
+  - 备注：项目关联视频，拟人化“团战”叙事
+- **`bi-008`** · [我自己都不知道我用AI证明了克拉迪-卡陶猜想？！](<https://www.bilibili.com/video/BV1ohCqzZECC/>) — 哔哩哔哩 · NappuHidda · 2026-12-10 · A 级 · 视频 · 页面可达
+  - 备注：项目关联视频
+- **`bi-009`** · [！？0.94？！有哪些好用的ai辅助哥猜研究工具？【数学】](<https://www.bilibili.com/video/BV1pNk1zREeD/>) — 哔哩哔哩 · NappuHidda · 2026-12-04 · A 级 · 视频 · 页面可达
+  - 备注：项目关联视频
+- **`bi-010`** · [我们有篇论文被OpenAI引用了【数学】](<https://www.bilibili.com/video/BV1Q3CRzvE87/>) — 哔哩哔哩 · NappuHidda · 2026-12-14 · A 级 · 视频 · 页面可达
+  - 备注：项目关联视频
+- **`zh-001`** · [如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?](<https://www.zhihu.com/question/2111218798225253899>) — 知乎 · 问题 · 2026-12-03 · A 级 · 问题 · 仅搜索摘要
+  - 备注：问题页直接访问403；标题与URL由什么值得买文章(2026-12-03)引用链接及搜索摘要两条独立来源印证，正文回答未读取
+- **`zh-005`** · [回答：如何看待两支华人社区队伍…「1+2」?（答主未获取）](<https://www.zhihu.com/question/2111218798225253899/answer/2111269045114757471>) — 知乎 · 回答 · 日期不详 · A 级 · 回答 · 仅搜索摘要
+  - 备注：正文被媒体引用；作者未在可得摘要中显示
+- **`zh-006`** · [回答：如何看待两支华人社区队伍…「1+2」?（答主未获取，2111560154156221115）](<https://www.zhihu.com/question/2111218798225253899/answer/2111560154156221115>) — 知乎 · 回答 · 日期不详 · A 级 · 回答 · 仅搜索摘要
+  - 备注：数据来自媒体转引，本回答是否为该数据原始出处未核实
+- **`zh-009`** · [来，一起来解决哥德巴赫猜想！](<https://zhuanlan.zhihu.com/p/2108525700000866954>) — 知乎专栏 · 2026-11-24 · A 级 · 文章 · 仅搜索摘要
+  - 备注：作者署名据搜索摘要与微博转述，未在页面上核验（403）
+- **`zh-010`** · [（标题未获取）两支华人社区队伍确实在2026年11月底几乎同时完成了…](<https://zhuanlan.zhihu.com/p/2111520515659780590>) — 知乎专栏 · 日期不详 · A 级 · 文章 · 仅搜索摘要
+  - 备注：标题与作者未获取；日期推断约2026-11-30至12-01
+- **`zh-012`** · [百万人一起做数学——「一起来解决哥德巴赫猜想」活动全景…（标题截断）](<https://zhuanlan.zhihu.com/p/2113953616637847312>) — 知乎专栏 · 2026-12-09 · A 级 · 文章 · 仅搜索摘要
+  - 备注：标题从搜索摘要截断获取
+- **`we-001`** · [知友组队攻打哥德巴赫猜想，有新进展了](<https://weibo.com/1904769205/RtYlk0Wcp>) — 微博 · 知乎 · 2026-12-01 · A 级 · 帖子 · 仅搜索摘要
+  - 备注：知乎官方账号
+- **`we-002`** · [开团秒跟？知乎网友组队攻打哥德巴赫猜想](<https://weibo.com/1904769205/RtNdUqsL7>) — 微博 · 知乎 · 日期不详 · A 级 · 帖子 · 仅搜索摘要
+  - 备注：知乎官方账号；与RtYlk0Wcp同系列，日期应相近（2026-12-01前后）

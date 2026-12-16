@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this source registry, please cite it as below and keep the CC BY 4.0 attribution."
+type: dataset
+title: "Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry"
+abstract: "A bilingual, AI-friendly source index for the Goldbach-conjecture AI-crowdsourcing project (Goldbach Proofs / goldbach.tech and Our Proof / our-proof.com): 329 listed sources plus 10 unverified candidate leads, with stable IDs, original titles and URLs, outlets, dates, types, tiers, verification methods, and verification notes. Metadata only; no article bodies, abstracts, or analysis."
+authors:
+  - name: "yukitakasama"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: "CC-BY-4.0"
+url: "https://github.com/yukitakasama/goldbach-sources"
+repository-code: "https://github.com/yukitakasama/goldbach-sources"
+keywords:
+  - Goldbach conjecture
+  - AI crowdsourcing
+  - source registry
+  - provenance
+  - Our Proof
+  - Goldbach Proofs
+  - Lean 4
+  - Zenodo
+  - arXiv

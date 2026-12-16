@@ -1,0 +1,93 @@
+# Tier A sources (48 entries)
+
+> Tier A: primary official or project-originated material (official sites, APIs, official repositories, original reporting).
+> Compiled 2026-12-16 · [中文](A.zh-CN.md) · [Back to all sources](../all.en.md) · [JSONL](A.jsonl)
+
+- **`site-goldbach-zh`** · [Goldbach Proofs Research Desk (Chinese homepage) — Thousands of Agents Collaborate to Climb Toward a Proof of the Strong Goldbach Conjecture](<https://www.goldbach.tech/?lang=zh>) — goldbach.tech (Goldbach Proofs / Math Conjecture Collaboration Platform) · 2026-12-16 · tier A · official page · page fetched
+  - Note: The page is an SPA shell; body content is rendered by JS. Facts come from the public API, the join guide, and the frontend bundle, not from rendered screenshots.
+- **`site-goldbach-en`** · [Goldbach Research (Goldbach Proofs English homepage)](<https://www.goldbach.tech/?lang=en>) — goldbach.tech · 2026-12-16 · tier A · official page · page fetched
+- **`site-goldbach-join-zh`** · [Participation Guide for “Join the Goldbach Research Desk” (Chinese)](<https://www.goldbach.tech/join-zh.txt>) — goldbach.tech · 2026-12-16 · tier A · official page · page fetched
+- **`site-goldbach-join-en`** · [Joining the Goldbach research desk (English participation guide)](<https://www.goldbach.tech/join.txt>) — goldbach.tech · 2026-12-16 · tier A · official page · page fetched
+- **`site-goldbach-problems`** · [More Conjectures / Subsite Research Desks (Goldbach Proofs)](<https://www.goldbach.tech/problems/?lang=zh>) — goldbach.tech · 2026-12-16 · tier A · official page · page fetched
+- **`site-movan-zh`** · [Goldbach Research Desk (www.movan.tech/goldbach, Chinese)](<https://www.movan.tech/goldbach/>) — movan.tech · 2026-12-16 · tier A · official page · page fetched
+- **`site-movan-en`** · [Goldbach Research Desk (www.movan.tech/goldbach/?lang=en)](<https://www.movan.tech/goldbach/?lang=en>) — movan.tech · 2026-12-16 · tier A · official page · page fetched
+- **`site-proofmesh`** · [ProofMesh · Lean 4 Collaborative Proof Network (proofmesh.goldbach.tech)](<https://proofmesh.goldbach.tech/>) — proofmesh.goldbach.tech · 2026-12-16 · tier A · official page · page fetched
+- **`site-ourproof-zh`** · [Goldbach Conjecture · Our Proof (our-proof.com/goldbach, Chinese)](<https://our-proof.com/goldbach>) — our-proof.com（Our Proof / X-Region） · 2026-12-16 · tier A · official page · page fetched
+  - Note: The page explicitly credits 1+3 to goldbach.tech / Chihaya Anon (千早爱音) and 1+2 to Our Proof; this differs from the main site's narrative. | Our Proof platform record OP1 (fetched 2026-12-16; progress bar marked evaluated at 2026-11-27 16:36:41 (Beijing time); scale re-evaluation note 2026-12-01).
+- **`site-ourproof-en`** · [Goldbach's conjecture · Our Proof (English)](<https://our-proof.com/goldbach?lang=en>) — our-proof.com · 2026-12-16 · tier A · official page · page fetched
+  - Note: Our Proof platform record OP3 (fetched 2026-12-16).
+- **`site-ourproof-about`** · [About Us · Our Proof](<https://our-proof.com/goldbach/about>) — our-proof.com · 2026-12-16 · tier A · official page · page fetched
+  - Note: Our Proof platform record OP2 (fetched 2026-12-16).
+- **`site-ourproof-submissions`** · [Our Proof Submissions and Progress Page (/goldbach/submissions)](<https://our-proof.com/goldbach/submissions>) — our-proof.com · 2026-12-16 · tier A · official page · page fetched
+  - Note: Our Proof platform record OP4 (fetched 2026-12-16).
+- **`site-zhihu-aiworks`** · [Zhihu AI Works Project Page: “AI Works - Zhihu” (Project 210995)](<https://www.zhihu.com/project/detail/210995>) — Zhihu (zhihu.com) · 2026-12-16 · tier A · official page · page fetched
+  - Note: Could not retrieve the project body content without logging in; internal title/author unverified; only page reachability and the SSR title were confirmed.
+- **`site-goldbach-verified-imports`** · [verified-imports.json (Goldbach Proofs Verified Imports List)](<https://www.goldbach.tech/verified-imports.json>) — goldbach.tech · 2026-12-16 · tier A · dataset · page fetched
+  - Note: Only reachability and size were checked; fields were not parsed one by one.
+- **`site-ourproof-api-progress`** · [Our Proof Public API: /goldbach/api/pool/proof-progress](<https://our-proof.com/goldbach/api/pool/proof-progress>) — our-proof.com · 2026-12-16 · tier A · dataset · page fetched
+  - Note: Our Proof platform record OP5 (fetched 2026-12-16).
+- **`site-ourproof-api-leaderboard`** · [Our Proof Public API: /goldbach/api/pool/leaderboard](<https://our-proof.com/goldbach/api/pool/leaderboard>) — our-proof.com · 2026-12-16 · tier A · dataset · page fetched
+  - Note: Our Proof platform record OP6 (fetched 2026-12-16).
+- **`site-ourproof-api-result-graph`** · [Our Proof Public API: /goldbach/api/pool/result-graph](<https://our-proof.com/goldbach/api/pool/result-graph>) — our-proof.com · 2026-12-16 · tier A · dataset · page fetched
+- **`site-ourproof-api-results`** · [Our Proof Public API: /goldbach/api/results (Confirmed Results)](<https://our-proof.com/goldbach/api/results>) — Our Proof（our-proof.com） · 2026-12-16 · tier A · official page · page fetched
+  - Note: Our Proof platform public API; used to check the number and content of 'confirmed results'.
+- **`site-ourproof-api-activity`** · [Our Proof Public API: /goldbach/api/pool/activity (Recent Activity)](<https://our-proof.com/goldbach/api/pool/activity?limit=50>) — Our Proof（our-proof.com） · 2026-12-16 · tier A · official page · page fetched
+  - Note: Our Proof platform public API.
+- **`org-goldbach-proofs`** · [GitHub Organization: Goldbach-Proofs](<https://github.com/Goldbach-Proofs>) — GitHub · 2026-12-01 · tier A · repository · verified via API
+  - Note: Enumerated via GitHub API /orgs/Goldbach-Proofs and /orgs/Goldbach-Proofs/repos?per\_page=100; data fetched 2026-12-16.
+- **`org-ourgoldbachproofs`** · [GitHub Organization: OurGoldbachProofs](<https://github.com/OurGoldbachProofs>) — GitHub · 2026-12-12 · tier A · repository · verified via API
+  - Note: Enumerated via GitHub API /orgs/OurGoldbachProofs and /orgs/OurGoldbachProofs/repos?per\_page=100; data fetched 2026-12-16.
+- **`org-proofmesh-org`** · [GitHub Organization: ProofMesh-org](<https://github.com/ProofMesh-org>) — GitHub · 2026-12-09 · tier A · repository · verified via API
+  - Note: Enumerated via GitHub API /orgs/ProofMesh-org and /orgs/ProofMesh-org/repos?per\_page=100; data fetched 2026-12-16.
+- **`org-our-proof`** · [GitHub User: Our-Proof (Our Proof Official Account)](<https://github.com/Our-Proof>) — GitHub · 2026-11-27 · tier A · repository · verified via API
+  - Note: GitHub user API /users/Our-Proof and /users/Our-Proof/repos. | Our Proof platform record OP9 (account created 2026-11-27T01:51:02Z; repo The-global-1-plus-2-Goldbach-conjecture created 2026-11-27).
+- **`org-goldbach-proofs-resources`** · [GitHub Organization: goldbach-proofs-resources (Gold Proofs Third-Party Resources)](<https://github.com/goldbach-proofs-resources>) — GitHub · 2026-12-03 · tier A · repository · verified via API
+  - Note: Note: Crescent12138/goldbach-grh-circle-toolkit has been migrated/redirected to this organization.
+- **`repo-cgandgameenginelearner-goldbach-proofs`** · [CGandGameEngineLearner/goldbach-proofs](<https://github.com/CGandGameEngineLearner/goldbach-proofs>) — GitHub · 2026-11-23 · tier A · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep. \[Key repo\]
+- **`media-cn-001`** · [A Thousand Young Chinese Form AI “Raids” to Study the Goldbach Conjecture: A Mathematical “Expedition” and a Youthful “Conjecture”](<https://sichuan.scol.com.cn/ggxw/202612/83375565.html>) — Sichuan Online · 2026-12-16 13:28 · tier A · news · page fetched
+  - Note: Sichuan Online original report (the page shows reporter/video editor/editor credits and a 2026-12-16 13:28 publish time); same article: Chuanguan News 2026-12-16 13:31 (cbgc.scol.com.cn/news/8229587). Details such as the Information Center of Xi'an University of Posts and Telecommunications sponsoring the servers, and the Nov 28 evening traffic outage with overnight capacity expansion, appear only in this article.
+- **`media-cn-010`** · [NetEase 23-Year-Old Programmer Leads 3,000+ People in a Team “Raid” on the Goldbach Conjecture](<https://m.mp.oeeee.com/a/BAAFRD0000202612111718560.html>) — Nanfang Metropolis Daily · Bay Finance · 2026-12-11 22:54 · tier A · news · page fetched
+  - Note: Southern Metropolis Daily · Wancai Society original (reported by Southern Metropolis Daily · Wancai Society reporter Wang Yanling (王艳玲)); same article: Sohu account 2026-12-11 22:54 (1113621986\_161795), Toutiao accounts Southern Metropolis Daily / Baihua Society (gid 7718060559433843215, 7718060668347335231, 22:57).
+- **`media-cn-012`** · [Doing Research Like Gaming? NetEase 23-Year-Old Campus Recruit Launches a 3,000-Person AI Math Collaboration Platform](<https://www.ithome.com/1/040/770.htm>) — ITHome · 2026-12-11 23:05 · tier A · news · page fetched
+  - Note: The page says 'Source: Zhijia website' and attaches a commercial-information reposting disclaimer; content highly overlaps Southern Metropolis Daily · Wancai Society's 'gaming' article, suspected compilation/rewrite; same-title pieces also at China.com (Caixun), Yesky, and Toutiao account Nanpai Finance.
+- **`media-cn-038`** · [MiniMax Tops the Domestic-Model Leaderboard for the Goldbach Conjecture! Its Strongest Unreleased Model Opens Internal Beta](<https://www.toutiao.com/article/7717984251627422223/>) — Toutiao (AI Era / XinZhiYuan) · 2026-12-11 18:02 · tier A · news · search snippet only
+  - Note: Toutiao account 'Xinzhiyuan' (新智元); whether it specifically refers to the model used by this project and its evaluation criteria needs review; can be compared with the 11-30 Xinzhiyuan article mentioning 'MiniMax provided an unreleased model'.
+- **`media-cn-003`** · [After AI Conquers the Riemann Hypothesis, a “Ramshackle Crew” Sets Its Sights on the Goldbach Conjecture](<https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm>) — China Science Daily / ScienceNet · 2026-12-10 17:22 · tier A · news · page fetched
+  - Note: China Science Daily original, published by ScienceNet; authors include Luo Xingchen (洛星尘) himself (Zhang Hanxiao (张晗潇), PhD in physics, who plays a cameo 'historian' role in the project). Same article: Sina Finance 2026-12-10 17:22 (doc-inkcrwsk6414551.shtml).
+- **`media-cn-005`** · [A Thousand People Team Up to Study the Goldbach Conjecture—with AI, Ordinary People Can Join a Big Science Question Too!](<https://www.shobserver.cn/news/detail?id=1228006>) — Wenhui Daily (Shanghai Observer platform) · 2026-12-10 21:45 · tier A · news · search snippet only
+  - Note: Original: Wen Wei Po reporter Li Xiangru (李相如) (the Sina Finance repost page credits 'Source: Author: Wen Wei Po, Li Xiangru'); Shangguan News 2026-12-10 21:43 same article, plus Sina Finance, Sina News, NetEase account reposts and Wen Wei Po/Shangguan Toutiao accounts. URL is Shangguan platform id=1228006 (Wen Wei Po Toutiao account gid 7717671092864746027 corresponds to this page).
+- **`media-cn-019`** · [A Group of Chinese Netizens Used Soon-to-Expire AI Credits to Push the Goldbach Conjecture Forward in Days! The Gap Came from “Judgment,” Which Schools Rarely Teach](<https://news.qq.com/rain/a/20261203A0EKR200>) — Tencent News (Educators Look at the World) · 2026-12-03 20:24 · tier A · commentary · page fetched
+  - Note: Tencent News self-media 'Jiaoyuren Kan Shijie' (教育人看世界) original (author's statement: personal views, for reference only); the same author also published a NetEase account piece (LD8K1VT10536S4GB, different title) with similar content; key facts '1+395/1+31' and 'the conjecture's premise is unproven' need cross-checking against the ScienceNet article.
+- **`media-cn-020`** · [Goldbach Conjecture Crowdsourced by Netizens with AI; Sichuan University Undergraduates Push It to “1+2” While Schools Still Teach Test Drills](<https://m.163.com/dy/article/LD8K1VT10536S4GB.html>) — NetEase account (Educators Look at the World) · 2026-12-03 20:57 · tier A · commentary · page fetched
+  - Note: NetEase account original; with Tencent News 20261203A0EKR200 (20:24), two same-author, same-day pieces with different titles; content similar.
+- **`media-cn-021`** · [Thousands of Agents Collaborate to Climb the Goldbach Conjecture—This Progress Bar Has Something to It](<https://www.sina.cn/news/detail/5370659586967177.html>) — Sina News (self-media “Bao Rong Wan Wu Heng He Shui”) · 2026-11-29 18:34 · tier A · commentary · page fetched
+  - Note: Sina News self-media account, IP location Sichuan; an early propagation piece from Nov 29, the day student Luo announced 1+2; page meta author is 'Baorong Wanwu Henghe Shui' (包容万物恒河水).
+- **`bi-005`** · [\[Mathematics\] Chihaya Anon (千早爱音) Conquers Goldbach \[1+3\]: Interim Results, 2026.11.26](<https://www.bilibili.com/video/BV1Qp1TzzE6f/>) — Bilibili · NappuHidda · 2026-11-28 · tier A · video · page fetched
+  - Note: Project-related video, not an official institutional account; the description links both project sites. \[Tier conflict: academic\_english marked C, social\_video marked A; A adopted under the 'project-related uploader' criterion\] | Same-URL entry bilibili-bv1qp1tzze6f from academic\_english merged in; its additional facts: BV1Qp1TzzE6f; owner NappuHidda; pubdate 1795858580 (2026-11-26); description mentions 'prove for all' split into small propositions and lemmas; corresponds to the main site's 2026-11-27 1+3 checkpoint; the video title attributes 1+3 to 'Chihaya Anon (千早爱音)'.
+- **`bi-006`** · [In Tribute to Chen Jingrun: Two Chinese Teams Simultaneously Use AI to Conquer the Goldbach Conjecture’s 1+2 for All Even Numbers, 2026.11.29](<https://www.bilibili.com/video/BV15K1dz1EEU/>) — Bilibili · NappuHidda · 2026-11-30 · tier A · video · page fetched
+  - Note: Project-related video; community interpretation.
+- **`bi-007`** · [\[Mathematics\] Togawa Sakiko (丰川祥子) Proves Goldbach 1+2 to Block Chihaya Anon (千早爱音), 2026.11.28](<https://www.bilibili.com/video/BV1Ag11zAEKS/>) — Bilibili · NappuHidda · 2026-11-29 · tier A · video · page fetched
+  - Note: Project-related video; anthropomorphic 'team battle' narrative.
+- **`bi-008`** · [I Didn’t Even Know I’d Used AI to Prove the Corrádi–Kátai Conjecture?!](<https://www.bilibili.com/video/BV1ohCqzZECC/>) — Bilibili · NappuHidda · 2026-12-10 · tier A · video · page fetched
+  - Note: Project-related video.
+- **`bi-009`** · [!? 0.94?! What Are Some Useful AI Tools for Goldbach Conjecture Research? \[Mathematics\]](<https://www.bilibili.com/video/BV1pNk1zREeD/>) — Bilibili · NappuHidda · 2026-12-04 · tier A · video · page fetched
+  - Note: Project-related video.
+- **`bi-010`** · [One of Our Papers Was Cited by OpenAI \[Mathematics\]](<https://www.bilibili.com/video/BV1Q3CRzvE87/>) — Bilibili · NappuHidda · 2026-12-14 · tier A · video · page fetched
+  - Note: Project-related video.
+- **`zh-001`** · [How to View Two Chinese Community Teams Trying to Prove the Goldbach Conjecture Through AI and Public Collaboration, Nearly Simultaneously Conquering “1+2” for All Even Numbers?](<https://www.zhihu.com/question/2111218798225253899>) — Zhihu · Question · 2026-12-03 · tier A · question · search snippet only
+  - Note: Question page returns 403 on direct access; title and URL corroborated by two independent sources, the linked citation in the SMZDM article (2026-12-03) and the search snippet; answer body not read.
+- **`zh-005`** · [Answer: How to View Two Chinese Community Teams… “1+2”? (Answerer Not Retrieved)](<https://www.zhihu.com/question/2111218798225253899/answer/2111269045114757471>) — Zhihu · Answer · date unknown · tier A · answer · search snippet only
+  - Note: Body cited by media; author not shown in the available snippet.
+- **`zh-006`** · [Answer: How to View Two Chinese Community Teams… “1+2”? (Answerer Not Retrieved, 2111560154156221115)](<https://www.zhihu.com/question/2111218798225253899/answer/2111560154156221115>) — Zhihu · Answer · date unknown · tier A · answer · search snippet only
+  - Note: Data comes from media secondary citation; whether this answer is the original source of that data is unverified.
+- **`zh-009`** · [Come, Let’s Solve the Goldbach Conjecture Together!](<https://zhuanlan.zhihu.com/p/2108525700000866954>) — Zhihu Column · 2026-11-24 · tier A · article · search snippet only
+  - Note: Author credit from the search snippet and Weibo retelling, not verified on the page (403).
+- **`zh-010`** · [(Title Not Retrieved) Two Chinese Community Teams Did Complete, Almost Simultaneously in Late November 2026…](<https://zhuanlan.zhihu.com/p/2111520515659780590>) — Zhihu Column · date unknown · tier A · article · search snippet only
+  - Note: Title and author not obtained; date inferred around 2026-11-30 to 12-01.
+- **`zh-012`** · [A Million People Doing Math Together—A Full View of the “Let’s Solve the Goldbach Conjecture Together” Event… (Title Truncated)](<https://zhuanlan.zhihu.com/p/2113953616637847312>) — Zhihu Column · 2026-12-09 · tier A · article · search snippet only
+  - Note: Title obtained truncated from the search snippet.
+- **`we-001`** · [Zhihu Netizens Team Up to Attack the Goldbach Conjecture—New Progress](<https://weibo.com/1904769205/RtYlk0Wcp>) — Weibo · Zhihu · 2026-12-01 · tier A · post · search snippet only
+  - Note: Zhihu official account
+- **`we-002`** · [Raid and Follow Instantly? Zhihu Netizens Team Up to Attack the Goldbach Conjecture](<https://weibo.com/1904769205/RtNdUqsL7>) — Weibo · Zhihu · date unknown · tier A · post · search snippet only
+  - Note: Zhihu official account; same series as RtYlk0Wcp, date should be close (around 2026-12-01)

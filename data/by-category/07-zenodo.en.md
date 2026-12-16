@@ -1,0 +1,75 @@
+# Zenodo archives (34 entries)
+
+> Category `zenodo` · 34 entries · compiled 2026-12-16 · [中文](07-zenodo.zh-CN.md)
+> [Back to all sources](../all.en.md) · [JSONL](07-zenodo.jsonl) · [README](../../README.en.md)
+
+> Metadata only; no article bodies, abstracts, or analysis.
+
+- **`zenodo-24603387`** · [The global 1+2 Goldbach conjecture（vv2）](<https://doi.org/10.5281/zenodo.24603387>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24603387) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24603388`** · [The global 1+2 Goldbach conjecture](<https://doi.org/10.5281/zenodo.24603388>) — Zenodo · 2026-11-27 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24603388) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary. | Our Proof platform record OP10 (fetch attempted 2026-12-16, failed: connection refused/timeout).
+- **`zenodo-24631099`** · [An Explicit All-Range Reduction for the Linnik--Goldbach Problem with Eighteen Powers of Two](<https://doi.org/10.5281/zenodo.24631099>) — Zenodo · 2026-11-28 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24631099) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24631100`** · [An Explicit All-Range Reduction for the Linnik--Goldbach Problem with Eighteen Powers of Two](<https://doi.org/10.5281/zenodo.24631100>) — Zenodo · 2026-11-28 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24631100) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24635813`** · [Quantitative Reflected Binary Chowla, Prime–Möbius Correlations, and Rough Parity](<https://doi.org/10.5281/zenodo.24635813>) — Zenodo · 2026-11-29 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24635813) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24658988`** · [Every sufficiently large even integer is a sum of two primes and four powers of two](<https://doi.org/10.5281/zenodo.24658988>) — Zenodo · 2026-11-29 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24658988) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24676274`** · [The (1+1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight（vv9.3）](<https://doi.org/10.5281/zenodo.24676274>) — Zenodo · 2026-12-02 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24676274) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24739366`** · [An explicit threshold for 1+1.70 in Goldbach's problem and a bound for all even integers](<https://doi.org/10.5281/zenodo.24739366>) — Zenodo · 2026-12-02 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24739366) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24739367`** · [An explicit threshold for 1+1.70 in Goldbach's problem and a bound for all even integers](<https://doi.org/10.5281/zenodo.24739367>) — Zenodo · 2026-12-02 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24739367) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24754998`** · [The (1+1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight（vv9.3）](<https://doi.org/10.5281/zenodo.24754998>) — Zenodo · 2026-12-02 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24754998) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24832945`** · [A bilinear estimate at a Goldbach target: two primes and a small multiplier](<https://doi.org/10.5281/zenodo.24832945>) — Zenodo · 2026-12-04 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24832945) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24867496`** · [The number of prime factors of N − p（vv1）](<https://doi.org/10.5281/zenodo.24867496>) — Zenodo · 2026-12-05 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24867496) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24891695`** · [A Goldbach-type theorem without hypothesis for even integers with a small radical（vv1）](<https://doi.org/10.5281/zenodo.24891695>) — Zenodo · 2026-12-06 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24891695) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24971841`** · [A Lean Formalization of the Binary Corrádi–Kátai Conjecture（vv1.0.2）](<https://doi.org/10.5281/zenodo.24971841>) — Zenodo · 2026-12-11 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24971841) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24971842`** · [A Lean Formalization of the Binary Corrádi–Kátai Conjecture（vv1.0.0）](<https://doi.org/10.5281/zenodo.24971842>) — Zenodo · 2026-12-08 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24971842) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25012626`** · [Uniform twin primes, strong binary Goldbach, and Möbius/Liouville estimates in characteristic two (Lean 4)（vv1.0.0）](<https://doi.org/10.5281/zenodo.25012626>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25012626) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25123062`** · [Smooth integers in every interval of square-root length（v1）](<https://doi.org/10.5281/zenodo.25123062>) — Zenodo · 2026-12-12 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25123062) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25123063`** · [Smooth integers in every interval of square-root length（v1）](<https://doi.org/10.5281/zenodo.25123063>) — Zenodo · 2026-12-12 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25123063) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25154771`** · [Granville's Challenge Problem 2000 on smooth numbers in short intervals — Lean 4 proof（vece934792f）](<https://doi.org/10.5281/zenodo.25154771>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25154771) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25154772`** · [Granville's Challenge Problem 2000 on smooth numbers in short intervals — Lean 4 proof（vece934792f）](<https://doi.org/10.5281/zenodo.25154772>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25154772) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25156354`** · [Five squares of odd Gaussian primes: a Lean 4 formalization（v1.0.0）](<https://doi.org/10.5281/zenodo.25156354>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25156354) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25156355`** · [Five squares of odd Gaussian primes: a Lean 4 formalization（v1.0.0）](<https://doi.org/10.5281/zenodo.25156355>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25156355) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181630`** · [Permutations with large adjacent differences (OEIS A179967) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181630>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181630) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181631`** · [Permutations with large adjacent differences (OEIS A179967) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181631>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181631) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181671`** · [The integer Skolem problem and effective zero sets of linear recurrences in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181671>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181671) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181672`** · [The integer Skolem problem and effective zero sets of linear recurrences in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181672>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181672) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181723`** · [Kellner's Bernoulli polynomial denominator conjecture (OEIS A195441) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181723>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181723) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181724`** · [Kellner's Bernoulli polynomial denominator conjecture (OEIS A195441) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181724>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181724) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25184003`** · [Uniform twin primes, strong binary Goldbach, and Möbius/Liouville estimates in characteristic two (Lean 4)（vv1.0.0）](<https://doi.org/10.5281/zenodo.25184003>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25184003) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25186663`** · [The global 1+2 Goldbach conjecture（vv2）](<https://doi.org/10.5281/zenodo.25186663>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25186663) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25232581`** · [Goldbach in Conway's Game of Life: A Lean 4 Formalization of the Equivalence Between the Strong Goldbach Conjecture and Non-Recurrence of a Finite Configuration（v3.0.0）](<https://doi.org/10.5281/zenodo.25232581>) — Zenodo · 2026-12-15 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25232581) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25232582`** · [Goldbach in Conway's Game of Life: A Lean 4 Formalization of the Equivalence Between the Strong Goldbach Conjecture and Non-Recurrence of a Finite Configuration（v3.0.0）](<https://doi.org/10.5281/zenodo.25232582>) — Zenodo · 2026-12-15 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25232582) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25247742`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）](<https://doi.org/10.5281/zenodo.25247742>) — Zenodo · 2026-12-15 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25247742) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25247743`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）](<https://doi.org/10.5281/zenodo.25247743>) — Zenodo · 2026-12-15 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25247743) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.

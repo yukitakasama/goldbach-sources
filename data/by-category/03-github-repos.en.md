@@ -1,0 +1,89 @@
+# Official GitHub repositories (41 entries)
+
+> Category `github-repos` · 41 entries · compiled 2026-12-16 · [中文](03-github-repos.zh-CN.md)
+> [Back to all sources](../all.en.md) · [JSONL](03-github-repos.jsonl) · [README](../../README.en.md)
+
+> Metadata only; no article bodies, abstracts, or analysis.
+
+- **`repo-cgandgameenginelearner-goldbach-proofs`** · [CGandGameEngineLearner/goldbach-proofs](<https://github.com/CGandGameEngineLearner/goldbach-proofs>) — GitHub · 2026-11-23 · tier A · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep. \[Key repo\]
+- **`repo-goldbach-proofs-goldbach-ci`** · [Goldbach-Proofs/goldbach-ci](<https://github.com/Goldbach-Proofs/goldbach-ci>) — GitHub · 2026-12-02 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-goldbach-web`** · [Goldbach-Proofs/goldbach-web](<https://github.com/Goldbach-Proofs/goldbach-web>) — GitHub · 2026-12-02 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-leck`** · [Goldbach-Proofs/leck](<https://github.com/Goldbach-Proofs/leck>) — GitHub · 2026-12-02 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-gbpf-deprebuild`** · [Goldbach-Proofs/GBPF-DepRebuild](<https://github.com/Goldbach-Proofs/GBPF-DepRebuild>) — GitHub · 2026-12-03 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-goldbach-proofs-cli`** · [Goldbach-Proofs/goldbach-proofs-cli](<https://github.com/Goldbach-Proofs/goldbach-proofs-cli>) — GitHub · 2026-12-06 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-binary-goldbach-chowla`** · [Goldbach-Proofs/binary-goldbach-chowla](<https://github.com/Goldbach-Proofs/binary-goldbach-chowla>) — GitHub · 2026-12-08 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-linnik-goldbach-k3-grh-eh`** · [Goldbach-Proofs/linnik-goldbach-k3-grh-eh](<https://github.com/Goldbach-Proofs/linnik-goldbach-k3-grh-eh>) — GitHub · 2026-12-09 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-goldbach-workbench`** · [Goldbach-Proofs/goldbach-workbench](<https://github.com/Goldbach-Proofs/goldbach-workbench>) — GitHub · 2026-12-11 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-granville-smooth-intervals`** · [Goldbach-Proofs/granville-smooth-intervals](<https://github.com/Goldbach-Proofs/granville-smooth-intervals>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-two-point-local-limit-notes`** · [Goldbach-Proofs/two-point-local-limit-notes](<https://github.com/Goldbach-Proofs/two-point-local-limit-notes>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-goldbach-frontend`** · [Goldbach-Proofs/goldbach-frontend](<https://github.com/Goldbach-Proofs/goldbach-frontend>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-erdos-p953`** · [OurGoldbachProofs/erdos-p953](<https://github.com/OurGoldbachProofs/erdos-p953>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-vilenkin-dirichlet-pairing`** · [OurGoldbachProofs/vilenkin-dirichlet-pairing](<https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-math-repository-standard`** · [OurGoldbachProofs/math-repository-standard](<https://github.com/OurGoldbachProofs/math-repository-standard>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-anon-manuscript`** · [OurGoldbachProofs/anon-manuscript](<https://github.com/OurGoldbachProofs/anon-manuscript>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-general-skolem-decidability`** · [OurGoldbachProofs/general-skolem-decidability](<https://github.com/OurGoldbachProofs/general-skolem-decidability>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-fouvry-iwaniec-bv-and-artin`** · [OurGoldbachProofs/fouvry-iwaniec-bv-and-artin](<https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-non-cm-elliptic-artin`** · [OurGoldbachProofs/non-cm-elliptic-artin](<https://github.com/OurGoldbachProofs/non-cm-elliptic-artin>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-abelian-surface-uniform-torsion`** · [OurGoldbachProofs/abelian-surface-uniform-torsion](<https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-beal-darmon-witt2-closures`** · [OurGoldbachProofs/beal-darmon-witt2-closures](<https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-our-proof-nero`** · [OurGoldbachProofs/Our-Proof-Nero](<https://github.com/OurGoldbachProofs/Our-Proof-Nero>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-gaussian-five-prime-squares`** · [OurGoldbachProofs/gaussian-five-prime-squares](<https://github.com/OurGoldbachProofs/gaussian-five-prime-squares>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-unfinished_files_for_sharing`** · [OurGoldbachProofs/unfinished\_files\_for\_sharing](<https://github.com/OurGoldbachProofs/unfinished_files_for_sharing>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-erdos-811-rainbow-cycle`** · [OurGoldbachProofs/erdos-811-rainbow-cycle](<https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-liouville-uniform-shifts`** · [OurGoldbachProofs/liouville-uniform-shifts](<https://github.com/OurGoldbachProofs/liouville-uniform-shifts>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-fi-prime-plus-p6`** · [OurGoldbachProofs/fi-prime-plus-p6](<https://github.com/OurGoldbachProofs/fi-prime-plus-p6>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-adjacent-divisor-ratio`** · [OurGoldbachProofs/adjacent-divisor-ratio](<https://github.com/OurGoldbachProofs/adjacent-divisor-ratio>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-moving-shift-erdos-kac`** · [OurGoldbachProofs/moving-shift-erdos-kac](<https://github.com/OurGoldbachProofs/moving-shift-erdos-kac>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-thomas-fermi-choquard-uniqueness`** · [OurGoldbachProofs/thomas-fermi-choquard-uniqueness](<https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-oeis-a179967`** · [OurGoldbachProofs/oeis-a179967](<https://github.com/OurGoldbachProofs/oeis-a179967>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-integer-skolem-lean`** · [OurGoldbachProofs/integer-skolem-lean](<https://github.com/OurGoldbachProofs/integer-skolem-lean>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-kellner-bernoulli-denominators`** · [OurGoldbachProofs/kellner-bernoulli-denominators](<https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-char2-twin-primes-goldbach`** · [OurGoldbachProofs/char2-twin-primes-goldbach](<https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-fq-char3-exp-two-point-chowla`** · [OurGoldbachProofs/fq-char3-exp-two-point-chowla](<https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla>) — GitHub · 2026-12-15 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-proofmesh-org-proofmesh`** · [ProofMesh-org/ProofMesh](<https://github.com/ProofMesh-org/ProofMesh>) — GitHub · 2026-12-01 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-proofmesh-org-proofmesh-web`** · [ProofMesh-org/proofmesh-web](<https://github.com/ProofMesh-org/proofmesh-web>) — GitHub · 2026-12-09 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-proofmesh-org-proofmesh-client`** · [ProofMesh-org/proofmesh-client](<https://github.com/ProofMesh-org/proofmesh-client>) — GitHub · 2026-12-09 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-proofmesh-org-proofmesh-daemon`** · [ProofMesh-org/proofmesh-daemon](<https://github.com/ProofMesh-org/proofmesh-daemon>) — GitHub · 2026-12-10 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-our-proof-1-plus-3-representations-of-even-integers`** · [Our-Proof/1-plus-3-representations-of-even-integers](<https://github.com/Our-Proof/1-plus-3-representations-of-even-integers>) — GitHub · 2026-11-27 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-our-proof-the-global-1-plus-2-goldbach-conjecture`** · [Our-Proof/The-global-1-plus-2-Goldbach-conjecture](<https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture>) — GitHub · 2026-11-27 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.

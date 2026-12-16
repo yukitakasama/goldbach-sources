@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/yukitakasama/goldbach-sources/main/schema/source.schema.json",
+  "title": "Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry",
+  "description": "Schema for data/sources.json. A source registry is metadata only: titles, links, outlets, dates, types, tiers, verification methods, and verification notes. No article bodies, abstracts, or analysis.",
+  "type": "object",
+  "required": ["meta", "items", "candidates"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "schema_version", "title", "title_en", "compiled", "compiled_by",
+        "repository", "homepage", "license", "scope", "counts", "layers",
+        "status_legend", "tier_legend", "verification_legend", "verification_date",
+        "type_legend", "category_order", "language_field",
+        "unofficial_translation_note", "consolidated_from", "dedupe", "not_affiliated"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+        "title": {"type": "string", "minLength": 1},
+        "title_en": {"type": "string", "minLength": 1},
+        "compiled": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "compiled_by": {"type": "string", "minLength": 1},
+        "repository": {"type": "string", "format": "uri"},
+        "homepage": {"type": "string", "format": "uri"},
+        "license": {"const": "CC-BY-4.0"},
+        "scope": {"type": "string", "minLength": 1},
+        "counts": {
+          "type": "object",
+          "required": ["total", "listed", "candidates"],
+          "additionalProperties": false,
+          "properties": {
+            "total": {"type": "integer", "minimum": 0},
+            "listed": {"type": "integer", "minimum": 0},
+            "candidates": {"type": "integer", "minimum": 0}
+          }
+        },
+        "layers": {
+          "type": "object",
+          "required": ["listed", "unverified_candidates"],
+          "additionalProperties": false,
+          "properties": {
+            "listed": {"const": "items"},
+            "unverified_candidates": {"const": "candidates"}
+          }
+        },
+        "status_legend": {"type": "object", "additionalProperties": {"type": "string"}},
+        "tier_legend": {
+          "type": "object",
+          "required": ["A", "B", "C", "D"],
+          "additionalProperties": false,
+          "properties": {
+            "A": {"type": "string", "minLength": 1},
+            "B": {"type": "string", "minLength": 1},
+            "C": {"type": "string", "minLength": 1},
+            "D": {"type": "string", "minLength": 1}
+          }
+        },
+        "verification_legend": {
+          "type": "object",
+          "required": ["api", "page", "search-only", "unverified"],
+          "additionalProperties": false,
+          "properties": {
+            "api": {"type": "string", "minLength": 1},
+            "page": {"type": "string", "minLength": 1},
+            "search-only": {"type": "string", "minLength": 1},
+            "unverified": {"type": "string", "minLength": 1}
+          }
+        },
+        "verification_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "type_legend": {"type": "object", "additionalProperties": {"type": "string"}},
+        "category_order": {
+          "type": "array",
+          "items": {"type": "string"},
+          "minItems": 12,
+          "maxItems": 12,
+          "uniqueItems": true
+        },
+        "language_field": {"type": "string", "minLength": 1},
+        "unofficial_translation_note": {"type": "string", "minLength": 1},
+        "consolidated_from": {"type": "string", "minLength": 1},
+        "dedupe": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {"type": "string"},
+            "minItems": 3
+          }
+        },
+        "not_affiliated": {"type": "string", "minLength": 1}
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/record"},
+      "description": "Listed sources (status 'listed'). Tier A-D; may include tier-D entries that are listed but unverified."
+    },
+    "candidates": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/record"},
+      "description": "Unverified candidate leads (status 'candidate', category 'candidates', tier 'D'). Do not cite as established fact."
+    }
+  },
+  "$defs": {
+    "record": {
+      "type": "object",
+      "required": [
+        "id", "status", "category", "tier", "title", "title_en", "url",
+        "source", "source_en", "author", "date", "type", "language",
+        "verification", "platform", "aliases", "note", "note_en"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$", "description": "Stable identifier, unique across items and candidates."},
+        "status": {"enum": ["listed", "candidate"]},
+        "category": {
+          "enum": [
+            "official-platform", "github-orgs", "github-repos", "ecosystem-repos",
+            "papers", "background-papers", "zenodo", "english-community",
+            "community-channels", "chinese-media", "social-video", "candidates"
+          ]
+        },
+        "tier": {"enum": ["A", "B", "C", "D"]},
+        "title": {"type": "string", "minLength": 1, "description": "Original title as published, the citation title."},
+        "title_en": {"type": "string", "description": "Unofficial English navigation title; empty when the original title has no CJK characters."},
+        "url": {"type": "string", "description": "Original URL, or empty string when no URL is known.", "pattern": "^(https?://\\S+)?$"},
+        "source": {"type": "string", "minLength": 1, "description": "Original outlet or platform name."},
+        "source_en": {"type": "string", "minLength": 1, "description": "English label for the outlet; equals source when source is already non-CJK."},
+        "author": {"type": "string"},
+        "date": {"type": "string", "pattern": "^([0-9]{4}(-[0-9]{2}(-[0-9]{2}( [0-9]{2}:[0-9]{2})?)?)?)?$", "description": "Date or date-time as recorded at the source: YYYY, YYYY-MM-DD, or YYYY-MM-DD HH:MM; empty when unknown."},
+        "type": {
+          "enum": [
+            "repo", "video", "dataset", "repost", "article", "commentary", "paper",
+            "post", "official_page", "other", "social", "news", "blog", "question",
+            "answer", "video-article", "video-or-note"
+          ]
+        },
+        "language": {"enum": ["zh", "en", "mixed"], "description": "Heuristic from the original title; see meta.language_field."},
+        "verification": {"enum": ["api", "page", "search-only", "unverified"]},
+        "platform": {"type": "string", "description": "Platform token when applicable (e.g. bilibili, weibo, zhihu, douyin, x, youtube, weixin, xiaohongshu); otherwise empty."},
+        "aliases": {"type": "string", "description": "Other identifiers used for this source; empty when none."},
+        "note": {"type": "string", "description": "Short verification note or caveat. Never an abstract or summary."},
+        "note_en": {"type": "string", "description": "English version of note; empty when note is empty."}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "candidate"}}, "required": ["status"]},
+          "then": {"properties": {"category": {"const": "candidates"}, "tier": {"const": "D"}}}
+        },
+        {
+          "if": {"properties": {"status": {"const": "listed"}}, "required": ["status"]},
+          "then": {"properties": {"category": {"not": {"const": "candidates"}}}}
+        }
+      ]
+    }
+  }
+}

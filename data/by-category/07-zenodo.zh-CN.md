@@ -1,0 +1,75 @@
+# Zenodo 归档（34 条）
+
+> 类别 `zenodo` · 34 条 · 编译日期 2026-12-16 · [English](07-zenodo.en.md)
+> [返回总表](../all.zh-CN.md) · [JSONL](07-zenodo.jsonl) · [README](../../README.md)
+
+> 只收录信源元数据，不含正文、摘要或分析。
+
+- **`zenodo-24603387`** · [The global 1+2 Goldbach conjecture（vv2）](<https://doi.org/10.5281/zenodo.24603387>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24603387）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24603388`** · [The global 1+2 Goldbach conjecture](<https://doi.org/10.5281/zenodo.24603388>) — Zenodo · 2026-11-27 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24603388）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。 ｜ Our Proof 平台记录 OP10（2026-12-16 尝试抓取失败（连接被拒/超时））
+- **`zenodo-24631099`** · [An Explicit All-Range Reduction for the Linnik--Goldbach Problem with Eighteen Powers of Two](<https://doi.org/10.5281/zenodo.24631099>) — Zenodo · 2026-11-28 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24631099）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24631100`** · [An Explicit All-Range Reduction for the Linnik--Goldbach Problem with Eighteen Powers of Two](<https://doi.org/10.5281/zenodo.24631100>) — Zenodo · 2026-11-28 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24631100）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24635813`** · [Quantitative Reflected Binary Chowla, Prime–Möbius Correlations, and Rough Parity](<https://doi.org/10.5281/zenodo.24635813>) — Zenodo · 2026-11-29 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24635813）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24658988`** · [Every sufficiently large even integer is a sum of two primes and four powers of two](<https://doi.org/10.5281/zenodo.24658988>) — Zenodo · 2026-11-29 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24658988）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24676274`** · [The (1+1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight（vv9.3）](<https://doi.org/10.5281/zenodo.24676274>) — Zenodo · 2026-12-02 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24676274）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24739366`** · [An explicit threshold for 1+1.70 in Goldbach's problem and a bound for all even integers](<https://doi.org/10.5281/zenodo.24739366>) — Zenodo · 2026-12-02 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24739366）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24739367`** · [An explicit threshold for 1+1.70 in Goldbach's problem and a bound for all even integers](<https://doi.org/10.5281/zenodo.24739367>) — Zenodo · 2026-12-02 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24739367）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24754998`** · [The (1+1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight（vv9.3）](<https://doi.org/10.5281/zenodo.24754998>) — Zenodo · 2026-12-02 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24754998）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24832945`** · [A bilinear estimate at a Goldbach target: two primes and a small multiplier](<https://doi.org/10.5281/zenodo.24832945>) — Zenodo · 2026-12-04 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24832945）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24867496`** · [The number of prime factors of N − p（vv1）](<https://doi.org/10.5281/zenodo.24867496>) — Zenodo · 2026-12-05 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24867496）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24891695`** · [A Goldbach-type theorem without hypothesis for even integers with a small radical（vv1）](<https://doi.org/10.5281/zenodo.24891695>) — Zenodo · 2026-12-06 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24891695）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24971841`** · [A Lean Formalization of the Binary Corrádi–Kátai Conjecture（vv1.0.2）](<https://doi.org/10.5281/zenodo.24971841>) — Zenodo · 2026-12-11 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24971841）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-24971842`** · [A Lean Formalization of the Binary Corrádi–Kátai Conjecture（vv1.0.0）](<https://doi.org/10.5281/zenodo.24971842>) — Zenodo · 2026-12-08 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.24971842）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25012626`** · [Uniform twin primes, strong binary Goldbach, and Möbius/Liouville estimates in characteristic two (Lean 4)（vv1.0.0）](<https://doi.org/10.5281/zenodo.25012626>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25012626）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25123062`** · [Smooth integers in every interval of square-root length（v1）](<https://doi.org/10.5281/zenodo.25123062>) — Zenodo · 2026-12-12 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25123062）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25123063`** · [Smooth integers in every interval of square-root length（v1）](<https://doi.org/10.5281/zenodo.25123063>) — Zenodo · 2026-12-12 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25123063）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25154771`** · [Granville's Challenge Problem 2000 on smooth numbers in short intervals — Lean 4 proof（vece934792f）](<https://doi.org/10.5281/zenodo.25154771>) — Zenodo · 2026-12-13 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25154771）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25154772`** · [Granville's Challenge Problem 2000 on smooth numbers in short intervals — Lean 4 proof（vece934792f）](<https://doi.org/10.5281/zenodo.25154772>) — Zenodo · 2026-12-13 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25154772）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25156354`** · [Five squares of odd Gaussian primes: a Lean 4 formalization（v1.0.0）](<https://doi.org/10.5281/zenodo.25156354>) — Zenodo · 2026-12-13 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25156354）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25156355`** · [Five squares of odd Gaussian primes: a Lean 4 formalization（v1.0.0）](<https://doi.org/10.5281/zenodo.25156355>) — Zenodo · 2026-12-13 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25156355）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25181630`** · [Permutations with large adjacent differences (OEIS A179967) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181630>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25181630）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25181631`** · [Permutations with large adjacent differences (OEIS A179967) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181631>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25181631）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25181671`** · [The integer Skolem problem and effective zero sets of linear recurrences in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181671>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25181671）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25181672`** · [The integer Skolem problem and effective zero sets of linear recurrences in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181672>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25181672）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25181723`** · [Kellner's Bernoulli polynomial denominator conjecture (OEIS A195441) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181723>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25181723）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25181724`** · [Kellner's Bernoulli polynomial denominator conjecture (OEIS A195441) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181724>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25181724）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25184003`** · [Uniform twin primes, strong binary Goldbach, and Möbius/Liouville estimates in characteristic two (Lean 4)（vv1.0.0）](<https://doi.org/10.5281/zenodo.25184003>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25184003）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25186663`** · [The global 1+2 Goldbach conjecture（vv2）](<https://doi.org/10.5281/zenodo.25186663>) — Zenodo · 2026-12-14 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25186663）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25232581`** · [Goldbach in Conway's Game of Life: A Lean 4 Formalization of the Equivalence Between the Strong Goldbach Conjecture and Non-Recurrence of a Finite Configuration（v3.0.0）](<https://doi.org/10.5281/zenodo.25232581>) — Zenodo · 2026-12-15 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25232581）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25232582`** · [Goldbach in Conway's Game of Life: A Lean 4 Formalization of the Equivalence Between the Strong Goldbach Conjecture and Non-Recurrence of a Finite Configuration（v3.0.0）](<https://doi.org/10.5281/zenodo.25232582>) — Zenodo · 2026-12-15 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25232582）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25247742`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）](<https://doi.org/10.5281/zenodo.25247742>) — Zenodo · 2026-12-15 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25247742）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25247743`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）](<https://doi.org/10.5281/zenodo.25247743>) — Zenodo · 2026-12-15 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25247743）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。

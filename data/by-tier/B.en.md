@@ -1,0 +1,264 @@
+# Tier B sources (132 entries)
+
+> Tier B: preprints, Zenodo archives, official organization repositories, ecosystem repositories, background papers, and project-related content.
+> Compiled 2026-12-16 · [中文](B.zh-CN.md) · [Back to all sources](../all.en.md) · [JSONL](B.jsonl)
+
+- **`repo-goldbach-proofs-goldbach-ci`** · [Goldbach-Proofs/goldbach-ci](<https://github.com/Goldbach-Proofs/goldbach-ci>) — GitHub · 2026-12-02 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-goldbach-web`** · [Goldbach-Proofs/goldbach-web](<https://github.com/Goldbach-Proofs/goldbach-web>) — GitHub · 2026-12-02 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-leck`** · [Goldbach-Proofs/leck](<https://github.com/Goldbach-Proofs/leck>) — GitHub · 2026-12-02 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-gbpf-deprebuild`** · [Goldbach-Proofs/GBPF-DepRebuild](<https://github.com/Goldbach-Proofs/GBPF-DepRebuild>) — GitHub · 2026-12-03 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-goldbach-proofs-cli`** · [Goldbach-Proofs/goldbach-proofs-cli](<https://github.com/Goldbach-Proofs/goldbach-proofs-cli>) — GitHub · 2026-12-06 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-binary-goldbach-chowla`** · [Goldbach-Proofs/binary-goldbach-chowla](<https://github.com/Goldbach-Proofs/binary-goldbach-chowla>) — GitHub · 2026-12-08 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-linnik-goldbach-k3-grh-eh`** · [Goldbach-Proofs/linnik-goldbach-k3-grh-eh](<https://github.com/Goldbach-Proofs/linnik-goldbach-k3-grh-eh>) — GitHub · 2026-12-09 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-goldbach-workbench`** · [Goldbach-Proofs/goldbach-workbench](<https://github.com/Goldbach-Proofs/goldbach-workbench>) — GitHub · 2026-12-11 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-granville-smooth-intervals`** · [Goldbach-Proofs/granville-smooth-intervals](<https://github.com/Goldbach-Proofs/granville-smooth-intervals>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-two-point-local-limit-notes`** · [Goldbach-Proofs/two-point-local-limit-notes](<https://github.com/Goldbach-Proofs/two-point-local-limit-notes>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-goldbach-frontend`** · [Goldbach-Proofs/goldbach-frontend](<https://github.com/Goldbach-Proofs/goldbach-frontend>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-erdos-p953`** · [OurGoldbachProofs/erdos-p953](<https://github.com/OurGoldbachProofs/erdos-p953>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-vilenkin-dirichlet-pairing`** · [OurGoldbachProofs/vilenkin-dirichlet-pairing](<https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-math-repository-standard`** · [OurGoldbachProofs/math-repository-standard](<https://github.com/OurGoldbachProofs/math-repository-standard>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-anon-manuscript`** · [OurGoldbachProofs/anon-manuscript](<https://github.com/OurGoldbachProofs/anon-manuscript>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-general-skolem-decidability`** · [OurGoldbachProofs/general-skolem-decidability](<https://github.com/OurGoldbachProofs/general-skolem-decidability>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-fouvry-iwaniec-bv-and-artin`** · [OurGoldbachProofs/fouvry-iwaniec-bv-and-artin](<https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-non-cm-elliptic-artin`** · [OurGoldbachProofs/non-cm-elliptic-artin](<https://github.com/OurGoldbachProofs/non-cm-elliptic-artin>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-abelian-surface-uniform-torsion`** · [OurGoldbachProofs/abelian-surface-uniform-torsion](<https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-beal-darmon-witt2-closures`** · [OurGoldbachProofs/beal-darmon-witt2-closures](<https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-our-proof-nero`** · [OurGoldbachProofs/Our-Proof-Nero](<https://github.com/OurGoldbachProofs/Our-Proof-Nero>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-gaussian-five-prime-squares`** · [OurGoldbachProofs/gaussian-five-prime-squares](<https://github.com/OurGoldbachProofs/gaussian-five-prime-squares>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-unfinished_files_for_sharing`** · [OurGoldbachProofs/unfinished\_files\_for\_sharing](<https://github.com/OurGoldbachProofs/unfinished_files_for_sharing>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-erdos-811-rainbow-cycle`** · [OurGoldbachProofs/erdos-811-rainbow-cycle](<https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-liouville-uniform-shifts`** · [OurGoldbachProofs/liouville-uniform-shifts](<https://github.com/OurGoldbachProofs/liouville-uniform-shifts>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-fi-prime-plus-p6`** · [OurGoldbachProofs/fi-prime-plus-p6](<https://github.com/OurGoldbachProofs/fi-prime-plus-p6>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-adjacent-divisor-ratio`** · [OurGoldbachProofs/adjacent-divisor-ratio](<https://github.com/OurGoldbachProofs/adjacent-divisor-ratio>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-moving-shift-erdos-kac`** · [OurGoldbachProofs/moving-shift-erdos-kac](<https://github.com/OurGoldbachProofs/moving-shift-erdos-kac>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-thomas-fermi-choquard-uniqueness`** · [OurGoldbachProofs/thomas-fermi-choquard-uniqueness](<https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-oeis-a179967`** · [OurGoldbachProofs/oeis-a179967](<https://github.com/OurGoldbachProofs/oeis-a179967>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-integer-skolem-lean`** · [OurGoldbachProofs/integer-skolem-lean](<https://github.com/OurGoldbachProofs/integer-skolem-lean>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-kellner-bernoulli-denominators`** · [OurGoldbachProofs/kellner-bernoulli-denominators](<https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-char2-twin-primes-goldbach`** · [OurGoldbachProofs/char2-twin-primes-goldbach](<https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach>) — GitHub · 2026-12-14 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-fq-char3-exp-two-point-chowla`** · [OurGoldbachProofs/fq-char3-exp-two-point-chowla](<https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla>) — GitHub · 2026-12-15 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-proofmesh-org-proofmesh`** · [ProofMesh-org/ProofMesh](<https://github.com/ProofMesh-org/ProofMesh>) — GitHub · 2026-12-01 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-proofmesh-org-proofmesh-web`** · [ProofMesh-org/proofmesh-web](<https://github.com/ProofMesh-org/proofmesh-web>) — GitHub · 2026-12-09 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-proofmesh-org-proofmesh-client`** · [ProofMesh-org/proofmesh-client](<https://github.com/ProofMesh-org/proofmesh-client>) — GitHub · 2026-12-09 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-proofmesh-org-proofmesh-daemon`** · [ProofMesh-org/proofmesh-daemon](<https://github.com/ProofMesh-org/proofmesh-daemon>) — GitHub · 2026-12-10 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-our-proof-1-plus-3-representations-of-even-integers`** · [Our-Proof/1-plus-3-representations-of-even-integers](<https://github.com/Our-Proof/1-plus-3-representations-of-even-integers>) — GitHub · 2026-11-27 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-our-proof-the-global-1-plus-2-goldbach-conjecture`** · [Our-Proof/The-global-1-plus-2-Goldbach-conjecture](<https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture>) — GitHub · 2026-11-27 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-resources-goldbach-grh-circle-toolkit`** · [goldbach-proofs-resources/goldbach-grh-circle-toolkit](<https://github.com/goldbach-proofs-resources/goldbach-grh-circle-toolkit>) — GitHub · 2026-11-30 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-resources-fast-lean-kernel`** · [goldbach-proofs-resources/fast-lean-kernel](<https://github.com/goldbach-proofs-resources/fast-lean-kernel>) — GitHub · 2026-12-07 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-resources-goldbach-desk-index`** · [goldbach-proofs-resources/goldbach-desk-index](<https://github.com/goldbach-proofs-resources/goldbach-desk-index>) — GitHub · 2026-12-03 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-alpha-squared-labs-lean-goldbach`** · [alpha-squared-labs/Lean-Goldbach](<https://github.com/alpha-squared-labs/Lean-Goldbach>) — GitHub · 2026-11-28 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-lizaixi01-paper-audit-desk`** · [lizaixi01/paper-audit-desk](<https://github.com/lizaixi01/paper-audit-desk>) — GitHub · 2026-12-08 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-westriverofjlu-goldbach-1745928`** · [WestriverOfJLU/goldbach-1745928](<https://github.com/WestriverOfJLU/goldbach-1745928>) — GitHub · 2026-12-01 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-bill137sxj-goldbach-1-plus-1.74695`** · [bill137sxj/goldbach-1-plus-1.74695](<https://github.com/bill137sxj/goldbach-1-plus-1.74695>) — GitHub · 2026-11-26 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-coh2357-goldbach-094-cert`** · [COH2357/goldbach-094-cert](<https://github.com/COH2357/goldbach-094-cert>) — GitHub · 2026-12-01 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-canmeng-fu-digit-set-intrinsic-square-root`** · [CanMeng-fu/digit-set-intrinsic-square-root](<https://github.com/CanMeng-fu/digit-set-intrinsic-square-root>) — GitHub · 2026-12-04 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-roen2004-goldbach-proof-desk`** · [roen2004/goldbach-proof-desk](<https://github.com/roen2004/goldbach-proof-desk>) — GitHub · 2026-12-10 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ice-cbing-goldbach-proof-workflow`** · [ICE-CBing/goldbach-proof-workflow](<https://github.com/ICE-CBing/goldbach-proof-workflow>) — GitHub · 2026-12-05 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-visio-vanitas-goldbach-chowla`** · [Visio-Vanitas/goldbach-chowla](<https://github.com/Visio-Vanitas/goldbach-chowla>) — GitHub · 2026-12-04 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-visio-vanitas-linnik-goldbach-k3-grh-eh`** · [Visio-Vanitas/linnik-goldbach-k3-grh-eh](<https://github.com/Visio-Vanitas/linnik-goldbach-k3-grh-eh>) — GitHub · 2026-12-07 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-429349613-fq-char2-superpoly-chowla`** · [429349613/fq-char2-superpoly-chowla](<https://github.com/429349613/fq-char2-superpoly-chowla>) — GitHub · 2026-12-09 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-429349613-fq-char3-two-point-chowla`** · [429349613/fq-char3-two-point-chowla](<https://github.com/429349613/fq-char3-two-point-chowla>) — GitHub · 2026-12-15 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-primitiveprime-twingoldfqt`** · [primitiveprime/TwinGoldFqt](<https://github.com/primitiveprime/TwinGoldFqt>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-songhongzhang-goldbach-bulk-off-coherence`** · [SongHongzhang/goldbach-bulk-off-coherence](<https://github.com/SongHongzhang/goldbach-bulk-off-coherence>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-makisekurisu816-goldbach-research`** · [MakiseKurisu816/goldbach-research](<https://github.com/MakiseKurisu816/goldbach-research>) — GitHub · 2026-12-13 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-chuanglee-goldbach-notes`** · [ChuangLee/goldbach-notes](<https://github.com/ChuangLee/goldbach-notes>) — GitHub · 2026-12-12 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-xiaoshaoning-goldbach`** · [xiaoshaoning/Goldbach](<https://github.com/xiaoshaoning/Goldbach>) — GitHub · 2026-12-16 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-nondev10-goldbach-bot`** · [nondev10/goldbach-bot](<https://github.com/nondev10/goldbach-bot>) — GitHub · 2026-11-30 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-resources-ci-auto-merge-sandbox`** · [goldbach-proofs-resources/ci-auto-merge-sandbox](<https://github.com/goldbach-proofs-resources/ci-auto-merge-sandbox>) — GitHub · 2026-12-03 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-resources-goldbach-review-bots`** · [goldbach-proofs-resources/goldbach-review-bots](<https://github.com/goldbach-proofs-resources/goldbach-review-bots>) — GitHub · 2026-12-03 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-resources-buthe-table1-audit`** · [goldbach-proofs-resources/buthe-table1-audit](<https://github.com/goldbach-proofs-resources/buthe-table1-audit>) — GitHub · 2026-12-03 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-resources-goldbach-proofs`** · [goldbach-proofs-resources/goldbach-proofs](<https://github.com/goldbach-proofs-resources/goldbach-proofs>) — GitHub · 2026-12-03 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-goldbach-proofs-resources-goldbach-tech-community-analytics`** · [goldbach-proofs-resources/goldbach-tech-community-analytics](<https://github.com/goldbach-proofs-resources/goldbach-tech-community-analytics>) — GitHub · 2026-12-09 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-elliotglazer-ternary-goldbach`** · [elliotglazer/ternary-goldbach](<https://github.com/elliotglazer/ternary-goldbach>) — GitHub · 2026-11-23 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-leanprover-community-riemann-hypothesis`** · [leanprover-community/riemann-hypothesis](<https://github.com/leanprover-community/riemann-hypothesis>) — GitHub · 2026-11-20 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-riemann-at-home-riemann-at-home`** · [Riemann-at-home/riemann-at-home](<https://github.com/Riemann-at-home/riemann-at-home>) — GitHub · 2026-11-21 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ivanmmurciaua-ai-math-radar`** · [ivanmmurciaua/ai-math-radar](<https://github.com/ivanmmurciaua/ai-math-radar>) — GitHub · 2026-12-01 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`paper-2612-02559`** · [The global 1+2 Goldbach conjecture（arXiv:2612.02559）](<https://arxiv.org/abs/2612.02559>) — arXiv (math.NT) · 2026-12-01 · tier B · paper · verified via API
+  - Note: arXiv metadata and abstract verified via the abs page (2026-12-16); OUR PROOF and goldbach.tech have differing narratives on the attribution of 1+2 (the Our Proof page says 1+2 was proved by this team and 1+3 by Chihaya Anon (千早爱音) of goldbach.tech).
+- **`paper-2612-04463`** · [An explicit threshold for (1+1.70) in Goldbach's problem and a bound for all even integers（arXiv:2612.04463）](<https://arxiv.org/abs/2612.04463>) — arXiv (math.NT) · 2026-12-02 · tier B · paper · verified via API
+  - Note: Note: the arXiv abs page lists only 4 authors (no Ziang Yan); the 5-author list in earlier searches/citations needs to be re-checked.
+- **`paper-2612-04863`** · [The (1 + 1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight（arXiv:2612.04863）](<https://arxiv.org/abs/2612.04863>) — arXiv (math.NT) · 2026-12-03 · tier B · paper · verified via API
+  - Note: Has a 10.5281/zenodo.24676274 preprint and relative verification in Lean; not on this project's 1+2 mainline, but part of the same Nov–Dec 2026 Goldbach 1+α wave.
+- **`paper-2611-38910`** · [An Explicit All-Range Reduction for the Linnik–Goldbach Problem with Eighteen Powers of Two（arXiv:2611.38910）](<https://arxiv.org/abs/2611.38910>) — arXiv (math.NT) · 2026-11-28 · tier B · paper · verified via API
+  - Note: In the author list, "Contributors from ..." is a collective attribution; arXiv's parsed author field is split into multiple segments.
+- **`bg-1501-05438`** · [The ternary Goldbach problem（arXiv:1501.05438）](<https://arxiv.org/abs/1501.05438>) — arXiv (math.NT) · 2015-01-22 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2606-05224`** · [Theorem (1+1.9) on the Goldbach Conjecture（arXiv:2606.05224）](<https://arxiv.org/abs/2606.05224>) — arXiv (math.NT) · 2026-06-01 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2610-15784`** · [6 powers of 2 in the Linnik–Goldbach problem（arXiv:2610.15784）](<https://arxiv.org/abs/2610.15784>) — arXiv (math.NT) · 2026-10-11 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2605-17825`** · [An update on the Linnik–Goldbach problem（arXiv:2605.17825）](<https://arxiv.org/abs/2605.17825>) — arXiv (math.NT) · 2026-05-18 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2608-13266`** · [On a conjecture of Corradi and Katai（arXiv:2608.13266）](<https://arxiv.org/abs/2608.13266>) — arXiv (math.NT) · 2026-08-13 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2512-01739`** · [Quantitative correlations and some problems on prime factors of consecutive integers（arXiv:2512.01739）](<https://arxiv.org/abs/2512.01739>) — arXiv (math.NT) · 2025-12-01 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2208-01229`** · [Some explicit results on the sum of a prime and an almost prime（arXiv:2208.01229）](<https://arxiv.org/abs/2208.01229>) — arXiv (math.NT) · 2022-08-02 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-1902-05065`** · [A Conditional Explicit Result for the Prime Number Theorem in Short Intervals（arXiv:1902.05065）](<https://arxiv.org/abs/1902.05065>) — arXiv (math.NT) · 2019-02-13 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2312-05628`** · [Sharper bounds for the error in the prime number theorem assuming the Riemann Hypothesis（arXiv:2312.05628）](<https://arxiv.org/abs/2312.05628>) — arXiv (math.NT) · 2023-12-09 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2612-07562`** · [Goldbach–Linnik and binary Hua–Goldbach problems with almost equal primes under GRH（arXiv:2612.07562）](<https://arxiv.org/abs/2612.07562>) — arXiv (math.NT) · 2026-12-04 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2612-24886`** · [On the sum of a prime and a square-free number coprime to integers with at most five prime factors（arXiv:2612.24886）](<https://arxiv.org/abs/2612.24886>) — arXiv (math.NT) · 2026-12-15 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-2612-12834`** · [On the ascent of the Goldbach property to semidomains of Laurent series（arXiv:2612.12834）](<https://arxiv.org/abs/2612.12834>) — arXiv (math.NT) · 2026-12-05 · tier B · paper · verified via API
+  - Note: arXiv abs page fetched (2026-12-16); whether cited by the project is marked from the repo README/ROADMAP.
+- **`bg-alpoge-remark`** · [Alpöge's remark: 2026 proofs of RH and GRH (alpo.ge/remark.pdf)](<https://alpo.ge/remark.pdf>) — alpo.ge (author’s personal page) · 2026-11-20 · tier B · article · page fetched
+  - Note: Non-peer-reviewed claim; the project ROADMAP cites a specific commit of leanprover-community/riemann-hypothesis and this PDF.
+- **`bg-mrc-sdu`** · [A Conditional Proof of the Goldbach Conjecture (News from Shandong University’s National Center for High-Level Talent Training in Mathematics)](<https://mrc.sdu.edu.cn/english/info/1018/1514.htm>) — mrc.sdu.edu.cn · 2026-11-13 · tier B · article · page fetched
+  - Note: Page is the English version; raw HTML saved at raw/site\_mrc\_en.html.
+- **`bg-oliveira-verification`** · [Goldbach conjecture verification to 4×10^18 (Oliveira e Silva et al.)](<https://sweet.ua.pt/tos/bib/4.12.html>) — sweet.ua.pt/tos（Tomás Oliveira e Silva） · date unknown · tier B · dataset · search snippet only
+  - Note: The body of this page was not fetched in this session (cited only from the project README), marked search-only; check author/year before citation.
+- **`bg-banks-2612-09198`** · [The Alpöge–Claude proof of the Riemann hypothesis（arXiv:2612.09198）](<https://arxiv.org/abs/2612.09198>) — arXiv · 2026-12-05 · tier B · paper · verified via API
+- **`bg-hassanat-2612-08225`** · [The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's RH（arXiv:2612.08225）](<https://arxiv.org/abs/2612.08225>) — arXiv · 2026-12-04 · tier B · paper · verified via API
+- **`bg-askianakis-2612-00887`** · [Recombining earlier mathematics in an AI-assisted proof: The Alpöge–Claude Lean proof of the Riemann hypothesis（arXiv:2612.00887）](<https://arxiv.org/abs/2612.00887>) — arXiv · 2026-12-01 · tier B · paper · verified via API
+- **`bg-zhou-2612-13303`** · [Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis（arXiv:2612.13303）](<https://arxiv.org/abs/2612.13303>) — arXiv · 2026-12-08 · tier B · paper · verified via API
+- **`bg-holtz-2612-03144`** · [The Riemann Hypothesis for humans（arXiv:2612.03144）](<https://arxiv.org/abs/2612.03144>) — arXiv · 2026-12-02 · tier B · paper · verified via API
+- **`zenodo-24603387`** · [The global 1+2 Goldbach conjecture（vv2）](<https://doi.org/10.5281/zenodo.24603387>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24603387) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24603388`** · [The global 1+2 Goldbach conjecture](<https://doi.org/10.5281/zenodo.24603388>) — Zenodo · 2026-11-27 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24603388) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary. | Our Proof platform record OP10 (fetch attempted 2026-12-16, failed: connection refused/timeout).
+- **`zenodo-24631099`** · [An Explicit All-Range Reduction for the Linnik--Goldbach Problem with Eighteen Powers of Two](<https://doi.org/10.5281/zenodo.24631099>) — Zenodo · 2026-11-28 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24631099) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24631100`** · [An Explicit All-Range Reduction for the Linnik--Goldbach Problem with Eighteen Powers of Two](<https://doi.org/10.5281/zenodo.24631100>) — Zenodo · 2026-11-28 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24631100) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24635813`** · [Quantitative Reflected Binary Chowla, Prime–Möbius Correlations, and Rough Parity](<https://doi.org/10.5281/zenodo.24635813>) — Zenodo · 2026-11-29 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24635813) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24658988`** · [Every sufficiently large even integer is a sum of two primes and four powers of two](<https://doi.org/10.5281/zenodo.24658988>) — Zenodo · 2026-11-29 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24658988) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24676274`** · [The (1+1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight（vv9.3）](<https://doi.org/10.5281/zenodo.24676274>) — Zenodo · 2026-12-02 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24676274) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24739366`** · [An explicit threshold for 1+1.70 in Goldbach's problem and a bound for all even integers](<https://doi.org/10.5281/zenodo.24739366>) — Zenodo · 2026-12-02 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24739366) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24739367`** · [An explicit threshold for 1+1.70 in Goldbach's problem and a bound for all even integers](<https://doi.org/10.5281/zenodo.24739367>) — Zenodo · 2026-12-02 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24739367) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24754998`** · [The (1+1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight（vv9.3）](<https://doi.org/10.5281/zenodo.24754998>) — Zenodo · 2026-12-02 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24754998) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24832945`** · [A bilinear estimate at a Goldbach target: two primes and a small multiplier](<https://doi.org/10.5281/zenodo.24832945>) — Zenodo · 2026-12-04 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24832945) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24867496`** · [The number of prime factors of N − p（vv1）](<https://doi.org/10.5281/zenodo.24867496>) — Zenodo · 2026-12-05 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24867496) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24891695`** · [A Goldbach-type theorem without hypothesis for even integers with a small radical（vv1）](<https://doi.org/10.5281/zenodo.24891695>) — Zenodo · 2026-12-06 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24891695) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24971841`** · [A Lean Formalization of the Binary Corrádi–Kátai Conjecture（vv1.0.2）](<https://doi.org/10.5281/zenodo.24971841>) — Zenodo · 2026-12-11 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24971841) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-24971842`** · [A Lean Formalization of the Binary Corrádi–Kátai Conjecture（vv1.0.0）](<https://doi.org/10.5281/zenodo.24971842>) — Zenodo · 2026-12-08 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.24971842) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25012626`** · [Uniform twin primes, strong binary Goldbach, and Möbius/Liouville estimates in characteristic two (Lean 4)（vv1.0.0）](<https://doi.org/10.5281/zenodo.25012626>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25012626) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25123062`** · [Smooth integers in every interval of square-root length（v1）](<https://doi.org/10.5281/zenodo.25123062>) — Zenodo · 2026-12-12 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25123062) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25123063`** · [Smooth integers in every interval of square-root length（v1）](<https://doi.org/10.5281/zenodo.25123063>) — Zenodo · 2026-12-12 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25123063) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25154771`** · [Granville's Challenge Problem 2000 on smooth numbers in short intervals — Lean 4 proof（vece934792f）](<https://doi.org/10.5281/zenodo.25154771>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25154771) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25154772`** · [Granville's Challenge Problem 2000 on smooth numbers in short intervals — Lean 4 proof（vece934792f）](<https://doi.org/10.5281/zenodo.25154772>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25154772) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25156354`** · [Five squares of odd Gaussian primes: a Lean 4 formalization（v1.0.0）](<https://doi.org/10.5281/zenodo.25156354>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25156354) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25156355`** · [Five squares of odd Gaussian primes: a Lean 4 formalization（v1.0.0）](<https://doi.org/10.5281/zenodo.25156355>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25156355) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181630`** · [Permutations with large adjacent differences (OEIS A179967) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181630>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181630) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181631`** · [Permutations with large adjacent differences (OEIS A179967) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181631>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181631) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181671`** · [The integer Skolem problem and effective zero sets of linear recurrences in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181671>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181671) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181672`** · [The integer Skolem problem and effective zero sets of linear recurrences in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181672>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181672) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181723`** · [Kellner's Bernoulli polynomial denominator conjecture (OEIS A195441) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181723>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181723) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25181724`** · [Kellner's Bernoulli polynomial denominator conjecture (OEIS A195441) in Lean 4（v1.0.0）](<https://doi.org/10.5281/zenodo.25181724>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25181724) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25184003`** · [Uniform twin primes, strong binary Goldbach, and Möbius/Liouville estimates in characteristic two (Lean 4)（vv1.0.0）](<https://doi.org/10.5281/zenodo.25184003>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25184003) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25186663`** · [The global 1+2 Goldbach conjecture（vv2）](<https://doi.org/10.5281/zenodo.25186663>) — Zenodo · 2026-12-14 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25186663) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25232581`** · [Goldbach in Conway's Game of Life: A Lean 4 Formalization of the Equivalence Between the Strong Goldbach Conjecture and Non-Recurrence of a Finite Configuration（v3.0.0）](<https://doi.org/10.5281/zenodo.25232581>) — Zenodo · 2026-12-15 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25232581) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25232582`** · [Goldbach in Conway's Game of Life: A Lean 4 Formalization of the Equivalence Between the Strong Goldbach Conjecture and Non-Recurrence of a Finite Configuration（v3.0.0）](<https://doi.org/10.5281/zenodo.25232582>) — Zenodo · 2026-12-15 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25232582) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25247742`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）](<https://doi.org/10.5281/zenodo.25247742>) — Zenodo · 2026-12-15 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25247742) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25247743`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）](<https://doi.org/10.5281/zenodo.25247743>) — Zenodo · 2026-12-15 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25247743) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zh-002`** · [Chinese Netizens Assemble an AI Legion to Challenge the Goldbach Conjecture; How to View This… (Title Truncated)](<https://www.zhihu.com/question/2111790413757551242>) — Zhihu · Question · date unknown · tier B · question · search snippet only
+  - Note: Question text obtained only from the search snippet; title truncated; date unknown.
+- **`zh-003`** · [The Corrádi–Kátai Conjecture Is Being Formalized Together by the Answerers Who Launched the “Goldbach Project”… (Title Truncated)](<https://www.zhihu.com/question/2113745664840679634>) — Zhihu · Question · date unknown · tier B · question · search snippet only
+  - Note: Question text from search snippet, date unknown; the corresponding project page lists 'Lean formalization of the binary Corrádi–Kátai conjecture' 2026-12-08. | Chinese media table entry media-cn-046 with the same URL merged in: the Corrádi–Kátai conjecture was formalized together by the answerers who launched the 'Goldbach project' (Zhihu question, date unchecked).
+- **`we-003`** · [This Is Too Interesting… @lifesize Launched the “Let’s Prove the Goldbach Conjecture Together” Initiative](<https://weibo.com/1405444722/RtTNTCUuo>) — Weibo · Black Myth X Kui · 2026-12-01 · tier B · post · search snippet only
+  - Note: Published 2026-12-01 08:52
+- **`we-005`** · [I Thought About Why the Riemann Hypothesis Was Proven by AI but the Goldbach Conjecture Hasn’t Been Yet…](<https://weibo.com/3710258141/RtlZswHGM>) — Weibo · USTC Hu Bugui · date unknown · tier B · post · search snippet only
+  - Note: Blogger claims USTC; date unknown (2026-11/12)

@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0.0",
+  "compiled": "2026-12-16",
+  "compiled_by": "yukitakasama",
+  "license": "CC-BY-4.0",
+  "repository": "https://github.com/yukitakasama/goldbach-sources",
+  "canonical_source": "data/sources.json",
+  "source_sha256": "6ab001d1798c6fb05a8a99fd5a9e5d6dd9ee9064f9f83a2a944f3de58c320b0a",
+  "counts": {
+    "total": 339,
+    "listed": 329,
+    "candidates": 10,
+    "by_status": {
+      "listed": 329,
+      "candidate": 10
+    },
+    "by_category": {
+      "official-platform": 19,
+      "github-orgs": 5,
+      "github-repos": 41,
+      "ecosystem-repos": 30,
+      "papers": 4,
+      "background-papers": 21,
+      "zenodo": 34,
+      "english-community": 4,
+      "community-channels": 2,
+      "chinese-media": 61,
+      "social-video": 108
+    },
+    "by_tier": {
+      "A": 48,
+      "B": 132,
+      "C": 136,
+      "D": 13
+    },
+    "candidates_by_tier": {
+      "D": 10
+    },
+    "by_verification": {
+      "api": 135,
+      "page": 117,
+      "search-only": 81,
+      "unverified": 6
+    },
+    "by_language": {
+      "en": 136,
+      "mixed": 23,
+      "zh": 180
+    },
+    "by_type": {
+      "answer": 4,
+      "article": 26,
+      "blog": 4,
+      "commentary": 23,
+      "dataset": 39,
+      "news": 6,
+      "official_page": 15,
+      "other": 9,
+      "paper": 22,
+      "post": 18,
+      "question": 4,
+      "repo": 76,
+      "repost": 28,
+      "social": 6,
+      "video": 57,
+      "video-article": 1,
+      "video-or-note": 1
+    }
+  },
+  "categories": [
+    {
+      "slug": "official-platform",
+      "group": "official-site",
+      "name_zh": "官方平台与公开接口",
+      "name_en": "Official platform & APIs",
+      "count": 19,
+      "jsonl": "data/by-category/01-official-platform.jsonl",
+      "markdown_zh": "data/by-category/01-official-platform.zh-CN.md",
+      "markdown_en": "data/by-category/01-official-platform.en.md"
+    },
+    {
+      "slug": "github-orgs",
+      "group": "github-org",
+      "name_zh": "GitHub 组织与官方账号",
+      "name_en": "GitHub organizations & official accounts",
+      "count": 5,
+      "jsonl": "data/by-category/02-github-orgs.jsonl",
+      "markdown_zh": "data/by-category/02-github-orgs.zh-CN.md",
+      "markdown_en": "data/by-category/02-github-orgs.en.md"
+    },
+    {
+      "slug": "github-repos",
+      "group": "github-repo",
+      "name_zh": "官方 GitHub 仓库",
+      "name_en": "Official GitHub repositories",
+      "count": 41,
+      "jsonl": "data/by-category/03-github-repos.jsonl",
+      "markdown_zh": "data/by-category/03-github-repos.zh-CN.md",
+      "markdown_en": "data/by-category/03-github-repos.en.md"
+    },
+    {
+      "slug": "ecosystem-repos",
+      "group": "ecosystem",
+      "name_zh": "生态与背景仓库",
+      "name_en": "Ecosystem & background repositories",
+      "count": 30,
+      "jsonl": "data/by-category/04-ecosystem-repos.jsonl",
+      "markdown_zh": "data/by-category/04-ecosystem-repos.zh-CN.md",
+      "markdown_en": "data/by-category/04-ecosystem-repos.en.md"
+    },
+    {
+      "slug": "papers",
+      "group": "paper",
+      "name_zh": "项目预印本",
+      "name_en": "Project preprints",
+      "count": 4,
+      "jsonl": "data/by-category/05-papers.jsonl",
+      "markdown_zh": "data/by-category/05-papers.zh-CN.md",
+      "markdown_en": "data/by-category/05-papers.en.md"
+    },
+    {
+      "slug": "background-papers",
+      "group": "background-paper",
+      "name_zh": "背景论文与文献",
+      "name_en": "Background papers & literature",
+      "count": 21,
+      "jsonl": "data/by-category/06-background-papers.jsonl",
+      "markdown_zh": "data/by-category/06-background-papers.zh-CN.md",
+      "markdown_en": "data/by-category/06-background-papers.en.md"
+    },
+    {
+      "slug": "zenodo",
+      "group": "zenodo",
+      "name_zh": "Zenodo 归档",
+      "name_en": "Zenodo archives",
+      "count": 34,
+      "jsonl": "data/by-category/07-zenodo.jsonl",
+      "markdown_zh": "data/by-category/07-zenodo.zh-CN.md",
+      "markdown_en": "data/by-category/07-zenodo.en.md"
+    },
+    {
+      "slug": "english-community",
+      "group": "english-media",
+      "name_zh": "英文社区（Hacker News）",
+      "name_en": "English-language community (Hacker News)",
+      "count": 4,
+      "jsonl": "data/by-category/08-english-community.jsonl",
+      "markdown_zh": "data/by-category/08-english-community.zh-CN.md",
+      "markdown_en": "data/by-category/08-english-community.en.md"
+    },
+    {
+      "slug": "community-channels",
+      "group": "community",
+      "name_zh": "社区渠道（微信 / QQ）",
+      "name_en": "Community channels (WeChat / QQ)",
+      "count": 2,
+      "jsonl": "data/by-category/09-community-channels.jsonl",
+      "markdown_zh": "data/by-category/09-community-channels.zh-CN.md",
+      "markdown_en": "data/by-category/09-community-channels.en.md"
+    },
+    {
+      "slug": "chinese-media",
+      "group": "cn-media",
+      "name_zh": "中文媒体报道与评论",
+      "name_en": "Chinese media coverage & commentary",
+      "count": 61,
+      "jsonl": "data/by-category/10-chinese-media.jsonl",
+      "markdown_zh": "data/by-category/10-chinese-media.zh-CN.md",
+      "markdown_en": "data/by-category/10-chinese-media.en.md"
+    },
+    {
+      "slug": "social-video",
+      "group": "social-video",
+      "name_zh": "视频与社交平台",
+      "name_en": "Video & social platforms",
+      "count": 108,
+      "jsonl": "data/by-category/11-social-video.jsonl",
+      "markdown_zh": "data/by-category/11-social-video.zh-CN.md",
+      "markdown_en": "data/by-category/11-social-video.en.md"
+    }
+  ],
+  "tiers": [
+    {
+      "tier": "A",
+      "count": 48,
+      "legend_zh": "一手官方/项目方原始材料（官网、API、官方仓库、原始报道）",
+      "legend_en": "primary official or project-originated material (official sites, APIs, official repositories, original reporting)",
+      "jsonl": "data/by-tier/A.jsonl",
+      "markdown_zh": "data/by-tier/A.zh-CN.md",
+      "markdown_en": "data/by-tier/A.en.md"
+    },
+    {
+      "tier": "B",
+      "count": 132,
+      "legend_zh": "预印本、Zenodo 归档、官方组织仓库、生态仓库、背景论文、项目关联内容",
+      "legend_en": "preprints, Zenodo archives, official organization repositories, ecosystem repositories, background papers, and project-related content",
+      "jsonl": "data/by-tier/B.jsonl",
+      "markdown_zh": "data/by-tier/B.zh-CN.md",
+      "markdown_en": "data/by-tier/B.en.md"
+    },
+    {
+      "tier": "C",
+      "count": 136,
+      "legend_zh": "转载、评论、自媒体、社区讨论、二手报道",
+      "legend_en": "reposts, commentary, self-media, community discussion, and secondhand reporting",
+      "jsonl": "data/by-tier/C.jsonl",
+      "markdown_zh": "data/by-tier/C.zh-CN.md",
+      "markdown_en": "data/by-tier/C.en.md"
+    },
+    {
+      "tier": "D",
+      "count": 13,
+      "legend_zh": "未核实、仅搜索摘要、个人推测或存疑条目",
+      "legend_en": "unverified, search-snippet-only, personal speculation, or doubtful entries",
+      "jsonl": "data/by-tier/D.jsonl",
+      "markdown_zh": "data/by-tier/D.zh-CN.md",
+      "markdown_en": "data/by-tier/D.en.md"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/sources.json",
+      "format": "json",
+      "entries": 339,
+      "bytes": 295676,
+      "sha256": "6ab001d1798c6fb05a8a99fd5a9e5d6dd9ee9064f9f83a2a944f3de58c320b0a"
+    },
+    {
+      "path": "data/sources.jsonl",
+      "format": "jsonl",
+      "entries": 339,
+      "bytes": 239352,
+      "sha256": "2b85db440f3a4fd37a7f0dbb69cc4d52965fe2597e4860a35a94cf81578d932a"
+    },
+    {
+      "path": "data/sources.csv",
+      "format": "csv",
+      "entries": 339,
+      "bytes": 171122,
+      "sha256": "5c9d10ecad8994f3d0ed741ad71c2b6f99bf53e39bb8e017401aeed779f4fc6a"
+    },
+    {
+      "path": "data/all.zh-CN.md",
+      "format": "markdown",
+      "entries": 339,
+      "bytes": 115175,
+      "sha256": "3e7c4b5fa7960985cd57e4ab2f9074ec42ad1047199faad1cd26af3af0d87c93",
+      "language": "zh"
+    },
+    {
+      "path": "data/all.en.md",
+      "format": "markdown",
+      "entries": 339,
+      "bytes": 125895,
+      "sha256": "32d0448796cab6025cf7f69d6ee78a9f5b91dd9ae95fe0729f7691e3b3baaec2",
+      "language": "en"
+    },
+    {
+      "path": "data/candidates.jsonl",
+      "format": "jsonl",
+      "entries": 10,
+      "bytes": 5053,
+      "sha256": "3dfc85acd1e6cde4dfcf45225c44f5c9519e1f7dc1cee792cd474046fe1281e8"
+    },
+    {
+      "path": "data/candidates.zh-CN.md",
+      "format": "markdown",
+      "entries": 10,
+      "bytes": 2553,
+      "sha256": "a34d16519867a522dc5b19c6b58338460297902cb8c5658fdd58bbfb8be7d57c",
+      "language": "zh"
+    },
+    {
+      "path": "data/candidates.en.md",
+      "format": "markdown",
+      "entries": 10,
+      "bytes": 2721,
+      "sha256": "bbce9bebefd9c0c10451f19827567282f4e76872677d238102f7fe91e889dec6",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/01-official-platform.jsonl",
+      "format": "jsonl",
+      "entries": 19,
+      "bytes": 11272,
+      "sha256": "c52db16cf37c1890bed898c42cee2870f73b6e1785e1b841ede6787fd3bb654b"
+    },
+    {
+      "path": "data/by-category/01-official-platform.zh-CN.md",
+      "format": "markdown",
+      "entries": 19,
+      "bytes": 5526,
+      "sha256": "17d3bb37de435bf6d8b35e801d4f83ac0c12bf950912c25e459e4aa74d29e668",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/01-official-platform.en.md",
+      "format": "markdown",
+      "entries": 19,
+      "bytes": 5762,
+      "sha256": "33c90dfa8ee0c9078ff0b6c3ce67d1107a325de126cbc9dd5a2664f784030cdf",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/02-github-orgs.jsonl",
+      "format": "jsonl",
+      "entries": 5,
+      "bytes": 3488,
+      "sha256": "9c183fe100f1c4a31b3b4fad1e7b64a00074013cb5ede99da9f716f0b3da0929"
+    },
+    {
+      "path": "data/by-category/02-github-orgs.zh-CN.md",
+      "format": "markdown",
+      "entries": 5,
+      "bytes": 1910,
+      "sha256": "b8684c0fcfa320f746e62e24398bce27800d41df487d24bd5b2c09df7fb06e6f",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/02-github-orgs.en.md",
+      "format": "markdown",
+      "entries": 5,
+      "bytes": 1980,
+      "sha256": "e85f58e850220b23a7073ad4c9f9f9ce98d1bbdbc433fbe07740fbd1dbd58506",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/03-github-repos.jsonl",
+      "format": "jsonl",
+      "entries": 41,
+      "bytes": 25135,
+      "sha256": "fb3dc2dc3e1a4d708957e6dbccbd00030cb7e7a9ffd30457f8a5fd7cd2d8f357"
+    },
+    {
+      "path": "data/by-category/03-github-repos.zh-CN.md",
+      "format": "markdown",
+      "entries": 41,
+      "bytes": 13458,
+      "sha256": "018a53f361105fa379e37a94660ba58141222d14f2260dbdc6acc1489c0d5098",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/03-github-repos.en.md",
+      "format": "markdown",
+      "entries": 41,
+      "bytes": 14002,
+      "sha256": "5baf1fe2227b392cf3278db6146fb36c97ea729f30e33fe042acbee54c3c75f5",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/04-ecosystem-repos.jsonl",
+      "format": "jsonl",
+      "entries": 30,
+      "bytes": 18184,
+      "sha256": "1b0db10c2f6abb3c6436eb593b6216c92e5955c2f02eb6a04937bce657bcb745"
+    },
+    {
+      "path": "data/by-category/04-ecosystem-repos.zh-CN.md",
+      "format": "markdown",
+      "entries": 30,
+      "bytes": 9659,
+      "sha256": "18a7d36cea429a0e7043fa099659670e3a751043a0ae9ad48b4bc51b0a76e8f9",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/04-ecosystem-repos.en.md",
+      "format": "markdown",
+      "entries": 30,
+      "bytes": 10072,
+      "sha256": "93966936949394794c2b96d05a7301c8def96cd4461e80c4d6b91c63ec2610eb",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/05-papers.jsonl",
+      "format": "jsonl",
+      "entries": 4,
+      "bytes": 3219,
+      "sha256": "146fab9411d64990dfe9aeade3fe31e8de3a4e3650402fd6ff21712d986f7936"
+    },
+    {
+      "path": "data/by-category/05-papers.zh-CN.md",
+      "format": "markdown",
+      "entries": 4,
+      "bytes": 1839,
+      "sha256": "4cd6f8e89bbaa4bafee7bb1487ad979f238f194ffa286b10f05aec6fa09693ca",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/05-papers.en.md",
+      "format": "markdown",
+      "entries": 4,
+      "bytes": 1969,
+      "sha256": "76b1ecc71f65cbe40e5b324ad50f6243d866f3a80f9eb54a6a42ece910c4e851",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/06-background-papers.jsonl",
+      "format": "jsonl",
+      "entries": 21,
+      "bytes": 13681,
+      "sha256": "94b00047f8c4b7a9275b62c126ab959f49b10fb683b92637efa498e94e7d21eb"
+    },
+    {
+      "path": "data/by-category/06-background-papers.zh-CN.md",
+      "format": "markdown",
+      "entries": 21,
+      "bytes": 6904,
+      "sha256": "14d2a4c7538cec0134e06d1e2faf6f4d81143f981af7a912f946bd88901009c4",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/06-background-papers.en.md",
+      "format": "markdown",
+      "entries": 21,
+      "bytes": 7257,
+      "sha256": "e4eabb6866306da7a21bb0f9844d717a0b5cb0f279cc1f18d57b88d8368c18a5",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/07-zenodo.jsonl",
+      "format": "jsonl",
+      "entries": 34,
+      "bytes": 25668,
+      "sha256": "7469af75007579224f59087ec4e5067f80c08e40110af6f5023c1905613311d0"
+    },
+    {
+      "path": "data/by-category/07-zenodo.zh-CN.md",
+      "format": "markdown",
+      "entries": 34,
+      "bytes": 13423,
+      "sha256": "f3825eac38fd5c54a3c73c71ed3c40c7dfb3bd3d4a12fff435a834dd40dd88a9",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/07-zenodo.en.md",
+      "format": "markdown",
+      "entries": 34,
+      "bytes": 13917,
+      "sha256": "600ed0b37a4b4ae141317deea4f1b9e71abd3fd364eb6ff2d7c711b85217cbf0",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/08-english-community.jsonl",
+      "format": "jsonl",
+      "entries": 4,
+      "bytes": 3151,
+      "sha256": "0ad5005364ca462258d1f68cccdfbdcc7b8b71bce2a6639caefaadc9339d3fa2"
+    },
+    {
+      "path": "data/by-category/08-english-community.zh-CN.md",
+      "format": "markdown",
+      "entries": 4,
+      "bytes": 1870,
+      "sha256": "e9caa19de07b5a9cb1b471dd16ba98d27bd260cb75634852783aca9f677ed77d",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/08-english-community.en.md",
+      "format": "markdown",
+      "entries": 4,
+      "bytes": 2112,
+      "sha256": "39d26942be2b7f878725c626be9073f05401cafb67a9c86769482ae09d2982ee",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/09-community-channels.jsonl",
+      "format": "jsonl",
+      "entries": 2,
+      "bytes": 1256,
+      "sha256": "a5bf682970093c4b167408b518cdd231e28d254dd82775eb44b5581dc17491cf"
+    },
+    {
+      "path": "data/by-category/09-community-channels.zh-CN.md",
+      "format": "markdown",
+      "entries": 2,
+      "bytes": 862,
+      "sha256": "87ad9089c5b8021e48c6efe9d9a4ef1bd8ffa74e1ecfa41113e2064ec6ad1064",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/09-community-channels.en.md",
+      "format": "markdown",
+      "entries": 2,
+      "bytes": 932,
+      "sha256": "250f8d1587c46702c86f69c7e5e13106a25571974951e9e06e500c005e055615",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/10-chinese-media.jsonl",
+      "format": "jsonl",
+      "entries": 61,
+      "bytes": 59059,
+      "sha256": "93c92dd6019af5729f0560276786fd38bfe2da3dc8fb0cc247f4b45dc68493ad"
+    },
+    {
+      "path": "data/by-category/10-chinese-media.zh-CN.md",
+      "format": "markdown",
+      "entries": 61,
+      "bytes": 26256,
+      "sha256": "4002a5f57e9fa23588b86dbbec2e66e07ea2931e34cfc82c6211287fa4719c1c",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/10-chinese-media.en.md",
+      "format": "markdown",
+      "entries": 61,
+      "bytes": 30808,
+      "sha256": "e459b958cf3314ad36bba8624ae95cde37e77b78aea4f029b5902b6870c1d576",
+      "language": "en"
+    },
+    {
+      "path": "data/by-category/11-social-video.jsonl",
+      "format": "jsonl",
+      "entries": 108,
+      "bytes": 70186,
+      "sha256": "a63e6ea71d57caa6e243f6697f032295b89fc0f7a08df612e764fc5db657bed1"
+    },
+    {
+      "path": "data/by-category/11-social-video.zh-CN.md",
+      "format": "markdown",
+      "entries": 108,
+      "bytes": 30014,
+      "sha256": "8366c3397d27d6dc23fea67b7e30fa91c69064e4020677cfdb50189397e0e8fb",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-category/11-social-video.en.md",
+      "format": "markdown",
+      "entries": 108,
+      "bytes": 33569,
+      "sha256": "4f57bf3fb5bcd00c125cbed5060ee315cdd01fd1d1652381129f47a8c8ab3c1d",
+      "language": "en"
+    },
+    {
+      "path": "data/by-tier/A.jsonl",
+      "format": "jsonl",
+      "entries": 48,
+      "bytes": 36271,
+      "sha256": "6fa47fc3fee88c4e4bcf27b22cc043da29c9cc585ced5be520887aca12632df4"
+    },
+    {
+      "path": "data/by-tier/A.zh-CN.md",
+      "format": "markdown",
+      "entries": 48,
+      "bytes": 16419,
+      "sha256": "4a5bbf138903a74069f611ab6b7c92f89877797f465e3c53a78d2a4ce3913ad7",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-tier/A.en.md",
+      "format": "markdown",
+      "entries": 48,
+      "bytes": 18326,
+      "sha256": "732801557a86c2fe1bdb8dc8e375a3fb7758c24eca9719efc5d8fb1da64a09f7",
+      "language": "en"
+    },
+    {
+      "path": "data/by-tier/B.jsonl",
+      "format": "jsonl",
+      "entries": 132,
+      "bytes": 87482,
+      "sha256": "26ebcad19f4dfa18f20559f22cae1f4bf73e107265e5c5164cea2c488c1b2be1"
+    },
+    {
+      "path": "data/by-tier/B.zh-CN.md",
+      "format": "markdown",
+      "entries": 132,
+      "bytes": 44760,
+      "sha256": "2ed9a2a6308bf91e3bd0bc5e6c386ca43e3e64b7ec726ee1c1ba44c7ed5a93f6",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-tier/B.en.md",
+      "format": "markdown",
+      "entries": 132,
+      "bytes": 46766,
+      "sha256": "1377d0936dbec1e5abe012bba7920dbb1a1cb1e568ccec54b8873c9cc10a55e2",
+      "language": "en"
+    },
+    {
+      "path": "data/by-tier/C.jsonl",
+      "format": "jsonl",
+      "entries": 136,
+      "bytes": 100247,
+      "sha256": "1c5751253cc29acd80eaadf8cfa3e3325f99d7b53ae2442468e9bf591d2fbc7b"
+    },
+    {
+      "path": "data/by-tier/C.zh-CN.md",
+      "format": "markdown",
+      "entries": 136,
+      "bytes": 43355,
+      "sha256": "6e961ea41405b9ebc30ddb071f00f526af136bafa8be9d5f4f76fc02f2910d14",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-tier/C.en.md",
+      "format": "markdown",
+      "entries": 136,
+      "bytes": 49427,
+      "sha256": "527e68fad4482f785eb2f8a2f342acd6e0167354a21991a0b84a74ab0004daaf",
+      "language": "en"
+    },
+    {
+      "path": "data/by-tier/D.jsonl",
+      "format": "jsonl",
+      "entries": 13,
+      "bytes": 10299,
+      "sha256": "9e132bf98b59d725de12894d3e096dd02aea977e53ab722bc914fc9d287b15d2"
+    },
+    {
+      "path": "data/by-tier/D.zh-CN.md",
+      "format": "markdown",
+      "entries": 13,
+      "bytes": 4883,
+      "sha256": "2e2f947ce6cba937c1cdf517da77608d3871104bdf97d7c7aa12c06e0c500b12",
+      "language": "zh"
+    },
+    {
+      "path": "data/by-tier/D.en.md",
+      "format": "markdown",
+      "entries": 13,
+      "bytes": 5519,
+      "sha256": "95cb8cfcd47e037cf0fa2c0f3558e5efd567d0b3303a6d359029fb23236d1266",
+      "language": "en"
+    }
+  ]
+}
