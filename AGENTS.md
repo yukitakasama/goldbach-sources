@@ -4,10 +4,10 @@ This file tells AI coding agents how to read, use, and update this repository.
 
 ## What this repository is
 
-A **source registry**: metadata for 339 sources about the Goldbach Conjecture AI-crowdsourcing project (Goldbach Proofs / goldbach.tech, and the independent Our Proof / our-proof.com platform), compiled 2026-12-16. **Metadata only** — no article bodies, abstracts, summaries, or analysis.
+A **source registry**: metadata for 340 sources about the Goldbach Conjecture AI-crowdsourcing project (Goldbach Proofs / goldbach.tech, and the independent Our Proof / our-proof.com platform), compiled 2026-12-16. **Metadata only** — no article bodies, abstracts, summaries, or analysis.
 
 - Canonical file: `data/sources.json` (single source of truth). Every other data file is generated.
-- Records: `items` (329 listed) and `candidates` (10 unverified leads).
+- Records: `items` (330 listed) and `candidates` (10 unverified leads).
 - Schema: `schema/source.schema.json`. Counts and checksums: `data/manifest.json`.
 - Read the Chinese or English README before doing anything non-trivial: `README.md` / `README.en.md`.
 
@@ -28,7 +28,7 @@ A **source registry**: metadata for 339 sources about the Goldbach Conjecture AI
 - **No body text exists here.** To quote or fact-check content, open the original URL. Do not invent quotes, numbers, or abstracts from this metadata.
 - **Verification is as of 2026-12-16.** Links and platform counts may have changed; say "as of the 2026-12-16 snapshot" rather than asserting current state.
 - **IDs are stable.** Use `id` for cross-references; do not renumber records.
-- **Naming rules:** `OurGoldbachProofs` is a real GitHub organization (https://github.com/OurGoldbachProofs, created 2026-12-12, 23 public repositories) — never deny its existence. "Million Youth Goldbach Organization (MYGO)" has no source support in the 339 records; the only related mention is a Bilibili uploader's self-description (anime reference). Do not present MYGO as an official name and do not conflate it with OurGoldbachProofs. Public names: Goldbach Proofs / goldbach.tech and Our Proof / our-proof.com.
+- **Naming rules:** `OurGoldbachProofs` is a real GitHub organization (https://github.com/OurGoldbachProofs, created 2026-12-12, 24 public repositories as of the 2026-12-16 snapshot) — never deny its existence. "Million Youth Goldbach Organization (MYGO)" has no source support in the 340 records; the only related mention is a Bilibili uploader's self-description (anime reference). Do not present MYGO as an official name and do not conflate it with OurGoldbachProofs. Public names: Goldbach Proofs / goldbach.tech and Our Proof / our-proof.com.
 
 ## Hard rules for modifying the data
 

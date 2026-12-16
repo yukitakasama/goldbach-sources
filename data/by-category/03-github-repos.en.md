@@ -1,6 +1,6 @@
-# Official GitHub repositories (41 entries)
+# Official GitHub repositories (42 entries)
 
-> Category `github-repos` · 41 entries · compiled 2026-12-16 · [中文](03-github-repos.zh-CN.md)
+> Category `github-repos` · 42 entries · compiled 2026-12-16 · [中文](03-github-repos.zh-CN.md)
 > [Back to all sources](../all.en.md) · [JSONL](03-github-repos.jsonl) · [README](../../README.en.md)
 
 > Metadata only; no article bodies, abstracts, or analysis.
@@ -87,3 +87,5 @@
   - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
 - **`repo-our-proof-the-global-1-plus-2-goldbach-conjecture`** · [Our-Proof/The-global-1-plus-2-Goldbach-conjecture](<https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture>) — GitHub · 2026-11-27 · tier B · repository · verified via API
   - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-goldbach-harvest`** · [OurGoldbachProofs/goldbach-harvest](<https://github.com/OurGoldbachProofs/goldbach-harvest>) — GitHub · 2026-12-16 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16). Official organization repository; the README describes it as a tool for importing CI-verified Goldbach proof modules (Lean) into a user's own proof repository.

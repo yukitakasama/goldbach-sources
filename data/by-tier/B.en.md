@@ -1,4 +1,4 @@
-# Tier B sources (132 entries)
+# Tier B sources (133 entries)
 
 > Tier B: preprints, Zenodo archives, official organization repositories, ecosystem repositories, background papers, and project-related content.
 > Compiled 2026-12-16 · [中文](B.zh-CN.md) · [Back to all sources](../all.en.md) · [JSONL](B.jsonl)
@@ -83,6 +83,8 @@
   - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
 - **`repo-our-proof-the-global-1-plus-2-goldbach-conjecture`** · [Our-Proof/The-global-1-plus-2-Goldbach-conjecture](<https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture>) — GitHub · 2026-11-27 · tier B · repository · verified via API
   - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-goldbach-harvest`** · [OurGoldbachProofs/goldbach-harvest](<https://github.com/OurGoldbachProofs/goldbach-harvest>) — GitHub · 2026-12-16 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16). Official organization repository; the README describes it as a tool for importing CI-verified Goldbach proof modules (Lean) into a user's own proof repository.
 - **`repo-goldbach-proofs-resources-goldbach-grh-circle-toolkit`** · [goldbach-proofs-resources/goldbach-grh-circle-toolkit](<https://github.com/goldbach-proofs-resources/goldbach-grh-circle-toolkit>) — GitHub · 2026-11-30 · tier B · repository · verified via API
   - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
 - **`repo-goldbach-proofs-resources-fast-lean-kernel`** · [goldbach-proofs-resources/fast-lean-kernel](<https://github.com/goldbach-proofs-resources/fast-lean-kernel>) — GitHub · 2026-12-07 · tier B · repository · verified via API

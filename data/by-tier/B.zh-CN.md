@@ -1,4 +1,4 @@
-# B 级信源（132 条）
+# B 级信源（133 条）
 
 > 层级 B：预印本、Zenodo 归档、官方组织仓库、生态仓库、背景论文、项目关联内容
 > 编译日期 2026-12-16 · [English](B.en.md) · [返回总表](../all.zh-CN.md) · [JSONL](B.jsonl)
@@ -83,6 +83,8 @@
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
 - **`repo-our-proof-the-global-1-plus-2-goldbach-conjecture`** · [Our-Proof/The-global-1-plus-2-Goldbach-conjecture](<https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture>) — GitHub · 2026-11-27 · B 级 · 仓库 · API 实测
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
+- **`repo-ourgoldbachproofs-goldbach-harvest`** · [OurGoldbachProofs/goldbach-harvest](<https://github.com/OurGoldbachProofs/goldbach-harvest>) — GitHub · 2026-12-16 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-16）。官方组织仓库；README 说明其用途为将经 CI 验证的 Goldbach 证明模块（Lean）导入用户自己的证明仓库。
 - **`repo-goldbach-proofs-resources-goldbach-grh-circle-toolkit`** · [goldbach-proofs-resources/goldbach-grh-circle-toolkit](<https://github.com/goldbach-proofs-resources/goldbach-grh-circle-toolkit>) — GitHub · 2026-11-30 · B 级 · 仓库 · API 实测
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
 - **`repo-goldbach-proofs-resources-fast-lean-kernel`** · [goldbach-proofs-resources/fast-lean-kernel](<https://github.com/goldbach-proofs-resources/fast-lean-kernel>) — GitHub · 2026-12-07 · B 级 · 仓库 · API 实测

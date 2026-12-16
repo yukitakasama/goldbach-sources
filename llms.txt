@@ -1,15 +1,15 @@
 # Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry
 
 > A citable, bilingual source index about the "thousands of agents" Goldbach-conjecture project: the main platform Goldbach Proofs (goldbach.tech) and the independent second platform Our Proof (our-proof.com/goldbach), plus related papers, preprints, Zenodo archives, GitHub repositories, media coverage, and video/social posts.
-> Snapshot: 2026-12-16. 339 records = 329 listed sources + 10 unverified candidate leads. Metadata only; no article bodies, abstracts, or analysis.
+> Snapshot: 2026-12-16. 340 records = 330 listed sources + 10 unverified candidate leads. Metadata only; no article bodies, abstracts, or analysis.
 > Repository: https://github.com/yukitakasama/goldbach-sources
 > Compiled by yukitakasama. Data and docs: CC BY 4.0. Scripts: MIT.
 
 ## Machine-readable (preferred)
 
-- [sources.jsonl](https://raw.githubusercontent.com/yukitakasama/goldbach-sources/main/data/sources.jsonl): 339 lines, one record per line, 18 fixed fields. Best for streaming, retrieval, embeddings.
+- [sources.jsonl](https://raw.githubusercontent.com/yukitakasama/goldbach-sources/main/data/sources.jsonl): 340 lines, one record per line, 18 fixed fields. Best for streaming, retrieval, embeddings.
 - [sources.json](https://raw.githubusercontent.com/yukitakasama/goldbach-sources/main/data/sources.json): canonical `{meta, items, candidates}`; includes legends, counts, category order, dedupe notes.
-- [sources.csv](https://raw.githubusercontent.com/yukitakasama/goldbach-sources/main/data/sources.csv): 339 rows, 18 columns.
+- [sources.csv](https://raw.githubusercontent.com/yukitakasama/goldbach-sources/main/data/sources.csv): 340 rows, 18 columns.
 - [manifest.json](https://raw.githubusercontent.com/yukitakasama/goldbach-sources/main/data/manifest.json): counts, every data file with bytes and SHA-256, and source_sha256.
 - [schema/source.schema.json](https://raw.githubusercontent.com/yukitakasama/goldbach-sources/main/schema/source.schema.json): JSON Schema 2020-12.
 - [AGENTS.md](https://raw.githubusercontent.com/yukitakasama/goldbach-sources/main/AGENTS.md): hard rules for AI agents reading or editing this repo.
@@ -17,17 +17,17 @@
 ## Human-readable
 
 - [README.md (Chinese)](https://github.com/yukitakasama/goldbach-sources/blob/main/README.md) · [README.en.md (English)](https://github.com/yukitakasama/goldbach-sources/blob/main/README.en.md)
-- [all.zh-CN.md](https://github.com/yukitakasama/goldbach-sources/blob/main/data/all.zh-CN.md) · [all.en.md](https://github.com/yukitakasama/goldbach-sources/blob/main/data/all.en.md): all 329 listed sources grouped into 11 categories, plus candidates and legends.
+- [all.zh-CN.md](https://github.com/yukitakasama/goldbach-sources/blob/main/data/all.zh-CN.md) · [all.en.md](https://github.com/yukitakasama/goldbach-sources/blob/main/data/all.en.md): all 330 listed sources grouped into 11 categories, plus candidates and legends.
 - [candidates.zh-CN.md](https://github.com/yukitakasama/goldbach-sources/blob/main/data/candidates.zh-CN.md) · [candidates.en.md](https://github.com/yukitakasama/goldbach-sources/blob/main/data/candidates.en.md): 10 unverified leads.
 
 ## Categories (listed counts)
 
-01 official-platform 19 · 02 github-orgs 5 · 03 github-repos 41 · 04 ecosystem-repos 30 · 05 papers 4 · 06 background-papers 21 · 07 zenodo 34 · 08 english-community 4 · 09 community-channels 2 · 10 chinese-media 61 · 11 social-video 108. Files: `data/by-category/<prefix>-<slug>.{jsonl,zh-CN.md,en.md}`.
+01 official-platform 19 · 02 github-orgs 5 · 03 github-repos 42 · 04 ecosystem-repos 30 · 05 papers 4 · 06 background-papers 21 · 07 zenodo 34 · 08 english-community 4 · 09 community-channels 2 · 10 chinese-media 61 · 11 social-video 108. Files: `data/by-category/<prefix>-<slug>.{jsonl,zh-CN.md,en.md}`.
 
 ## Tiers and verification
 
-- Tier A 48: primary official/project-originated material. B 132: preprints, Zenodo, official org repos, ecosystem repos, background papers. C 136: reposts, commentary, self-media, community. D 13 listed + 10 candidates: unverified, snippet-only, speculative, or doubtful.
-- Verification: api 135 (API returned it) · page 117 (page reachable) · search-only 81 (snippet only) · unverified 6. Checked 2026-12-16.
+- Tier A 48: primary official/project-originated material. B 133: preprints, Zenodo, official org repos, ecosystem repos, background papers. C 136: reposts, commentary, self-media, community. D 13 listed + 10 candidates: unverified, snippet-only, speculative, or doubtful.
+- Verification: api 136 (API returned it) · page 117 (page reachable) · search-only 81 (snippet only) · unverified 6. Checked 2026-12-16.
 - Tiers are editorial judgments about source nature; verification describes what the compiler saw. Neither is a truth score.
 
 ## Citation rules
@@ -40,7 +40,7 @@
 
 ## Naming caution
 
-OurGoldbachProofs is a real GitHub organization (https://github.com/OurGoldbachProofs, created 2026-12-12, 23 public repositories, blog goldbach.tech); it is not "Million Youth Goldbach Organization". MYGO / Million Youth Goldbach Organization has no source support among the 339 records; the only related mention is one Bilibili uploader's self-description (anime reference). Public names: Goldbach Proofs (goldbach.tech) and Our Proof (our-proof.com/goldbach, X-Region). Do not conflate OurGoldbachProofs with MYGO.
+OurGoldbachProofs is a real GitHub organization (https://github.com/OurGoldbachProofs, created 2026-12-12, 24 public repositories as of the 2026-12-16 snapshot, blog goldbach.tech); it is not "Million Youth Goldbach Organization". MYGO / Million Youth Goldbach Organization has no source support among the 340 records; the only related mention is one Bilibili uploader's self-description (anime reference). Public names: Goldbach Proofs (goldbach.tech) and Our Proof (our-proof.com/goldbach, X-Region). Do not conflate OurGoldbachProofs with MYGO.
 
 ## License
 

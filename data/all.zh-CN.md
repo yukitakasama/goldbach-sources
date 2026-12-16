@@ -1,6 +1,6 @@
 # 哥德巴赫猜想 AI 众包 / Our Proof 信源总表
 
-> **中文版** · [English](all.en.md) · 编译日期 2026-12-16 · 329 条信源 + 10 条候选线索（未核实）
+> **中文版** · [English](all.en.md) · 编译日期 2026-12-16 · 330 条信源 + 10 条候选线索（未核实）
 > 只收录信源元数据（标题、链接、来源、日期、类型、分级、核验方式与核验备注），不含正文、摘要或分析。
 > [返回仓库主页](../README.md) · [JSONL](sources.jsonl) · [CSV](sources.csv) · [JSON](sources.json) · [JSON Schema](../schema/source.schema.json)
 
@@ -8,7 +8,7 @@
 
 - 01 官方平台与公开接口（19 条）· [单独文件](by-category/01-official-platform.zh-CN.md)
 - 02 GitHub 组织与官方账号（5 条）· [单独文件](by-category/02-github-orgs.zh-CN.md)
-- 03 官方 GitHub 仓库（41 条）· [单独文件](by-category/03-github-repos.zh-CN.md)
+- 03 官方 GitHub 仓库（42 条）· [单独文件](by-category/03-github-repos.zh-CN.md)
 - 04 生态与背景仓库（30 条）· [单独文件](by-category/04-ecosystem-repos.zh-CN.md)
 - 05 项目预印本（4 条）· [单独文件](by-category/05-papers.zh-CN.md)
 - 06 背景论文与文献（21 条）· [单独文件](by-category/06-background-papers.zh-CN.md)
@@ -69,7 +69,7 @@
 - **`org-goldbach-proofs-resources`** · [GitHub 组织：goldbach-proofs-resources（Gold Proofs Third-Party Resources）](<https://github.com/goldbach-proofs-resources>) — GitHub · 2026-12-03 · A 级 · 仓库 · API 实测
   - 备注：注意：Crescent12138/goldbach-grh-circle-toolkit 已迁移/重定向到该组织。
 
-## 03 官方 GitHub 仓库（41 条）
+## 03 官方 GitHub 仓库（42 条）
 
 > [单独文件](by-category/03-github-repos.zh-CN.md) · [JSONL](by-category/03-github-repos.jsonl)
 
@@ -155,6 +155,8 @@
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
 - **`repo-our-proof-the-global-1-plus-2-goldbach-conjecture`** · [Our-Proof/The-global-1-plus-2-Goldbach-conjecture](<https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture>) — GitHub · 2026-11-27 · B 级 · 仓库 · API 实测
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
+- **`repo-ourgoldbachproofs-goldbach-harvest`** · [OurGoldbachProofs/goldbach-harvest](<https://github.com/OurGoldbachProofs/goldbach-harvest>) — GitHub · 2026-12-16 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-16）。官方组织仓库；README 说明其用途为将经 CI 验证的 Goldbach 证明模块（Lean）导入用户自己的证明仓库。
 
 ## 04 生态与背景仓库（30 条）
 

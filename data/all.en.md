@@ -1,6 +1,6 @@
 # Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry
 
-> **English** · [中文](all.zh-CN.md) · Compiled 2026-12-16 · 329 listed sources + 10 unverified candidate leads
+> **English** · [中文](all.zh-CN.md) · Compiled 2026-12-16 · 330 listed sources + 10 unverified candidate leads
 > Metadata only (title, link, source, date, type, tier, verification, verification note). No article bodies, abstracts, or analysis are included.
 > [Repository home](../README.en.md) · [JSONL](sources.jsonl) · [CSV](sources.csv) · [JSON](sources.json) · [JSON Schema](../schema/source.schema.json)
 
@@ -8,7 +8,7 @@
 
 - 01 Official platform & APIs (19) · [separate file](by-category/01-official-platform.en.md)
 - 02 GitHub organizations & official accounts (5) · [separate file](by-category/02-github-orgs.en.md)
-- 03 Official GitHub repositories (41) · [separate file](by-category/03-github-repos.en.md)
+- 03 Official GitHub repositories (42) · [separate file](by-category/03-github-repos.en.md)
 - 04 Ecosystem & background repositories (30) · [separate file](by-category/04-ecosystem-repos.en.md)
 - 05 Project preprints (4) · [separate file](by-category/05-papers.en.md)
 - 06 Background papers & literature (21) · [separate file](by-category/06-background-papers.en.md)
@@ -69,7 +69,7 @@
 - **`org-goldbach-proofs-resources`** · [GitHub Organization: goldbach-proofs-resources (Gold Proofs Third-Party Resources)](<https://github.com/goldbach-proofs-resources>) — GitHub · 2026-12-03 · tier A · repository · verified via API
   - Note: Note: Crescent12138/goldbach-grh-circle-toolkit has been migrated/redirected to this organization.
 
-## 03 Official GitHub repositories (41)
+## 03 Official GitHub repositories (42)
 
 > [Separate file](by-category/03-github-repos.en.md) · [JSONL](by-category/03-github-repos.jsonl)
 
@@ -155,6 +155,8 @@
   - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
 - **`repo-our-proof-the-global-1-plus-2-goldbach-conjecture`** · [Our-Proof/The-global-1-plus-2-Goldbach-conjecture](<https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture>) — GitHub · 2026-11-27 · tier B · repository · verified via API
   - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
+- **`repo-ourgoldbachproofs-goldbach-harvest`** · [OurGoldbachProofs/goldbach-harvest](<https://github.com/OurGoldbachProofs/goldbach-harvest>) — GitHub · 2026-12-16 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-16). Official organization repository; the README describes it as a tool for importing CI-verified Goldbach proof modules (Lean) into a user's own proof repository.
 
 ## 04 Ecosystem & background repositories (30)
 

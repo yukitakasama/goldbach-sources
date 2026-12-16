@@ -1,6 +1,6 @@
-# 官方 GitHub 仓库（41 条）
+# 官方 GitHub 仓库（42 条）
 
-> 类别 `github-repos` · 41 条 · 编译日期 2026-12-16 · [English](03-github-repos.en.md)
+> 类别 `github-repos` · 42 条 · 编译日期 2026-12-16 · [English](03-github-repos.en.md)
 > [返回总表](../all.zh-CN.md) · [JSONL](03-github-repos.jsonl) · [README](../../README.md)
 
 > 只收录信源元数据，不含正文、摘要或分析。
@@ -87,3 +87,5 @@
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
 - **`repo-our-proof-the-global-1-plus-2-goldbach-conjecture`** · [Our-Proof/The-global-1-plus-2-Goldbach-conjecture](<https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture>) — GitHub · 2026-11-27 · B 级 · 仓库 · API 实测
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
+- **`repo-ourgoldbachproofs-goldbach-harvest`** · [OurGoldbachProofs/goldbach-harvest](<https://github.com/OurGoldbachProofs/goldbach-harvest>) — GitHub · 2026-12-16 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-16）。官方组织仓库；README 说明其用途为将经 CI 验证的 Goldbach 证明模块（Lean）导入用户自己的证明仓库。

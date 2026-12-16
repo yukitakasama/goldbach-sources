@@ -2,7 +2,7 @@
 
 **中文** · [English](README.en.md)
 
-> 2026-12-16 快照 · **339 条记录**（329 条已列信源 + 10 条未核实候选线索）· 11 个分类 · A–D 四级 · 中英双语
+> 2026-12-16 快照 · **340 条记录**（330 条已列信源 + 10 条未核实候选线索）· 11 个分类 · A–D 四级 · 中英双语
 >
 > 面向 Wiki 编写者、研究者和 AI 编程助手的**可引用信源索引**。只收录信源元数据（标题、链接、来源、日期、类型、分级、核验方式、核验备注），**不收录正文、摘要或分析**。
 
@@ -12,10 +12,10 @@
 
 | 项目 | 数量 |
 |---|---:|
-| 记录总数 | 339（329 已列 + 10 候选） |
-| 已列信源层级 | A 48 · B 132 · C 136 · D 13 |
-| 核验方式（全部 339 条） | api 135 · page 117 · search-only 81 · unverified 6 |
-| 标题语言（按原文启发式） | 中文 180 · 英文 136 · 混合 23 |
+| 记录总数 | 340（330 已列 + 10 候选） |
+| 已列信源层级 | A 48 · B 133 · C 136 · D 13 |
+| 核验方式（全部 340 条） | api 136 · page 117 · search-only 81 · unverified 6 |
+| 标题语言（按原文启发式） | 中文 180 · 英文 137 · 混合 23 |
 | 分类 | 11 个已列分类 + candidates |
 | 无 URL 的记录 | 6 条（元数据保留，链接缺失） |
 
@@ -23,7 +23,7 @@
 
 - **全部信源（中文）**：[data/all.zh-CN.md](data/all.zh-CN.md) · **全部信源（English）**：[data/all.en.md](data/all.en.md)
 - **候选标题/线索（未核实，不可当事实引用）**：[data/candidates.zh-CN.md](data/candidates.zh-CN.md) · [English](data/candidates.en.md)
-- **机器可读**：[data/sources.json](data/sources.json)（规范源）· [data/sources.jsonl](data/sources.jsonl)（339 行，每行一条）· [data/sources.csv](data/sources.csv)
+- **机器可读**：[data/sources.json](data/sources.json)（规范源）· [data/sources.jsonl](data/sources.jsonl)（340 行，每行一条）· [data/sources.csv](data/sources.csv)
 - **文件清单与校验和**：[data/manifest.json](data/manifest.json)
 
 > 本表是**信源索引**，不是事实核查报告，也不构成对条目内容的背书。A/B/C/D 分级与核验方式见 [分级说明](#分级与核验说明)。
@@ -34,7 +34,7 @@
 
 - **01 官方平台与公开接口**（19）· [中文](data/by-category/01-official-platform.zh-CN.md) · [English](data/by-category/01-official-platform.en.md) · [JSONL](data/by-category/01-official-platform.jsonl)
 - **02 GitHub 组织与官方账号**（5）· [中文](data/by-category/02-github-orgs.zh-CN.md) · [English](data/by-category/02-github-orgs.en.md) · [JSONL](data/by-category/02-github-orgs.jsonl)
-- **03 官方 GitHub 仓库**（41）· [中文](data/by-category/03-github-repos.zh-CN.md) · [English](data/by-category/03-github-repos.en.md) · [JSONL](data/by-category/03-github-repos.jsonl)
+- **03 官方 GitHub 仓库**（42）· [中文](data/by-category/03-github-repos.zh-CN.md) · [English](data/by-category/03-github-repos.en.md) · [JSONL](data/by-category/03-github-repos.jsonl)
 - **04 生态与背景仓库**（30）· [中文](data/by-category/04-ecosystem-repos.zh-CN.md) · [English](data/by-category/04-ecosystem-repos.en.md) · [JSONL](data/by-category/04-ecosystem-repos.jsonl)
 - **05 项目预印本**（4）· [中文](data/by-category/05-papers.zh-CN.md) · [English](data/by-category/05-papers.en.md) · [JSONL](data/by-category/05-papers.jsonl)
 - **06 背景论文与文献**（21）· [中文](data/by-category/06-background-papers.zh-CN.md) · [English](data/by-category/06-background-papers.en.md) · [JSONL](data/by-category/06-background-papers.jsonl)
@@ -47,7 +47,7 @@
 ## 按层级与核验方式
 
 - **A 级**（48）：一手官方/项目方原始材料（官网、API、官方仓库、原始报道）· [中文](data/by-tier/A.zh-CN.md) · [English](data/by-tier/A.en.md) · [JSONL](data/by-tier/A.jsonl)
-- **B 级**（132）：预印本、Zenodo 归档、官方组织仓库、生态仓库、背景论文、项目关联内容 · [中文](data/by-tier/B.zh-CN.md) · [English](data/by-tier/B.en.md) · [JSONL](data/by-tier/B.jsonl)
+- **B 级**（133）：预印本、Zenodo 归档、官方组织仓库、生态仓库、背景论文、项目关联内容 · [中文](data/by-tier/B.zh-CN.md) · [English](data/by-tier/B.en.md) · [JSONL](data/by-tier/B.jsonl)
 - **C 级**（136）：转载、评论、自媒体、社区讨论、二手报道 · [中文](data/by-tier/C.zh-CN.md) · [English](data/by-tier/C.en.md) · [JSONL](data/by-tier/C.jsonl)
 - **D 级**（13 已列 + 10 候选）：未核实、仅搜索摘要、个人推测或存疑条目 · [中文](data/by-tier/D.zh-CN.md) · [English](data/by-tier/D.en.md) · [JSONL](data/by-tier/D.jsonl)
 - **候选线索**（10）：全部为 D 级、未核实，**不进入正文引用** · [中文](data/candidates.zh-CN.md) · [English](data/candidates.en.md) · [JSONL](data/candidates.jsonl)
@@ -63,7 +63,7 @@
 
 **核验方式**（核验日期 2026-12-16）
 
-- **api** — 通过 API 实测，接口返回了该记录（135 条）。
+- **api** — 通过 API 实测，接口返回了该记录（136 条）。
 - **page** — 页面抓取/可达（117 条）。
 - **search-only** — 仅搜索摘要，未打开页面核实（81 条）。
 - **unverified** — 未核实（6 条）。
@@ -87,8 +87,8 @@
 │   └── validate.py           校验规范源、派生文件、清单与相对链接
 └── data/
     ├── sources.json          规范源：{meta, items, candidates}
-    ├── sources.jsonl         339 行，每行一条记录（含候选）
-    ├── sources.csv           339 行，18 列
+    ├── sources.jsonl         340 行，每行一条记录（含候选）
+    ├── sources.csv           340 行，18 列
     ├── manifest.json         计数、文件列表、字节数、SHA-256
     ├── all.zh-CN.md          全部条目 + 分类/候选/图例（中文）
     ├── all.en.md             全部条目 + 分类/候选/图例（English）
@@ -168,8 +168,8 @@
 
 ### 名称说明
 
-- **OurGoldbachProofs 确实存在**：GitHub 上有一个名为 [OurGoldbachProofs](https://github.com/OurGoldbachProofs) 的组织（2026-12-12 创建，23 个公开仓库，登记 blog 指向 goldbach.tech；仓库含 `Our-Proof-Nero`、`anon-manuscript` 等）。见 [02 GitHub 组织](data/by-category/02-github-orgs.zh-CN.md) 与 [03 官方 GitHub 仓库](data/by-category/03-github-repos.zh-CN.md)。它是真实存在的 GitHub 组织，**不是**“Million Youth Goldbach Organization”。
-- **MYGO / Million Youth Goldbach Organization 无信源支持**：在已收录的 339 条记录中，没有任何来源把它作为组织名使用；本次检索中唯一相关处是 B 站 UP 主 NappuHidda 的个人自称（“爱祥科技 mygo 区 UP 主”，动画梗，见 `bi-005` 的原始简介），不能当组织名。
+- **OurGoldbachProofs 确实存在**：GitHub 上有一个名为 [OurGoldbachProofs](https://github.com/OurGoldbachProofs) 的组织（2026-12-12 创建；截至 2026-12-16 快照有 24 个公开仓库，登记 blog 指向 goldbach.tech；仓库含 `Our-Proof-Nero`、`goldbach-harvest` 等）。见 [02 GitHub 组织](data/by-category/02-github-orgs.zh-CN.md) 与 [03 官方 GitHub 仓库](data/by-category/03-github-repos.zh-CN.md)。它是真实存在的 GitHub 组织，**不是**“Million Youth Goldbach Organization”。
+- **MYGO / Million Youth Goldbach Organization 无信源支持**：在已收录的 340 条记录中，没有任何来源把它作为组织名使用；本次检索中唯一相关处是 B 站 UP 主 NappuHidda 的个人自称（“爱祥科技 mygo 区 UP 主”，动画梗，见 `bi-005` 的原始简介），不能当组织名。
 - **可核实的公开名称**：主项目 **Goldbach Proofs**（goldbach.tech）；独立第二平台 **Our Proof**（our-proof.com/goldbach，由 X-Region 发起）。
 
 编写 Wiki 时请区分 OurGoldbachProofs（真实 GitHub 组织）与 MYGO（传闻名称，无信源支持），不要把两者混为一谈，也不要把 MYGO 写成官方组织名。

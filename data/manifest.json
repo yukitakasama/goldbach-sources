@@ -5,19 +5,19 @@
   "license": "CC-BY-4.0",
   "repository": "https://github.com/yukitakasama/goldbach-sources",
   "canonical_source": "data/sources.json",
-  "source_sha256": "6ab001d1798c6fb05a8a99fd5a9e5d6dd9ee9064f9f83a2a944f3de58c320b0a",
+  "source_sha256": "f5a74dd4566cea1a5e72adc62abe62ed54f6b9f23630c080d3e0be121a15a308",
   "counts": {
-    "total": 339,
-    "listed": 329,
+    "total": 340,
+    "listed": 330,
     "candidates": 10,
     "by_status": {
-      "listed": 329,
+      "listed": 330,
       "candidate": 10
     },
     "by_category": {
       "official-platform": 19,
       "github-orgs": 5,
-      "github-repos": 41,
+      "github-repos": 42,
       "ecosystem-repos": 30,
       "papers": 4,
       "background-papers": 21,
@@ -29,7 +29,7 @@
     },
     "by_tier": {
       "A": 48,
-      "B": 132,
+      "B": 133,
       "C": 136,
       "D": 13
     },
@@ -37,13 +37,13 @@
       "D": 10
     },
     "by_verification": {
-      "api": 135,
+      "api": 136,
       "page": 117,
       "search-only": 81,
       "unverified": 6
     },
     "by_language": {
-      "en": 136,
+      "en": 137,
       "mixed": 23,
       "zh": 180
     },
@@ -59,7 +59,7 @@
       "paper": 22,
       "post": 18,
       "question": 4,
-      "repo": 76,
+      "repo": 77,
       "repost": 28,
       "social": 6,
       "video": 57,
@@ -93,7 +93,7 @@
       "group": "github-repo",
       "name_zh": "官方 GitHub 仓库",
       "name_en": "Official GitHub repositories",
-      "count": 41,
+      "count": 42,
       "jsonl": "data/by-category/03-github-repos.jsonl",
       "markdown_zh": "data/by-category/03-github-repos.zh-CN.md",
       "markdown_en": "data/by-category/03-github-repos.en.md"
@@ -191,7 +191,7 @@
     },
     {
       "tier": "B",
-      "count": 132,
+      "count": 133,
       "legend_zh": "预印本、Zenodo 归档、官方组织仓库、生态仓库、背景论文、项目关联内容",
       "legend_en": "preprints, Zenodo archives, official organization repositories, ecosystem repositories, background papers, and project-related content",
       "jsonl": "data/by-tier/B.jsonl",
@@ -221,38 +221,38 @@
     {
       "path": "data/sources.json",
       "format": "json",
-      "entries": 339,
-      "bytes": 295676,
-      "sha256": "6ab001d1798c6fb05a8a99fd5a9e5d6dd9ee9064f9f83a2a944f3de58c320b0a"
+      "entries": 340,
+      "bytes": 296603,
+      "sha256": "f5a74dd4566cea1a5e72adc62abe62ed54f6b9f23630c080d3e0be121a15a308"
     },
     {
       "path": "data/sources.jsonl",
       "format": "jsonl",
-      "entries": 339,
-      "bytes": 239352,
-      "sha256": "2b85db440f3a4fd37a7f0dbb69cc4d52965fe2597e4860a35a94cf81578d932a"
+      "entries": 340,
+      "bytes": 240125,
+      "sha256": "78adec37a37598b7eca1a89a706b5c04a5d7910739e7ed21f8e1aed48a845e7c"
     },
     {
       "path": "data/sources.csv",
       "format": "csv",
-      "entries": 339,
-      "bytes": 171122,
-      "sha256": "5c9d10ecad8994f3d0ed741ad71c2b6f99bf53e39bb8e017401aeed779f4fc6a"
+      "entries": 340,
+      "bytes": 171692,
+      "sha256": "97d0bf658ad9405fd05f46e5a2b9fa27ff5289b83e1de0934186f93423a94baa"
     },
     {
       "path": "data/all.zh-CN.md",
       "format": "markdown",
-      "entries": 339,
-      "bytes": 115175,
-      "sha256": "3e7c4b5fa7960985cd57e4ab2f9074ec42ad1047199faad1cd26af3af0d87c93",
+      "entries": 340,
+      "bytes": 115561,
+      "sha256": "2c5313853328dd4275294b8c4d6c3f52f9d0d83e7c7a393078068b8c85a6ff26",
       "language": "zh"
     },
     {
       "path": "data/all.en.md",
       "format": "markdown",
-      "entries": 339,
-      "bytes": 125895,
-      "sha256": "32d0448796cab6025cf7f69d6ee78a9f5b91dd9ae95fe0729f7691e3b3baaec2",
+      "entries": 340,
+      "bytes": 126310,
+      "sha256": "4fafa192be0aec18636626a481ec1847d92e1d886d57d23154b2b12901537dcb",
       "language": "en"
     },
     {
@@ -327,24 +327,24 @@
     {
       "path": "data/by-category/03-github-repos.jsonl",
       "format": "jsonl",
-      "entries": 41,
-      "bytes": 25135,
-      "sha256": "fb3dc2dc3e1a4d708957e6dbccbd00030cb7e7a9ffd30457f8a5fd7cd2d8f357"
+      "entries": 42,
+      "bytes": 25908,
+      "sha256": "de8bb6a2d7ecfde32a84e9e835770c245d158c92d7745eb76d11e28d5a10abd6"
     },
     {
       "path": "data/by-category/03-github-repos.zh-CN.md",
       "format": "markdown",
-      "entries": 41,
-      "bytes": 13458,
-      "sha256": "018a53f361105fa379e37a94660ba58141222d14f2260dbdc6acc1489c0d5098",
+      "entries": 42,
+      "bytes": 13844,
+      "sha256": "f27f7f5f146facc06d905bdc2b25bb323772519c427ce6d07d5f9fe730ad8ece",
       "language": "zh"
     },
     {
       "path": "data/by-category/03-github-repos.en.md",
       "format": "markdown",
-      "entries": 41,
-      "bytes": 14002,
-      "sha256": "5baf1fe2227b392cf3278db6146fb36c97ea729f30e33fe042acbee54c3c75f5",
+      "entries": 42,
+      "bytes": 14417,
+      "sha256": "d7c61014fb597aed23b37b8ebaf8660456a249d47f132c7234ce6f31d44ab1b7",
       "language": "en"
     },
     {
@@ -557,24 +557,24 @@
     {
       "path": "data/by-tier/B.jsonl",
       "format": "jsonl",
-      "entries": 132,
-      "bytes": 87482,
-      "sha256": "26ebcad19f4dfa18f20559f22cae1f4bf73e107265e5c5164cea2c488c1b2be1"
+      "entries": 133,
+      "bytes": 88255,
+      "sha256": "9e5d2e8685f6791eb72f872c2b075251164b417a1f21644ae258ca48fc250e8d"
     },
     {
       "path": "data/by-tier/B.zh-CN.md",
       "format": "markdown",
-      "entries": 132,
-      "bytes": 44760,
-      "sha256": "2ed9a2a6308bf91e3bd0bc5e6c386ca43e3e64b7ec726ee1c1ba44c7ed5a93f6",
+      "entries": 133,
+      "bytes": 45146,
+      "sha256": "c6099b0a9aa4b3cd8f8ca0ba3d30fcb66bc6d10746cb4db34041253c8c35e2ea",
       "language": "zh"
     },
     {
       "path": "data/by-tier/B.en.md",
       "format": "markdown",
-      "entries": 132,
-      "bytes": 46766,
-      "sha256": "1377d0936dbec1e5abe012bba7920dbb1a1cb1e568ccec54b8873c9cc10a55e2",
+      "entries": 133,
+      "bytes": 47181,
+      "sha256": "edd31a33a170775ebc41664ae88382e3d2291a757592d900be407cc85c70d07b",
       "language": "en"
     },
     {
