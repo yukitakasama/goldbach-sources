@@ -1,6 +1,6 @@
-# Zenodo 归档（34 条）
+# Zenodo 归档（39 条）
 
-> 类别 `zenodo` · 34 条 · 编译日期 2026-12-16 · [English](07-zenodo.en.md)
+> 类别 `zenodo` · 39 条 · 编译日期 2026-12-19 · [English](07-zenodo.en.md)
 > [返回总表](../all.zh-CN.md) · [JSONL](07-zenodo.jsonl) · [README](../../README.md)
 
 > 只收录信源元数据，不含正文、摘要或分析。
@@ -73,3 +73,13 @@
   - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25247742）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
 - **`zenodo-25247743`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）](<https://doi.org/10.5281/zenodo.25247743>) — Zenodo · 2026-12-15 · B 级 · 数据集 · API 实测
   - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25247743）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
+- **`zenodo-25158371`** · [Number Theory Tools and Formal Reductions（vv1.0.0）](<https://doi.org/10.5281/zenodo.25158371>) — Zenodo · 2026-12-13 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25158371）抓取（2026-12-19）；version v1.0.0，relatedIdentifiers 显示 HasVersion 10.5281/zenodo.25158372；2026-12-16 快照未收录。
+- **`zenodo-25158372`** · [Number Theory Tools and Formal Reductions（vv1.0.0）](<https://doi.org/10.5281/zenodo.25158372>) — Zenodo · 2026-12-13 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25158372）抓取（2026-12-19）；version v1.0.0，relatedIdentifiers 显示 IsVersionOf 10.5281/zenodo.25158371；2026-12-16 快照未收录。
+- **`zenodo-25311285`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-17）](<https://doi.org/10.5281/zenodo.25311285>) — Zenodo · 2026-12-17 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25311285）抓取（2026-12-19）；version daily-2026-12-17，IsVersionOf 10.5281/zenodo.25247742；2026-12-16 快照未收录。
+- **`zenodo-25361163`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-18）](<https://doi.org/10.5281/zenodo.25361163>) — Zenodo · 2026-12-17 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25361163）抓取（2026-12-19）；version daily-2026-12-18，IsVersionOf 10.5281/zenodo.25247742；2026-12-16 快照未收录。
+- **`zenodo-25400259`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-19）](<https://doi.org/10.5281/zenodo.25400259>) — Zenodo · 2026-12-18 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25400259）抓取（2026-12-19）；version daily-2026-12-19，IsVersionOf 10.5281/zenodo.25247742；2026-12-16 快照未收录。

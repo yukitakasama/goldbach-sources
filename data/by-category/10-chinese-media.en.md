@@ -1,6 +1,6 @@
 # Chinese media coverage & commentary (61 entries)
 
-> Category `chinese-media` · 61 entries · compiled 2026-12-16 · [中文](10-chinese-media.zh-CN.md)
+> Category `chinese-media` · 61 entries · compiled 2026-12-19 · [中文](10-chinese-media.zh-CN.md)
 > [Back to all sources](../all.en.md) · [JSONL](10-chinese-media.jsonl) · [README](../../README.en.md)
 
 > Metadata only; no article bodies, abstracts, or analysis.

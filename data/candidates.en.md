@@ -1,7 +1,7 @@
 # Unverified candidate leads (10 entries)
 
 > **Unverified leads; do not cite them as established facts.** All come from search snippets or pages that could not be opened, and all are tier D.
-> Compiled 2026-12-16 · [中文](candidates.zh-CN.md) · [Back to all sources](all.en.md) · [JSONL](candidates.jsonl)
+> Compiled 2026-12-19 · [中文](candidates.zh-CN.md) · [Back to all sources](all.en.md) · [JSONL](candidates.jsonl)
 
 > Metadata only; a candidate lead is not a verified fact.
 

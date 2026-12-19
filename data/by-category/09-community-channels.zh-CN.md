@@ -1,6 +1,6 @@
 # 社区渠道（微信 / QQ）（2 条）
 
-> 类别 `community-channels` · 2 条 · 编译日期 2026-12-16 · [English](09-community-channels.en.md)
+> 类别 `community-channels` · 2 条 · 编译日期 2026-12-19 · [English](09-community-channels.en.md)
 > [返回总表](../all.zh-CN.md) · [JSONL](09-community-channels.jsonl) · [README](../../README.md)
 
 > 只收录信源元数据，不含正文、摘要或分析。

@@ -1,7 +1,7 @@
 # Tier D sources (13 entries)
 
 > Tier D: unverified, search-snippet-only, personal speculation, or doubtful entries.
-> Compiled 2026-12-16 · [中文](D.zh-CN.md) · [Back to all sources](../all.en.md) · [JSONL](D.jsonl)
+> Compiled 2026-12-19 · [中文](D.zh-CN.md) · [Back to all sources](../all.en.md) · [JSONL](D.jsonl)
 > Note: in addition to the listed tier-D entries, there are 10 unverified candidate leads in [candidates.en.md](../candidates.en.md).
 
 - **`bg-chen-1966-1973`** · Chen Jingrun’s 1+2 Theorem: On the representation of a large even integer as the sum of a prime and the product of at most two primes (1966/1973) — Science Bulletin (1966) / Science China (1973) · 1966 · tier D · paper · search snippet only
@@ -24,9 +24,9 @@
   - Note: Bilibili video; 360 returned only title and URL; date/uploader unchecked; the video by 'Analysis enthusiasts' confirming 1+2 is mentioned in the Toutiao article by 'Chiyu de Gua'.
 - **`bi-003`** · [An Original Clever Proof of the Goldbach Conjecture](<https://www.bilibili.com/video/BV1EbsQ6rEw7/>) — Bilibili · Twin Prime Cui Kun Theorem · 2026-11-18 · tier D · video · page fetched
   - Note: The same uploader's channel previously posted similar self-proof videos; not project content, not recognized by the mathematics community.
-- **`zh-007`** · [Answer: Chinese Netizens Assemble an AI Legion to Challenge the Goldbach Conjecture… (Answerer Not Retrieved, 7 Days Ago)](<https://www.zhihu.com/question/2111790413757551242/answer/2113959344350012234>) — Zhihu · Answer · date unknown · tier D · answer · search snippet only
-  - Note: Title/time only; body 403.
-- **`zh-008`** · [Answer: Chinese Netizens Assemble an AI Legion to Challenge the Goldbach Conjecture… (Answerer Not Retrieved, 2111815525768619087)](<https://www.zhihu.com/question/2111790413757551242/answer/2111815525768619087>) — Zhihu · Answer · date unknown · tier D · answer · search snippet only
-  - Note: URL and citation relationship only.
+- **`zh-007`** · [Answer: Chinese Netizens Assemble an AI Legion to Challenge the Goldbach Conjecture: How to Understand the Significance of This Collaborative Model? (Zhihu user)](<https://www.zhihu.com/question/2111790413757551242/answer/2113959344350012234>) — Zhihu · Answer · 2026-12-09 · tier D · answer · page fetched
+  - Note: 2026-12-16 snapshot recorded as search-only (title/time only); page verified on 2026-12-19: answered 2026-12-09 11:33 CST, answerer shown as 'Zhihu user', showing 3 upvotes.
+- **`zh-008`** · [Answer: Chinese Netizens Assemble an AI Legion to Challenge the Goldbach Conjecture: How to Understand the Significance of This Collaborative Model? (Chasing Flames)](<https://www.zhihu.com/question/2111790413757551242/answer/2111815525768619087>) — Zhihu · Answer · 2026-12-03 · tier D · answer · page fetched
+  - Note: 2026-12-16 snapshot recorded as search-only (URL and citation relationship only); page verified on 2026-12-19: answered by Chasing Flames at 2026-12-03 13:34 CST, showing 12 upvotes.
 - **`we-017`** · [A Neural-Synthetic Proof of the Goldbach Conjecture: From Two Papers to a Near-Proof State](<https://weibo.com/1293527603/R7TkQdGSr>) — Weibo · Ding Xiaomao’s World · 2026-07-09 · tier D · post · search snippet only
   - Note: 2026-07-09; title and content clearly not mainstream mathematics; network-ecology sample only

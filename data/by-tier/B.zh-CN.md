@@ -1,7 +1,7 @@
-# B 级信源（133 条）
+# B 级信源（156 条）
 
 > 层级 B：预印本、Zenodo 归档、官方组织仓库、生态仓库、背景论文、项目关联内容
-> 编译日期 2026-12-16 · [English](B.en.md) · [返回总表](../all.zh-CN.md) · [JSONL](B.jsonl)
+> 编译日期 2026-12-19 · [English](B.en.md) · [返回总表](../all.zh-CN.md) · [JSONL](B.jsonl)
 
 - **`repo-goldbach-proofs-goldbach-ci`** · [Goldbach-Proofs/goldbach-ci](<https://github.com/Goldbach-Proofs/goldbach-ci>) — GitHub · 2026-12-02 · B 级 · 仓库 · API 实测
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
@@ -85,6 +85,20 @@
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
 - **`repo-ourgoldbachproofs-goldbach-harvest`** · [OurGoldbachProofs/goldbach-harvest](<https://github.com/OurGoldbachProofs/goldbach-harvest>) — GitHub · 2026-12-16 · B 级 · 仓库 · API 实测
   - 备注：GitHub API 抓取（2026-12-16）。官方组织仓库；README 说明其用途为将经 CI 验证的 Goldbach 证明模块（Lean）导入用户自己的证明仓库。
+- **`repo-ourgoldbachproofs-condensed-analytic-lean`** · [OurGoldbachProofs/condensed-analytic-lean](<https://github.com/OurGoldbachProofs/condensed-analytic-lean>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Clausen–Scholze condensed mathematics, gaseous rings, Harbater–Scholze PID, Habiro cross-prime gluing, and light solid modules in Lean 4.36.0
+- **`repo-ourgoldbachproofs-hypergraph-matching-tools`** · [OurGoldbachProofs/hypergraph-matching-tools](<https://github.com/OurGoldbachProofs/hypergraph-matching-tools>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Hypergraph matching polynomials, zero-free complex polydiscs, Fuss–Catalan hypermatching pressure, and bipartite/container combinatorics in Lean 4.36.0
+- **`repo-ourgoldbachproofs-fon-der-flaass-bound`** · [OurGoldbachProofs/fon-der-flaass-bound](<https://github.com/OurGoldbachProofs/fon-der-flaass-bound>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 proof of the exact Fon-Der-Flaass triple bound on 3n vertices for oriented graphs with no induced directed four-cycle.
+- **`repo-ourgoldbachproofs-green-56-uniform-exponent`** · [OurGoldbachProofs/green-56-uniform-exponent](<https://github.com/OurGoldbachProofs/green-56-uniform-exponent>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 counterexample to a prime-independent exponent in the Gowers inverse bound at s = 2, with a prime-dependent prefactor allowed.
+- **`repo-ourgoldbachproofs-green-40-linear-covering`** · [OurGoldbachProofs/green-40-linear-covering](<https://github.com/OurGoldbachProofs/green-40-linear-covering>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 refutation of the all-length divergence variant of Green 40, with limsup density at most 8 for every positive radius.
+- **`repo-ourgoldbachproofs-topology-selection-and-covering`** · [OurGoldbachProofs/topology-selection-and-covering](<https://github.com/OurGoldbachProofs/topology-selection-and-covering>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 proofs and counterexamples for problems 361, 383, 388, 389, 391 (two variants) and 478 (under ℵω \< 𝔠) from Open Problems in Topology II.
+- **`repo-ourgoldbachproofs-permutation-avoidance-game`** · [OurGoldbachProofs/permutation-avoidance-game](<https://github.com/OurGoldbachProofs/permutation-avoidance-game>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 proofs of the reverse-reply strategy and second-player win for each fixed pattern length k ≥ 3 and all sufficiently large n.
 - **`repo-goldbach-proofs-resources-goldbach-grh-circle-toolkit`** · [goldbach-proofs-resources/goldbach-grh-circle-toolkit](<https://github.com/goldbach-proofs-resources/goldbach-grh-circle-toolkit>) — GitHub · 2026-11-30 · B 级 · 仓库 · API 实测
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
 - **`repo-goldbach-proofs-resources-fast-lean-kernel`** · [goldbach-proofs-resources/fast-lean-kernel](<https://github.com/goldbach-proofs-resources/fast-lean-kernel>) — GitHub · 2026-12-07 · B 级 · 仓库 · API 实测
@@ -256,10 +270,42 @@
   - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25247742）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
 - **`zenodo-25247743`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）](<https://doi.org/10.5281/zenodo.25247743>) — Zenodo · 2026-12-15 · B 级 · 数据集 · API 实测
   - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25247743）抓取；概念/版本归属需按 relatedIdentifiers 核对，已在 summary 标注。
-- **`zh-002`** · [中国网友集结AI军团挑战哥德巴赫猜想，如何看待这种…（标题截断）](<https://www.zhihu.com/question/2111790413757551242>) — 知乎 · 问题 · 日期不详 · B 级 · 问题 · 仅搜索摘要
-  - 备注：题面仅从搜索摘要获取，标题被截断；日期未知
-- **`zh-003`** · [Corrádi–Kátai 猜想被发起「哥猜项目」的答主们一起形式化…（标题截断）](<https://www.zhihu.com/question/2113745664840679634>) — 知乎 · 问题 · 日期不详 · B 级 · 问题 · 仅搜索摘要
-  - 备注：题面从搜索摘要获取，日期未知；对应项目页面列有“二元 Corrádi–Kátai 猜想的 Lean 形式化”2026-12-08 ｜ 中文媒体表 media-cn-046 同 URL 条目并入：Corrádi–Kátai 猜想被发起“哥猜项目”的答主们一起形式化（知乎问题，日期未核）。
+- **`zenodo-25158371`** · [Number Theory Tools and Formal Reductions（vv1.0.0）](<https://doi.org/10.5281/zenodo.25158371>) — Zenodo · 2026-12-13 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25158371）抓取（2026-12-19）；version v1.0.0，relatedIdentifiers 显示 HasVersion 10.5281/zenodo.25158372；2026-12-16 快照未收录。
+- **`zenodo-25158372`** · [Number Theory Tools and Formal Reductions（vv1.0.0）](<https://doi.org/10.5281/zenodo.25158372>) — Zenodo · 2026-12-13 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25158372）抓取（2026-12-19）；version v1.0.0，relatedIdentifiers 显示 IsVersionOf 10.5281/zenodo.25158371；2026-12-16 快照未收录。
+- **`zenodo-25311285`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-17）](<https://doi.org/10.5281/zenodo.25311285>) — Zenodo · 2026-12-17 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25311285）抓取（2026-12-19）；version daily-2026-12-17，IsVersionOf 10.5281/zenodo.25247742；2026-12-16 快照未收录。
+- **`zenodo-25361163`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-18）](<https://doi.org/10.5281/zenodo.25361163>) — Zenodo · 2026-12-17 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25361163）抓取（2026-12-19）；version daily-2026-12-18，IsVersionOf 10.5281/zenodo.25247742；2026-12-16 快照未收录。
+- **`zenodo-25400259`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-19）](<https://doi.org/10.5281/zenodo.25400259>) — Zenodo · 2026-12-18 · B 级 · 数据集 · API 实测
+  - 备注：DataCite API（api.datacite.org/dois/10.5281/zenodo.25400259）抓取（2026-12-19）；version daily-2026-12-19，IsVersionOf 10.5281/zenodo.25247742；2026-12-16 快照未收录。
+- **`zh-002`** · [中国网友集结 AI 军团挑战哥德巴赫猜想，如何看待这种协作模式的意义？](<https://www.zhihu.com/question/2111790413757551242>) — 知乎 · 问题 · 2026-12-03 · B 级 · 问题 · 页面可达
+  - 备注：2026-12-16 快照记录为 search-only（标题截断）；2026-12-19 页面实测：问题创建于 2026-12-03 11:54（CST），页面显示 4 个回答、8 关注。
+- **`zh-003`** · [Corrádi–Kátai 猜想被发起「哥猜项目」的答主们一起形式化证明，如何理解这种协作的意义？](<https://www.zhihu.com/question/2113745664840679634>) — 知乎 · 问题 · 2026-12-08 · B 级 · 问题 · 页面可达
+  - 备注：2026-12-16 快照记录为 search-only（标题截断、日期未知）；2026-12-19 页面实测：问题创建于 2026-12-08 21:23（CST），页面显示 37 个回答、167 关注；对应项目页面列有“二元 Corrádi–Kátai 猜想的 Lean 形式化”2026-12-08。中文媒体表 media-cn-046 同 URL 条目并入。
+- **`zh-014`** · [知乎用户发起「一起来证明哥德巴赫猜想」的行动，这种公众参与的 AI 辅助数学科研行动可能有何意义？](<https://www.zhihu.com/question/2108591052059665116>) — 知乎 · 问题 · 2026-11-24 · B 级 · 问题 · 页面可达
+  - 备注：2026-12-16 快照未收录；2026-12-19 页面实测：问题创建于 2026-11-24 16:01（CST），页面显示 158 个回答、831 关注，高赞回答包括 1+3 手稿与 1+2 作者叙述。
+- **`zh-017`** · [回答：知乎用户发起「一起来证明哥德巴赫猜想」的行动…（洛星尘）](<https://www.zhihu.com/question/2108591052059665116/answer/2108602901476144677>) — 知乎 · 回答 · 2026-11-24 · B 级 · 回答 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：回答于 2026-11-24 16:48（CST）发布，页面显示 1338 赞同；为活动早期「前线战报」。
+- **`zh-021`** · [回答：Corrádi–Kátai 猜想被发起「哥猜项目」的答主们一起形式化证明，如何理解这种协作的意义？（洛星尘）](<https://www.zhihu.com/question/2113745664840679634/answer/2113749621218468997>) — 知乎 · 回答 · 2026-12-08 · B 级 · 回答 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：回答于 2026-12-08 21:39（CST）发布，页面显示 182 赞同。
+- **`zh-022`** · [回答：Corrádi–Kátai 猜想被发起「哥猜项目」的答主们一起形式化证明，如何理解这种协作的意义？（白子玉）](<https://www.zhihu.com/question/2113745664840679634/answer/2113757855987789918>) — 知乎 · 回答 · 2026-12-08 · B 级 · 回答 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：回答于 2026-12-08 22:12（CST）发布，页面显示 373 赞同；答主以中心组成员视角回顾 12 月 4 日的 PR。
+- **`zh-025`** · [OpenAI证明ABC猜想的论文，引用到了开源众筹解决哥德巴赫猜想项目的中心组的两位博士的论文，请大家致敬这两位老师的贡献！](<https://zhuanlan.zhihu.com/p/2115482254621397962>) — 知乎专栏 · 2026-12-13 · B 级 · 文章 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：2026-12-13 16:26（CST）发布、编辑于 2026-12-14 01:55，页面显示 181 赞同；文章称中心组成员宋熙聃、曹瑞丰的论文被 OpenAI 论文引用。
+- **`zh-026`** · [想法：OpenAI关于ABC猜想的证明，引用到了开源众筹解决哥德巴赫猜想项目的中心组老师们的论文](<https://www.zhihu.com/pin/2115480437657290499>) — 知乎 · 想法 · 2026-12-13 · B 级 · 帖子 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：发布于 2026-12-13 16:21（CST），页面显示 40 赞同。
+- **`zh-034`** · [回答：知乎用户发起「一起来证明哥德巴赫猜想」的行动，这种公众参与的 AI 辅助数学科研行动可能有何意义？（北辰·曙光）](<https://www.zhihu.com/question/2108591052059665116/answer/2109674042835976898>) — 知乎 · 回答 · 2026-11-27 · B 级 · 回答 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：北辰·曙光 于 2026-11-27 15:44（CST）回答，页面显示 180 赞同。
+- **`zh-046`** · [回答：如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?（千早 爱音）](<https://www.zhihu.com/question/2111218798225253899/answer/2111828089487607715>) — 知乎 · 回答 · 2026-12-03 · B 级 · 回答 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：千早 爱音 于 2026-12-03 14:24（CST）回答，页面显示 123 赞同。
+- **`zh-051`** · [回答：如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?（伽利不略）](<https://www.zhihu.com/question/2111218798225253899/answer/2111803336999581560>) — 知乎 · 回答 · 2026-12-03 · B 级 · 回答 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：伽利不略 于 2026-12-03 12:45（CST）回答，页面显示 41 赞同。
+- **`zh-055`** · [我们在哥德巴赫猜想中让MiniMax M4成为国模最高分](<https://zhuanlan.zhihu.com/p/2114148611290408143>) — 知乎专栏 · 2026-12-10 · B 级 · 文章 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：saladday 于 2026-12-10 00:44（CST）发布，页面显示 219 赞同。
+- **`zh-067`** · [想法：一起来证明哥德巴赫猜想活动寻找这三位参与者！紧急](<https://www.zhihu.com/pin/2113647385939333788>) — 知乎 · 想法 · 2026-12-08 · B 级 · 帖子 · 页面可达
+  - 备注：2026-12-19 页面实测（2026-12-16 快照未收录）：lifesize 的「想法」，发布于 2026-12-08 14:53（CST），页面显示 40 次赞同。
 - **`we-003`** · [这也太有意思了哈…@lifesize发起了“一起来证明哥德巴赫猜想”的行动](<https://weibo.com/1405444722/RtTNTCUuo>) — 微博 · 黑神话 X逵 · 2026-12-01 · B 级 · 帖子 · 仅搜索摘要
   - 备注：2026-12-01 08:52发布
 - **`we-005`** · [我思考了一下为什么黎曼猜想被AI证明了，哥德巴赫猜想还没有…](<https://weibo.com/3710258141/RtlZswHGM>) — 微博 · 中科大胡不归 · 日期不详 · B 级 · 帖子 · 仅搜索摘要

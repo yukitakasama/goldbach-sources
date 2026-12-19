@@ -1,6 +1,6 @@
 # Community channels (WeChat / QQ) (2 entries)
 
-> Category `community-channels` · 2 entries · compiled 2026-12-16 · [中文](09-community-channels.zh-CN.md)
+> Category `community-channels` · 2 entries · compiled 2026-12-19 · [中文](09-community-channels.zh-CN.md)
 > [Back to all sources](../all.en.md) · [JSONL](09-community-channels.jsonl) · [README](../../README.en.md)
 
 > Metadata only; no article bodies, abstracts, or analysis.

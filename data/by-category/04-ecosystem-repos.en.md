@@ -1,6 +1,6 @@
 # Ecosystem & background repositories (30 entries)
 
-> Category `ecosystem-repos` · 30 entries · compiled 2026-12-16 · [中文](04-ecosystem-repos.zh-CN.md)
+> Category `ecosystem-repos` · 30 entries · compiled 2026-12-19 · [中文](04-ecosystem-repos.zh-CN.md)
 > [Back to all sources](../all.en.md) · [JSONL](04-ecosystem-repos.jsonl) · [README](../../README.en.md)
 
 > Metadata only; no article bodies, abstracts, or analysis.

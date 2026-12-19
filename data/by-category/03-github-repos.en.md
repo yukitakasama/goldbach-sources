@@ -1,6 +1,6 @@
-# Official GitHub repositories (42 entries)
+# Official GitHub repositories (49 entries)
 
-> Category `github-repos` · 42 entries · compiled 2026-12-16 · [中文](03-github-repos.zh-CN.md)
+> Category `github-repos` · 49 entries · compiled 2026-12-19 · [中文](03-github-repos.zh-CN.md)
 > [Back to all sources](../all.en.md) · [JSONL](03-github-repos.jsonl) · [README](../../README.en.md)
 
 > Metadata only; no article bodies, abstracts, or analysis.
@@ -89,3 +89,17 @@
   - Note: GitHub API fetch (2026-12-16); first 30 lines of README checked for Zenodo/arXiv links via grep.
 - **`repo-ourgoldbachproofs-goldbach-harvest`** · [OurGoldbachProofs/goldbach-harvest](<https://github.com/OurGoldbachProofs/goldbach-harvest>) — GitHub · 2026-12-16 · tier B · repository · verified via API
   - Note: GitHub API fetch (2026-12-16). Official organization repository; the README describes it as a tool for importing CI-verified Goldbach proof modules (Lean) into a user's own proof repository.
+- **`repo-ourgoldbachproofs-condensed-analytic-lean`** · [OurGoldbachProofs/condensed-analytic-lean](<https://github.com/OurGoldbachProofs/condensed-analytic-lean>) — GitHub · 2026-12-18 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-19); not in the 2026-12-16 snapshot: repository created 2026-12-18; repository description: Clausen–Scholze condensed mathematics, gaseous rings, Harbater–Scholze PID, Habiro cross-prime gluing, and light solid modules in Lean 4.36.0
+- **`repo-ourgoldbachproofs-hypergraph-matching-tools`** · [OurGoldbachProofs/hypergraph-matching-tools](<https://github.com/OurGoldbachProofs/hypergraph-matching-tools>) — GitHub · 2026-12-18 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-19); not in the 2026-12-16 snapshot: repository created 2026-12-18; repository description: Hypergraph matching polynomials, zero-free complex polydiscs, Fuss–Catalan hypermatching pressure, and bipartite/container combinatorics in Lean 4.36.0
+- **`repo-ourgoldbachproofs-fon-der-flaass-bound`** · [OurGoldbachProofs/fon-der-flaass-bound](<https://github.com/OurGoldbachProofs/fon-der-flaass-bound>) — GitHub · 2026-12-18 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-19); not in the 2026-12-16 snapshot: repository created 2026-12-18; repository description: Lean 4 proof of the exact Fon-Der-Flaass triple bound on 3n vertices for oriented graphs with no induced directed four-cycle.
+- **`repo-ourgoldbachproofs-green-56-uniform-exponent`** · [OurGoldbachProofs/green-56-uniform-exponent](<https://github.com/OurGoldbachProofs/green-56-uniform-exponent>) — GitHub · 2026-12-18 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-19); not in the 2026-12-16 snapshot: repository created 2026-12-18; repository description: Lean 4 counterexample to a prime-independent exponent in the Gowers inverse bound at s = 2, with a prime-dependent prefactor allowed.
+- **`repo-ourgoldbachproofs-green-40-linear-covering`** · [OurGoldbachProofs/green-40-linear-covering](<https://github.com/OurGoldbachProofs/green-40-linear-covering>) — GitHub · 2026-12-18 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-19); not in the 2026-12-16 snapshot: repository created 2026-12-18; repository description: Lean 4 refutation of the all-length divergence variant of Green 40, with limsup density at most 8 for every positive radius.
+- **`repo-ourgoldbachproofs-topology-selection-and-covering`** · [OurGoldbachProofs/topology-selection-and-covering](<https://github.com/OurGoldbachProofs/topology-selection-and-covering>) — GitHub · 2026-12-18 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-19); not in the 2026-12-16 snapshot: repository created 2026-12-18; repository description: Lean 4 proofs and counterexamples for problems 361, 383, 388, 389, 391 (two variants) and 478 (under ℵω \< 𝔠) from Open Problems in Topology II.
+- **`repo-ourgoldbachproofs-permutation-avoidance-game`** · [OurGoldbachProofs/permutation-avoidance-game](<https://github.com/OurGoldbachProofs/permutation-avoidance-game>) — GitHub · 2026-12-18 · tier B · repository · verified via API
+  - Note: GitHub API fetch (2026-12-19); not in the 2026-12-16 snapshot: repository created 2026-12-18; repository description: Lean 4 proofs of the reverse-reply strategy and second-player win for each fixed pattern length k ≥ 3 and all sufficiently large n.

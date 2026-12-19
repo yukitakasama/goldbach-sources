@@ -1,6 +1,6 @@
-# 官方 GitHub 仓库（42 条）
+# 官方 GitHub 仓库（49 条）
 
-> 类别 `github-repos` · 42 条 · 编译日期 2026-12-16 · [English](03-github-repos.en.md)
+> 类别 `github-repos` · 49 条 · 编译日期 2026-12-19 · [English](03-github-repos.en.md)
 > [返回总表](../all.zh-CN.md) · [JSONL](03-github-repos.jsonl) · [README](../../README.md)
 
 > 只收录信源元数据，不含正文、摘要或分析。
@@ -89,3 +89,17 @@
   - 备注：GitHub API 抓取（2026-12-16）；README 前 30 行经 grep 检查 Zenodo/arXiv 链接。
 - **`repo-ourgoldbachproofs-goldbach-harvest`** · [OurGoldbachProofs/goldbach-harvest](<https://github.com/OurGoldbachProofs/goldbach-harvest>) — GitHub · 2026-12-16 · B 级 · 仓库 · API 实测
   - 备注：GitHub API 抓取（2026-12-16）。官方组织仓库；README 说明其用途为将经 CI 验证的 Goldbach 证明模块（Lean）导入用户自己的证明仓库。
+- **`repo-ourgoldbachproofs-condensed-analytic-lean`** · [OurGoldbachProofs/condensed-analytic-lean](<https://github.com/OurGoldbachProofs/condensed-analytic-lean>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Clausen–Scholze condensed mathematics, gaseous rings, Harbater–Scholze PID, Habiro cross-prime gluing, and light solid modules in Lean 4.36.0
+- **`repo-ourgoldbachproofs-hypergraph-matching-tools`** · [OurGoldbachProofs/hypergraph-matching-tools](<https://github.com/OurGoldbachProofs/hypergraph-matching-tools>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Hypergraph matching polynomials, zero-free complex polydiscs, Fuss–Catalan hypermatching pressure, and bipartite/container combinatorics in Lean 4.36.0
+- **`repo-ourgoldbachproofs-fon-der-flaass-bound`** · [OurGoldbachProofs/fon-der-flaass-bound](<https://github.com/OurGoldbachProofs/fon-der-flaass-bound>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 proof of the exact Fon-Der-Flaass triple bound on 3n vertices for oriented graphs with no induced directed four-cycle.
+- **`repo-ourgoldbachproofs-green-56-uniform-exponent`** · [OurGoldbachProofs/green-56-uniform-exponent](<https://github.com/OurGoldbachProofs/green-56-uniform-exponent>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 counterexample to a prime-independent exponent in the Gowers inverse bound at s = 2, with a prime-dependent prefactor allowed.
+- **`repo-ourgoldbachproofs-green-40-linear-covering`** · [OurGoldbachProofs/green-40-linear-covering](<https://github.com/OurGoldbachProofs/green-40-linear-covering>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 refutation of the all-length divergence variant of Green 40, with limsup density at most 8 for every positive radius.
+- **`repo-ourgoldbachproofs-topology-selection-and-covering`** · [OurGoldbachProofs/topology-selection-and-covering](<https://github.com/OurGoldbachProofs/topology-selection-and-covering>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 proofs and counterexamples for problems 361, 383, 388, 389, 391 (two variants) and 478 (under ℵω \< 𝔠) from Open Problems in Topology II.
+- **`repo-ourgoldbachproofs-permutation-avoidance-game`** · [OurGoldbachProofs/permutation-avoidance-game](<https://github.com/OurGoldbachProofs/permutation-avoidance-game>) — GitHub · 2026-12-18 · B 级 · 仓库 · API 实测
+  - 备注：GitHub API 抓取（2026-12-19）；2026-12-16 快照未收录：仓库创建于 2026-12-18；仓库描述：Lean 4 proofs of the reverse-reply strategy and second-player win for each fixed pattern length k ≥ 3 and all sufficiently large n.

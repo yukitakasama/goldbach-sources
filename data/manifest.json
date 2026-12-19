@@ -1,65 +1,65 @@
 {
   "schema_version": "1.0.0",
-  "compiled": "2026-12-16",
+  "compiled": "2026-12-19",
   "compiled_by": "yukitakasama",
   "license": "CC-BY-4.0",
   "repository": "https://github.com/yukitakasama/goldbach-sources",
   "canonical_source": "data/sources.json",
-  "source_sha256": "f5a74dd4566cea1a5e72adc62abe62ed54f6b9f23630c080d3e0be121a15a308",
+  "source_sha256": "4bfb9bd33efe0ce5b4e15758c275bbad34763fd8513a53161d8845eaa13f7977",
   "counts": {
-    "total": 340,
-    "listed": 330,
+    "total": 415,
+    "listed": 405,
     "candidates": 10,
     "by_status": {
-      "listed": 330,
+      "listed": 405,
       "candidate": 10
     },
     "by_category": {
       "official-platform": 19,
       "github-orgs": 5,
-      "github-repos": 42,
+      "github-repos": 49,
       "ecosystem-repos": 30,
       "papers": 4,
       "background-papers": 21,
-      "zenodo": 34,
+      "zenodo": 39,
       "english-community": 4,
       "community-channels": 2,
       "chinese-media": 61,
-      "social-video": 108
+      "social-video": 171
     },
     "by_tier": {
-      "A": 48,
-      "B": 133,
-      "C": 136,
+      "A": 55,
+      "B": 156,
+      "C": 181,
       "D": 13
     },
     "candidates_by_tier": {
       "D": 10
     },
     "by_verification": {
-      "api": 136,
-      "page": 117,
-      "search-only": 81,
+      "api": 148,
+      "page": 193,
+      "search-only": 68,
       "unverified": 6
     },
     "by_language": {
-      "en": 137,
+      "en": 149,
       "mixed": 23,
-      "zh": 180
+      "zh": 243
     },
     "by_type": {
-      "answer": 4,
-      "article": 26,
+      "answer": 35,
+      "article": 44,
       "blog": 4,
       "commentary": 23,
-      "dataset": 39,
+      "dataset": 44,
       "news": 6,
       "official_page": 15,
       "other": 9,
       "paper": 22,
-      "post": 18,
-      "question": 4,
-      "repo": 77,
+      "post": 31,
+      "question": 5,
+      "repo": 84,
       "repost": 28,
       "social": 6,
       "video": 57,
@@ -93,7 +93,7 @@
       "group": "github-repo",
       "name_zh": "官方 GitHub 仓库",
       "name_en": "Official GitHub repositories",
-      "count": 42,
+      "count": 49,
       "jsonl": "data/by-category/03-github-repos.jsonl",
       "markdown_zh": "data/by-category/03-github-repos.zh-CN.md",
       "markdown_en": "data/by-category/03-github-repos.en.md"
@@ -133,7 +133,7 @@
       "group": "zenodo",
       "name_zh": "Zenodo 归档",
       "name_en": "Zenodo archives",
-      "count": 34,
+      "count": 39,
       "jsonl": "data/by-category/07-zenodo.jsonl",
       "markdown_zh": "data/by-category/07-zenodo.zh-CN.md",
       "markdown_en": "data/by-category/07-zenodo.en.md"
@@ -173,7 +173,7 @@
       "group": "social-video",
       "name_zh": "视频与社交平台",
       "name_en": "Video & social platforms",
-      "count": 108,
+      "count": 171,
       "jsonl": "data/by-category/11-social-video.jsonl",
       "markdown_zh": "data/by-category/11-social-video.zh-CN.md",
       "markdown_en": "data/by-category/11-social-video.en.md"
@@ -182,7 +182,7 @@
   "tiers": [
     {
       "tier": "A",
-      "count": 48,
+      "count": 55,
       "legend_zh": "一手官方/项目方原始材料（官网、API、官方仓库、原始报道）",
       "legend_en": "primary official or project-originated material (official sites, APIs, official repositories, original reporting)",
       "jsonl": "data/by-tier/A.jsonl",
@@ -191,7 +191,7 @@
     },
     {
       "tier": "B",
-      "count": 133,
+      "count": 156,
       "legend_zh": "预印本、Zenodo 归档、官方组织仓库、生态仓库、背景论文、项目关联内容",
       "legend_en": "preprints, Zenodo archives, official organization repositories, ecosystem repositories, background papers, and project-related content",
       "jsonl": "data/by-tier/B.jsonl",
@@ -200,7 +200,7 @@
     },
     {
       "tier": "C",
-      "count": 136,
+      "count": 181,
       "legend_zh": "转载、评论、自媒体、社区讨论、二手报道",
       "legend_en": "reposts, commentary, self-media, community discussion, and secondhand reporting",
       "jsonl": "data/by-tier/C.jsonl",
@@ -221,38 +221,38 @@
     {
       "path": "data/sources.json",
       "format": "json",
-      "entries": 340,
-      "bytes": 296603,
-      "sha256": "f5a74dd4566cea1a5e72adc62abe62ed54f6b9f23630c080d3e0be121a15a308"
+      "entries": 415,
+      "bytes": 391106,
+      "sha256": "4bfb9bd33efe0ce5b4e15758c275bbad34763fd8513a53161d8845eaa13f7977"
     },
     {
       "path": "data/sources.jsonl",
       "format": "jsonl",
-      "entries": 340,
-      "bytes": 240125,
-      "sha256": "78adec37a37598b7eca1a89a706b5c04a5d7910739e7ed21f8e1aed48a845e7c"
+      "entries": 415,
+      "bytes": 314681,
+      "sha256": "d503baed1abfaa18b2c2abbdd8b8aba158ba6d64b984d0c51e7a1867cd8e0a87"
     },
     {
       "path": "data/sources.csv",
       "format": "csv",
-      "entries": 340,
-      "bytes": 171692,
-      "sha256": "97d0bf658ad9405fd05f46e5a2b9fa27ff5289b83e1de0934186f93423a94baa"
+      "entries": 415,
+      "bytes": 231177,
+      "sha256": "68a305fd7439179e6533b639db63b78d4748af340053ce4c8f2f63c728fa3074"
     },
     {
       "path": "data/all.zh-CN.md",
       "format": "markdown",
-      "entries": 340,
-      "bytes": 115561,
-      "sha256": "2c5313853328dd4275294b8c4d6c3f52f9d0d83e7c7a393078068b8c85a6ff26",
+      "entries": 415,
+      "bytes": 151254,
+      "sha256": "4a9460103736fa9b5b4d47b97c69632d0eddd97964de7c8d0c8f56bafc6650c1",
       "language": "zh"
     },
     {
       "path": "data/all.en.md",
       "format": "markdown",
-      "entries": 340,
-      "bytes": 126310,
-      "sha256": "4fafa192be0aec18636626a481ec1847d92e1d886d57d23154b2b12901537dcb",
+      "entries": 415,
+      "bytes": 163069,
+      "sha256": "289e6ae3a4fc87d0206dd9e57d534cb6950ca0a8710af284ae77501bbb8e9407",
       "language": "en"
     },
     {
@@ -267,7 +267,7 @@
       "format": "markdown",
       "entries": 10,
       "bytes": 2553,
-      "sha256": "a34d16519867a522dc5b19c6b58338460297902cb8c5658fdd58bbfb8be7d57c",
+      "sha256": "59ed05f935ff0332bf797560438362ebee50000ec2e308f8e20a04966915cc4e",
       "language": "zh"
     },
     {
@@ -275,7 +275,7 @@
       "format": "markdown",
       "entries": 10,
       "bytes": 2721,
-      "sha256": "bbce9bebefd9c0c10451f19827567282f4e76872677d238102f7fe91e889dec6",
+      "sha256": "c3f2cbe606149eef59d9eb13a3a5cbc7e08864c52e4040e6791228131cbaaa59",
       "language": "en"
     },
     {
@@ -290,7 +290,7 @@
       "format": "markdown",
       "entries": 19,
       "bytes": 5526,
-      "sha256": "17d3bb37de435bf6d8b35e801d4f83ac0c12bf950912c25e459e4aa74d29e668",
+      "sha256": "05013d4f11d6a05925d2ff14c524aa32220f87961163c8b05c5ff93ee29528ed",
       "language": "zh"
     },
     {
@@ -298,53 +298,53 @@
       "format": "markdown",
       "entries": 19,
       "bytes": 5762,
-      "sha256": "33c90dfa8ee0c9078ff0b6c3ce67d1107a325de126cbc9dd5a2664f784030cdf",
+      "sha256": "1b509b49d5e5a4636c0f9d5541f5f0228e07e723d8cb7815ae97b5182e821054",
       "language": "en"
     },
     {
       "path": "data/by-category/02-github-orgs.jsonl",
       "format": "jsonl",
       "entries": 5,
-      "bytes": 3488,
-      "sha256": "9c183fe100f1c4a31b3b4fad1e7b64a00074013cb5ede99da9f716f0b3da0929"
+      "bytes": 3703,
+      "sha256": "4130c7b9764e95422745ece5c0a9ff287f63d820cddc6d0596bf5f0ba927f34e"
     },
     {
       "path": "data/by-category/02-github-orgs.zh-CN.md",
       "format": "markdown",
       "entries": 5,
-      "bytes": 1910,
-      "sha256": "b8684c0fcfa320f746e62e24398bce27800d41df487d24bd5b2c09df7fb06e6f",
+      "bytes": 2017,
+      "sha256": "01f51da548eb5968a14035abf4c5559388a75a3d07d37d2bceb4349af0c69499",
       "language": "zh"
     },
     {
       "path": "data/by-category/02-github-orgs.en.md",
       "format": "markdown",
       "entries": 5,
-      "bytes": 1980,
-      "sha256": "e85f58e850220b23a7073ad4c9f9f9ce98d1bbdbc433fbe07740fbd1dbd58506",
+      "bytes": 2088,
+      "sha256": "0619e4d654611518fc94359fd3d01a4bf7995a0363d4de13a5a084e4be6fe070",
       "language": "en"
     },
     {
       "path": "data/by-category/03-github-repos.jsonl",
       "format": "jsonl",
-      "entries": 42,
-      "bytes": 25908,
-      "sha256": "de8bb6a2d7ecfde32a84e9e835770c245d158c92d7745eb76d11e28d5a10abd6"
+      "entries": 49,
+      "bytes": 32505,
+      "sha256": "1a10ec000765784be95e95c9ab5f480503d25880e215863498bfcf2e30da4608"
     },
     {
       "path": "data/by-category/03-github-repos.zh-CN.md",
       "format": "markdown",
-      "entries": 42,
-      "bytes": 13844,
-      "sha256": "f27f7f5f146facc06d905bdc2b25bb323772519c427ce6d07d5f9fe730ad8ece",
+      "entries": 49,
+      "bytes": 17275,
+      "sha256": "031dfbf36bf471ff70d10732a0d95e071bd9c6d286c5b837c7c92d0538d4139d",
       "language": "zh"
     },
     {
       "path": "data/by-category/03-github-repos.en.md",
       "format": "markdown",
-      "entries": 42,
-      "bytes": 14417,
-      "sha256": "d7c61014fb597aed23b37b8ebaf8660456a249d47f132c7234ce6f31d44ab1b7",
+      "entries": 49,
+      "bytes": 17967,
+      "sha256": "f402c2dcfa38f3ecb98b422f97a75b2b0c4874a256e7b90c3efe0790771c2dad",
       "language": "en"
     },
     {
@@ -359,7 +359,7 @@
       "format": "markdown",
       "entries": 30,
       "bytes": 9659,
-      "sha256": "18a7d36cea429a0e7043fa099659670e3a751043a0ae9ad48b4bc51b0a76e8f9",
+      "sha256": "25496b86d62d43573e3db0c6510e6b21c0ace388727b49f57b226d3ace4ef938",
       "language": "zh"
     },
     {
@@ -367,7 +367,7 @@
       "format": "markdown",
       "entries": 30,
       "bytes": 10072,
-      "sha256": "93966936949394794c2b96d05a7301c8def96cd4461e80c4d6b91c63ec2610eb",
+      "sha256": "c81e05c8cfddc22ead6a4d890d69cd872457e76be87759c6065c42f1c3a9435a",
       "language": "en"
     },
     {
@@ -382,7 +382,7 @@
       "format": "markdown",
       "entries": 4,
       "bytes": 1839,
-      "sha256": "4cd6f8e89bbaa4bafee7bb1487ad979f238f194ffa286b10f05aec6fa09693ca",
+      "sha256": "0503901829d8ad944005129a2588cf32d96c4f38d793c047c87f1cd54c29fb16",
       "language": "zh"
     },
     {
@@ -390,7 +390,7 @@
       "format": "markdown",
       "entries": 4,
       "bytes": 1969,
-      "sha256": "76b1ecc71f65cbe40e5b324ad50f6243d866f3a80f9eb54a6a42ece910c4e851",
+      "sha256": "c14bd3f726467aea932ad9591311c13f5c4abc5a5d18b813c4640f5020b5b22e",
       "language": "en"
     },
     {
@@ -405,7 +405,7 @@
       "format": "markdown",
       "entries": 21,
       "bytes": 6904,
-      "sha256": "14d2a4c7538cec0134e06d1e2faf6f4d81143f981af7a912f946bd88901009c4",
+      "sha256": "1ee0776db0517d5682ff8f9889988748c2327fa148b4647eb3c2aea908419536",
       "language": "zh"
     },
     {
@@ -413,30 +413,30 @@
       "format": "markdown",
       "entries": 21,
       "bytes": 7257,
-      "sha256": "e4eabb6866306da7a21bb0f9844d717a0b5cb0f279cc1f18d57b88d8368c18a5",
+      "sha256": "19c0f4210f3708f26b93443a292d65f26259503b49b595224952c7bd920455be",
       "language": "en"
     },
     {
       "path": "data/by-category/07-zenodo.jsonl",
       "format": "jsonl",
-      "entries": 34,
-      "bytes": 25668,
-      "sha256": "7469af75007579224f59087ec4e5067f80c08e40110af6f5023c1905613311d0"
+      "entries": 39,
+      "bytes": 29539,
+      "sha256": "d36e5ee0aaed26d6a35342098cc7d5973d455ed84a960a8867832bf7ee8e2875"
     },
     {
       "path": "data/by-category/07-zenodo.zh-CN.md",
       "format": "markdown",
-      "entries": 34,
-      "bytes": 13423,
-      "sha256": "f3825eac38fd5c54a3c73c71ed3c40c7dfb3bd3d4a12fff435a834dd40dd88a9",
+      "entries": 39,
+      "bytes": 15404,
+      "sha256": "981fb97ac1b0ca85502c718bdf2f5c8a9b0e3fad78e23159d23b764baf0a8482",
       "language": "zh"
     },
     {
       "path": "data/by-category/07-zenodo.en.md",
       "format": "markdown",
-      "entries": 34,
-      "bytes": 13917,
-      "sha256": "600ed0b37a4b4ae141317deea4f1b9e71abd3fd364eb6ff2d7c711b85217cbf0",
+      "entries": 39,
+      "bytes": 15869,
+      "sha256": "08ea09f48b240ee6fa3ecf440fc6ca2ff447e0475e0c7f1d86c12ce82ad2313d",
       "language": "en"
     },
     {
@@ -451,7 +451,7 @@
       "format": "markdown",
       "entries": 4,
       "bytes": 1870,
-      "sha256": "e9caa19de07b5a9cb1b471dd16ba98d27bd260cb75634852783aca9f677ed77d",
+      "sha256": "8d5310fb32f4d3f717031cd98a936ee6db8ec800f1d6a54cadf7a0d5a34425d2",
       "language": "zh"
     },
     {
@@ -459,7 +459,7 @@
       "format": "markdown",
       "entries": 4,
       "bytes": 2112,
-      "sha256": "39d26942be2b7f878725c626be9073f05401cafb67a9c86769482ae09d2982ee",
+      "sha256": "635fb0e3e1202810a6e4de325aa967a47e3d1a6b093f20f0b409ef11254074e8",
       "language": "en"
     },
     {
@@ -474,7 +474,7 @@
       "format": "markdown",
       "entries": 2,
       "bytes": 862,
-      "sha256": "87ad9089c5b8021e48c6efe9d9a4ef1bd8ffa74e1ecfa41113e2064ec6ad1064",
+      "sha256": "57a35508342941bae660235e66fd30e224733cdd692c3935c74d1c3b2f352ad2",
       "language": "zh"
     },
     {
@@ -482,7 +482,7 @@
       "format": "markdown",
       "entries": 2,
       "bytes": 932,
-      "sha256": "250f8d1587c46702c86f69c7e5e13106a25571974951e9e06e500c005e055615",
+      "sha256": "0d76e391e0aa215e4f4c06741d33993793d13c33d8b77da19590ac50a5f80c7f",
       "language": "en"
     },
     {
@@ -497,7 +497,7 @@
       "format": "markdown",
       "entries": 61,
       "bytes": 26256,
-      "sha256": "4002a5f57e9fa23588b86dbbec2e66e07ea2931e34cfc82c6211287fa4719c1c",
+      "sha256": "de89927f235464bd754f6a1c44b89c5e70fc2be7f99dc7e03df832d2f61e4fa8",
       "language": "zh"
     },
     {
@@ -505,122 +505,122 @@
       "format": "markdown",
       "entries": 61,
       "bytes": 30808,
-      "sha256": "e459b958cf3314ad36bba8624ae95cde37e77b78aea4f029b5902b6870c1d576",
+      "sha256": "ea5d86d37dc070d48217d533aea9bb673639b573135a96bd429556b4f74b70ef",
       "language": "en"
     },
     {
       "path": "data/by-category/11-social-video.jsonl",
       "format": "jsonl",
-      "entries": 108,
-      "bytes": 70186,
-      "sha256": "a63e6ea71d57caa6e243f6697f032295b89fc0f7a08df612e764fc5db657bed1"
+      "entries": 171,
+      "bytes": 134059,
+      "sha256": "4def035160c0d1fa7106a8b8cb6a0308e45cdac0c5da51b627a7134b7498247a"
     },
     {
       "path": "data/by-category/11-social-video.zh-CN.md",
       "format": "markdown",
-      "entries": 108,
-      "bytes": 30014,
-      "sha256": "8366c3397d27d6dc23fea67b7e30fa91c69064e4020677cfdb50189397e0e8fb",
+      "entries": 171,
+      "bytes": 60188,
+      "sha256": "f602b0f7e3d82622fa7009e6e007f7679678e94e63c204f0fb586e9daad492bd",
       "language": "zh"
     },
     {
       "path": "data/by-category/11-social-video.en.md",
       "format": "markdown",
-      "entries": 108,
-      "bytes": 33569,
-      "sha256": "4f57bf3fb5bcd00c125cbed5060ee315cdd01fd1d1652381129f47a8c8ab3c1d",
+      "entries": 171,
+      "bytes": 64718,
+      "sha256": "3e3db7ceb3e27d1ac2dabac450c3fb5e0c2247173a1f1c4c9e6ee4de24689262",
       "language": "en"
     },
     {
       "path": "data/by-tier/A.jsonl",
       "format": "jsonl",
-      "entries": 48,
-      "bytes": 36271,
-      "sha256": "6fa47fc3fee88c4e4bcf27b22cc043da29c9cc585ced5be520887aca12632df4"
+      "entries": 55,
+      "bytes": 46182,
+      "sha256": "886ddb4b8a1c671e020c8d49fb001960844732ba6eb8ae3f455fbedad0513640"
     },
     {
       "path": "data/by-tier/A.zh-CN.md",
       "format": "markdown",
-      "entries": 48,
-      "bytes": 16419,
-      "sha256": "4a5bbf138903a74069f611ab6b7c92f89877797f465e3c53a78d2a4ce3913ad7",
+      "entries": 55,
+      "bytes": 21097,
+      "sha256": "13f620dae398dd385a5c0d145abfd4ca95782dfa7d5d668f6afcf6cb347f52d6",
       "language": "zh"
     },
     {
       "path": "data/by-tier/A.en.md",
       "format": "markdown",
-      "entries": 48,
-      "bytes": 18326,
-      "sha256": "732801557a86c2fe1bdb8dc8e375a3fb7758c24eca9719efc5d8fb1da64a09f7",
+      "entries": 55,
+      "bytes": 23374,
+      "sha256": "05169d8f19d1b5d8869ad17f3e01ae776995902b3681c2a6626bfec5903c7cda",
       "language": "en"
     },
     {
       "path": "data/by-tier/B.jsonl",
       "format": "jsonl",
-      "entries": 133,
-      "bytes": 88255,
-      "sha256": "9e5d2e8685f6791eb72f872c2b075251164b417a1f21644ae258ca48fc250e8d"
+      "entries": 156,
+      "bytes": 109744,
+      "sha256": "f0187a6737b977268d220e6385f7015430c6a6666b37d7cbedd0222b16dd0f0c"
     },
     {
       "path": "data/by-tier/B.zh-CN.md",
       "format": "markdown",
-      "entries": 133,
-      "bytes": 45146,
-      "sha256": "c6099b0a9aa4b3cd8f8ca0ba3d30fcb66bc6d10746cb4db34041253c8c35e2ea",
+      "entries": 156,
+      "bytes": 55761,
+      "sha256": "8f1687b7aa8abdc0c8351e013d92ca6935da6a507a17f96471d3cb73e8ad0978",
       "language": "zh"
     },
     {
       "path": "data/by-tier/B.en.md",
       "format": "markdown",
-      "entries": 133,
-      "bytes": 47181,
-      "sha256": "edd31a33a170775ebc41664ae88382e3d2291a757592d900be407cc85c70d07b",
+      "entries": 156,
+      "bytes": 58085,
+      "sha256": "b725e148ea871b46186a79a64951c9c2a5345cac23f0d61a4cd9f7dd9c8bcce0",
       "language": "en"
     },
     {
       "path": "data/by-tier/C.jsonl",
       "format": "jsonl",
-      "entries": 136,
-      "bytes": 100247,
-      "sha256": "1c5751253cc29acd80eaadf8cfa3e3325f99d7b53ae2442468e9bf591d2fbc7b"
+      "entries": 181,
+      "bytes": 142676,
+      "sha256": "ae19195079574ffbe420356d53195a7ad4630651ef249a3959851699598cbd67"
     },
     {
       "path": "data/by-tier/C.zh-CN.md",
       "format": "markdown",
-      "entries": 136,
-      "bytes": 43355,
-      "sha256": "6e961ea41405b9ebc30ddb071f00f526af136bafa8be9d5f4f76fc02f2910d14",
+      "entries": 181,
+      "bytes": 63405,
+      "sha256": "b2cc03e7c096ea2271a928e0de2dff4602777b4399c694e7d1eb0c39af70de77",
       "language": "zh"
     },
     {
       "path": "data/by-tier/C.en.md",
       "format": "markdown",
-      "entries": 136,
-      "bytes": 49427,
-      "sha256": "527e68fad4482f785eb2f8a2f342acd6e0167354a21991a0b84a74ab0004daaf",
+      "entries": 181,
+      "bytes": 69887,
+      "sha256": "00c0de109f202c7a28fdecdaed43482ec9cf49fa4005dbbe7dc51bd1c4696e7d",
       "language": "en"
     },
     {
       "path": "data/by-tier/D.jsonl",
       "format": "jsonl",
       "entries": 13,
-      "bytes": 10299,
-      "sha256": "9e132bf98b59d725de12894d3e096dd02aea977e53ab722bc914fc9d287b15d2"
+      "bytes": 11026,
+      "sha256": "4e4582168aea153c5276eeab0a2f12fbe349b5bad69c47c8e88bf14c3e2db8c6"
     },
     {
       "path": "data/by-tier/D.zh-CN.md",
       "format": "markdown",
       "entries": 13,
-      "bytes": 4883,
-      "sha256": "2e2f947ce6cba937c1cdf517da77608d3871104bdf97d7c7aa12c06e0c500b12",
+      "bytes": 5233,
+      "sha256": "fc3c86b50e7daf555e5be627b6dc57381812aec322e24589d13e102b60bd1202",
       "language": "zh"
     },
     {
       "path": "data/by-tier/D.en.md",
       "format": "markdown",
       "entries": 13,
-      "bytes": 5519,
-      "sha256": "95cb8cfcd47e037cf0fa2c0f3558e5efd567d0b3303a6d359029fb23236d1266",
+      "bytes": 5866,
+      "sha256": "79400a5aaf20ab1bfc442ba22a29d02f099dda683158cfdfea3a61a990095eb4",
       "language": "en"
     }
   ]

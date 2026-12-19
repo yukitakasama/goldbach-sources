@@ -1,6 +1,6 @@
 # Official platform & APIs (19 entries)
 
-> Category `official-platform` · 19 entries · compiled 2026-12-16 · [中文](01-official-platform.zh-CN.md)
+> Category `official-platform` · 19 entries · compiled 2026-12-19 · [中文](01-official-platform.zh-CN.md)
 > [Back to all sources](../all.en.md) · [JSONL](01-official-platform.jsonl) · [README](../../README.en.md)
 
 > Metadata only; no article bodies, abstracts, or analysis.

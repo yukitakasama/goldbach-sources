@@ -1,6 +1,6 @@
 # 官方平台与公开接口（19 条）
 
-> 类别 `official-platform` · 19 条 · 编译日期 2026-12-16 · [English](01-official-platform.en.md)
+> 类别 `official-platform` · 19 条 · 编译日期 2026-12-19 · [English](01-official-platform.en.md)
 > [返回总表](../all.zh-CN.md) · [JSONL](01-official-platform.jsonl) · [README](../../README.md)
 
 > 只收录信源元数据，不含正文、摘要或分析。

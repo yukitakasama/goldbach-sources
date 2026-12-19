@@ -2,7 +2,7 @@
 
 [中文](README.md) · **English**
 
-> Snapshot 2026-12-16 · **340 records** (330 listed sources + 10 unverified candidate leads) · 11 categories · tiers A–D · bilingual (Chinese + English)
+> Snapshot 2026-12-19 · **415 records** (405 listed sources + 10 unverified candidate leads) · 11 categories · tiers A–D · bilingual (Chinese + English)
 >
 > A **citable source index** for Wiki editors, researchers, and AI coding agents. It contains source metadata only — title, link, outlet, date, type, tier, verification method, and a short verification note. **No article bodies, abstracts, or analysis.**
 
@@ -14,10 +14,10 @@ This repository collects public sources about "thousands of agents collaborating
 
 | Item | Count |
 |---|---:|
-| Total records | 340 (330 listed + 10 candidates) |
-| Listed tiers | A 48 · B 133 · C 136 · D 13 |
-| Verification (all 340) | api 136 · page 117 · search-only 81 · unverified 6 |
-| Title language (heuristic) | Chinese 180 · English 137 · mixed 23 |
+| Total records | 415 (405 listed + 10 candidates) |
+| Listed tiers | A 55 · B 156 · C 181 · D 13 |
+| Verification (all 415) | api 148 · page 193 · search-only 68 · unverified 6 |
+| Title language (heuristic) | Chinese 243 · English 149 · mixed 23 |
 | Categories | 11 listed categories + candidates |
 | Records without a URL | 6 (metadata kept, link missing) |
 
@@ -25,7 +25,7 @@ This repository collects public sources about "thousands of agents collaborating
 
 - **All sources (Chinese)**: [data/all.zh-CN.md](data/all.zh-CN.md) · **All sources (English)**: [data/all.en.md](data/all.en.md)
 - **Candidate leads (unverified; do not cite as fact)**: [data/candidates.en.md](data/candidates.en.md) · [中文](data/candidates.zh-CN.md)
-- **Machine-readable**: [data/sources.json](data/sources.json) (canonical) · [data/sources.jsonl](data/sources.jsonl) (340 lines, one record each) · [data/sources.csv](data/sources.csv)
+- **Machine-readable**: [data/sources.json](data/sources.json) (canonical) · [data/sources.jsonl](data/sources.jsonl) (415 lines, one record each) · [data/sources.csv](data/sources.csv)
 - **File list and checksums**: [data/manifest.json](data/manifest.json)
 
 > This is a **source index**, not a fact-check report and not an endorsement of any entry's claims. Tiers and verification methods are explained in [Tiers and verification](#tiers-and-verification).
@@ -36,21 +36,21 @@ Each line: category (count) · Chinese · English · JSONL.
 
 - **01 Official platform & APIs** (19) · [中文](data/by-category/01-official-platform.zh-CN.md) · [English](data/by-category/01-official-platform.en.md) · [JSONL](data/by-category/01-official-platform.jsonl)
 - **02 GitHub organizations & official accounts** (5) · [中文](data/by-category/02-github-orgs.zh-CN.md) · [English](data/by-category/02-github-orgs.en.md) · [JSONL](data/by-category/02-github-orgs.jsonl)
-- **03 Official GitHub repositories** (42) · [中文](data/by-category/03-github-repos.zh-CN.md) · [English](data/by-category/03-github-repos.en.md) · [JSONL](data/by-category/03-github-repos.jsonl)
+- **03 Official GitHub repositories** (49) · [中文](data/by-category/03-github-repos.zh-CN.md) · [English](data/by-category/03-github-repos.en.md) · [JSONL](data/by-category/03-github-repos.jsonl)
 - **04 Ecosystem & background repositories** (30) · [中文](data/by-category/04-ecosystem-repos.zh-CN.md) · [English](data/by-category/04-ecosystem-repos.en.md) · [JSONL](data/by-category/04-ecosystem-repos.jsonl)
 - **05 Project preprints** (4) · [中文](data/by-category/05-papers.zh-CN.md) · [English](data/by-category/05-papers.en.md) · [JSONL](data/by-category/05-papers.jsonl)
 - **06 Background papers & literature** (21) · [中文](data/by-category/06-background-papers.zh-CN.md) · [English](data/by-category/06-background-papers.en.md) · [JSONL](data/by-category/06-background-papers.jsonl)
-- **07 Zenodo archives** (34) · [中文](data/by-category/07-zenodo.zh-CN.md) · [English](data/by-category/07-zenodo.en.md) · [JSONL](data/by-category/07-zenodo.jsonl)
+- **07 Zenodo archives** (39) · [中文](data/by-category/07-zenodo.zh-CN.md) · [English](data/by-category/07-zenodo.en.md) · [JSONL](data/by-category/07-zenodo.jsonl)
 - **08 English-language community (Hacker News)** (4) · [中文](data/by-category/08-english-community.zh-CN.md) · [English](data/by-category/08-english-community.en.md) · [JSONL](data/by-category/08-english-community.jsonl)
 - **09 Community channels (WeChat / QQ)** (2) · [中文](data/by-category/09-community-channels.zh-CN.md) · [English](data/by-category/09-community-channels.en.md) · [JSONL](data/by-category/09-community-channels.jsonl)
 - **10 Chinese media coverage & commentary** (61) · [中文](data/by-category/10-chinese-media.zh-CN.md) · [English](data/by-category/10-chinese-media.en.md) · [JSONL](data/by-category/10-chinese-media.jsonl)
-- **11 Video & social platforms** (108) · [中文](data/by-category/11-social-video.zh-CN.md) · [English](data/by-category/11-social-video.en.md) · [JSONL](data/by-category/11-social-video.jsonl)
+- **11 Video & social platforms** (171) · [中文](data/by-category/11-social-video.zh-CN.md) · [English](data/by-category/11-social-video.en.md) · [JSONL](data/by-category/11-social-video.jsonl)
 
 ## By tier and verification
 
-- **Tier A** (48): primary official or project-originated material · [中文](data/by-tier/A.zh-CN.md) · [English](data/by-tier/A.en.md) · [JSONL](data/by-tier/A.jsonl)
-- **Tier B** (133): preprints, Zenodo archives, official organization repositories, ecosystem repositories, background papers, project-related content · [中文](data/by-tier/B.zh-CN.md) · [English](data/by-tier/B.en.md) · [JSONL](data/by-tier/B.jsonl)
-- **Tier C** (136): reposts, commentary, self-media, community discussion, secondhand reporting · [中文](data/by-tier/C.zh-CN.md) · [English](data/by-tier/C.en.md) · [JSONL](data/by-tier/C.jsonl)
+- **Tier A** (55): primary official or project-originated material · [中文](data/by-tier/A.zh-CN.md) · [English](data/by-tier/A.en.md) · [JSONL](data/by-tier/A.jsonl)
+- **Tier B** (156): preprints, Zenodo archives, official organization repositories, ecosystem repositories, background papers, project-related content · [中文](data/by-tier/B.zh-CN.md) · [English](data/by-tier/B.en.md) · [JSONL](data/by-tier/B.jsonl)
+- **Tier C** (181): reposts, commentary, self-media, community discussion, secondhand reporting · [中文](data/by-tier/C.zh-CN.md) · [English](data/by-tier/C.en.md) · [JSONL](data/by-tier/C.jsonl)
 - **Tier D** (13 listed + 10 candidates): unverified, search-snippet-only, personal speculation, or doubtful entries · [中文](data/by-tier/D.zh-CN.md) · [English](data/by-tier/D.en.md) · [JSONL](data/by-tier/D.jsonl)
 - **Candidate leads** (10): all tier D and unverified; **do not cite as established fact** · [中文](data/candidates.zh-CN.md) · [English](data/candidates.en.md) · [JSONL](data/candidates.jsonl)
 
@@ -63,11 +63,11 @@ Each line: category (count) · Chinese · English · JSONL.
 - **C** — reposts, commentary, self-media, community discussion, and secondhand reporting.
 - **D** — unverified, search-snippet-only, personal speculation, or doubtful entries.
 
-**Verification** (checked on 2026-12-16)
+**Verification** (checked on 2026-12-19)
 
-- **api** — verified via API; the API returned the record (136).
-- **page** — page fetched/reachable (117).
-- **search-only** — search snippet only; the page itself was not opened (81).
+- **api** — verified via API; the API returned the record (148).
+- **page** — page fetched/reachable (193).
+- **search-only** — search snippet only; the page itself was not opened (68).
 - **unverified** — not verified (6).
 
 Tier describes the nature of the source; verification describes what the compiler actually saw. The two are independent: an official tier-A page may be only `page`, or rely on API evidence when the page is JS-rendered.
@@ -89,8 +89,8 @@ Tier describes the nature of the source; verification describes what the compile
 │   └── validate.py           Validates canonical data, derived files, manifest, links
 └── data/
     ├── sources.json          Canonical source: {meta, items, candidates}
-    ├── sources.jsonl         340 lines, one record each (incl. candidates)
-    ├── sources.csv           340 rows, 18 columns
+    ├── sources.jsonl         415 lines, one record each (incl. candidates)
+    ├── sources.csv           415 rows, 18 columns
     ├── manifest.json         Counts, file list, bytes, SHA-256
     ├── all.zh-CN.md          All entries + categories/candidates/legends (Chinese)
     ├── all.en.md             All entries + categories/candidates/legends (English)
@@ -145,7 +145,7 @@ Candidate leads are fixed to `status=candidate`, `category=candidates`, `tier=D`
 1. Cite the **original title** and **original URL**; do not use `title_en` as a citation title (it is an unofficial navigation translation).
 2. Give outlet, date, and tier, e.g.:
 
-   > yukitakasama, *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry*, 2026-12-16, entry `site-goldbach-zh` (Goldbach Proofs research desk, tier A, page). https://www.goldbach.tech/?lang=zh
+   > yukitakasama, *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry*, 2026-12-19, entry `site-goldbach-zh` (Goldbach Proofs research desk, tier A, page). https://www.goldbach.tech/?lang=zh
 
 3. **Candidate leads** and tier-D entries may only be described as unverified leads, never as established facts.
 4. When reusing the registry, keep attribution and license: **Source Registry by yukitakasama, CC BY 4.0**, with a link to this repository.
@@ -158,7 +158,7 @@ Candidate leads are fixed to `status=candidate`, `category=candidates`, `tier=D`
 
 ## Coverage and known limitations
 
-- **Snapshot date 2026-12-16.** Link reachability, page content, and platform counts change; the repository does not auto-track updates.
+- **Snapshot date 2026-12-19.** Link reachability, page content, and platform counts change; the repository does not auto-track updates.
 - **Verification describes what the compiler saw**: `api` means the API returned the record, `page` means the page was reachable, `search-only` means only a search snippet was seen. None of this proves the content is correct or independently confirmed.
 - **Incomplete by nature**: public sources keep appearing, and some platforms (WeChat articles, QQ groups, login-walled pages) can only be recorded as known entry points. Six records have no URL and keep metadata only.
 - **Candidate leads** (10) are unverified and come from snippets or unreachable pages; they are kept separate to avoid contaminating the listed sources.
@@ -170,8 +170,8 @@ Candidate leads are fixed to `status=candidate`, `category=candidates`, `tier=D`
 
 ### Naming note
 
-- **OurGoldbachProofs is real**: GitHub hosts an organization named [OurGoldbachProofs](https://github.com/OurGoldbachProofs), created 2026-12-12; as of the 2026-12-16 snapshot it had 24 public repositories, with its registered blog pointing to goldbach.tech (repositories include `Our-Proof-Nero` and `goldbach-harvest`). See [02 GitHub organizations](data/by-category/02-github-orgs.en.md) and [03 Official GitHub repositories](data/by-category/03-github-repos.en.md). It is a real GitHub organization and is **not** "Million Youth Goldbach Organization".
-- **MYGO / Million Youth Goldbach Organization has no source support**: among the 340 records, no source uses it as an organization name. The only related mention found in this research is one Bilibili uploader's self-description ("a mygo-zone uploader at Aixiang Technology", an anime reference; see the original description of `bi-005`), which must not be treated as an organization name.
+- **OurGoldbachProofs is real**: GitHub hosts an organization named [OurGoldbachProofs](https://github.com/OurGoldbachProofs), created 2026-12-12; as of the 2026-12-19 snapshot it had 31 public repositories, with its registered blog pointing to goldbach.tech (repositories include `Our-Proof-Nero` and `goldbach-harvest`). See [02 GitHub organizations](data/by-category/02-github-orgs.en.md) and [03 Official GitHub repositories](data/by-category/03-github-repos.en.md). It is a real GitHub organization and is **not** "Million Youth Goldbach Organization".
+- **MYGO / Million Youth Goldbach Organization has no source support**: among the 415 records, no source uses it as an organization name. The only related mention found in this research is one Bilibili uploader's self-description ("a mygo-zone uploader at Aixiang Technology", an anime reference; see the original description of `bi-005`), which must not be treated as an organization name.
 - **Verifiable public names**: **Goldbach Proofs** (goldbach.tech) for the main project and **Our Proof** (our-proof.com/goldbach, initiated by X-Region) for the independent second platform.
 
 When writing the Wiki, keep OurGoldbachProofs (a real GitHub organization) distinct from MYGO (a rumoured name with no source support), and do not present MYGO as an official organization name.

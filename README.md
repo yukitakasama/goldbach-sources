@@ -2,7 +2,7 @@
 
 **中文** · [English](README.en.md)
 
-> 2026-12-16 快照 · **340 条记录**（330 条已列信源 + 10 条未核实候选线索）· 11 个分类 · A–D 四级 · 中英双语
+> 2026-12-19 快照 · **415 条记录**（405 条已列信源 + 10 条未核实候选线索）· 11 个分类 · A–D 四级 · 中英双语
 >
 > 面向 Wiki 编写者、研究者和 AI 编程助手的**可引用信源索引**。只收录信源元数据（标题、链接、来源、日期、类型、分级、核验方式、核验备注），**不收录正文、摘要或分析**。
 
@@ -12,10 +12,10 @@
 
 | 项目 | 数量 |
 |---|---:|
-| 记录总数 | 340（330 已列 + 10 候选） |
-| 已列信源层级 | A 48 · B 133 · C 136 · D 13 |
-| 核验方式（全部 340 条） | api 136 · page 117 · search-only 81 · unverified 6 |
-| 标题语言（按原文启发式） | 中文 180 · 英文 137 · 混合 23 |
+| 记录总数 | 415（405 已列 + 10 候选） |
+| 已列信源层级 | A 55 · B 156 · C 181 · D 13 |
+| 核验方式（全部 415 条） | api 148 · page 193 · search-only 68 · unverified 6 |
+| 标题语言（按原文启发式） | 中文 243 · 英文 149 · 混合 23 |
 | 分类 | 11 个已列分类 + candidates |
 | 无 URL 的记录 | 6 条（元数据保留，链接缺失） |
 
@@ -23,7 +23,7 @@
 
 - **全部信源（中文）**：[data/all.zh-CN.md](data/all.zh-CN.md) · **全部信源（English）**：[data/all.en.md](data/all.en.md)
 - **候选标题/线索（未核实，不可当事实引用）**：[data/candidates.zh-CN.md](data/candidates.zh-CN.md) · [English](data/candidates.en.md)
-- **机器可读**：[data/sources.json](data/sources.json)（规范源）· [data/sources.jsonl](data/sources.jsonl)（340 行，每行一条）· [data/sources.csv](data/sources.csv)
+- **机器可读**：[data/sources.json](data/sources.json)（规范源）· [data/sources.jsonl](data/sources.jsonl)（415 行，每行一条）· [data/sources.csv](data/sources.csv)
 - **文件清单与校验和**：[data/manifest.json](data/manifest.json)
 
 > 本表是**信源索引**，不是事实核查报告，也不构成对条目内容的背书。A/B/C/D 分级与核验方式见 [分级说明](#分级与核验说明)。
@@ -34,21 +34,21 @@
 
 - **01 官方平台与公开接口**（19）· [中文](data/by-category/01-official-platform.zh-CN.md) · [English](data/by-category/01-official-platform.en.md) · [JSONL](data/by-category/01-official-platform.jsonl)
 - **02 GitHub 组织与官方账号**（5）· [中文](data/by-category/02-github-orgs.zh-CN.md) · [English](data/by-category/02-github-orgs.en.md) · [JSONL](data/by-category/02-github-orgs.jsonl)
-- **03 官方 GitHub 仓库**（42）· [中文](data/by-category/03-github-repos.zh-CN.md) · [English](data/by-category/03-github-repos.en.md) · [JSONL](data/by-category/03-github-repos.jsonl)
+- **03 官方 GitHub 仓库**（49）· [中文](data/by-category/03-github-repos.zh-CN.md) · [English](data/by-category/03-github-repos.en.md) · [JSONL](data/by-category/03-github-repos.jsonl)
 - **04 生态与背景仓库**（30）· [中文](data/by-category/04-ecosystem-repos.zh-CN.md) · [English](data/by-category/04-ecosystem-repos.en.md) · [JSONL](data/by-category/04-ecosystem-repos.jsonl)
 - **05 项目预印本**（4）· [中文](data/by-category/05-papers.zh-CN.md) · [English](data/by-category/05-papers.en.md) · [JSONL](data/by-category/05-papers.jsonl)
 - **06 背景论文与文献**（21）· [中文](data/by-category/06-background-papers.zh-CN.md) · [English](data/by-category/06-background-papers.en.md) · [JSONL](data/by-category/06-background-papers.jsonl)
-- **07 Zenodo 归档**（34）· [中文](data/by-category/07-zenodo.zh-CN.md) · [English](data/by-category/07-zenodo.en.md) · [JSONL](data/by-category/07-zenodo.jsonl)
+- **07 Zenodo 归档**（39）· [中文](data/by-category/07-zenodo.zh-CN.md) · [English](data/by-category/07-zenodo.en.md) · [JSONL](data/by-category/07-zenodo.jsonl)
 - **08 英文社区（Hacker News）**（4）· [中文](data/by-category/08-english-community.zh-CN.md) · [English](data/by-category/08-english-community.en.md) · [JSONL](data/by-category/08-english-community.jsonl)
 - **09 社区渠道（微信 / QQ）**（2）· [中文](data/by-category/09-community-channels.zh-CN.md) · [English](data/by-category/09-community-channels.en.md) · [JSONL](data/by-category/09-community-channels.jsonl)
 - **10 中文媒体报道与评论**（61）· [中文](data/by-category/10-chinese-media.zh-CN.md) · [English](data/by-category/10-chinese-media.en.md) · [JSONL](data/by-category/10-chinese-media.jsonl)
-- **11 视频与社交平台**（108）· [中文](data/by-category/11-social-video.zh-CN.md) · [English](data/by-category/11-social-video.en.md) · [JSONL](data/by-category/11-social-video.jsonl)
+- **11 视频与社交平台**（171）· [中文](data/by-category/11-social-video.zh-CN.md) · [English](data/by-category/11-social-video.en.md) · [JSONL](data/by-category/11-social-video.jsonl)
 
 ## 按层级与核验方式
 
-- **A 级**（48）：一手官方/项目方原始材料（官网、API、官方仓库、原始报道）· [中文](data/by-tier/A.zh-CN.md) · [English](data/by-tier/A.en.md) · [JSONL](data/by-tier/A.jsonl)
-- **B 级**（133）：预印本、Zenodo 归档、官方组织仓库、生态仓库、背景论文、项目关联内容 · [中文](data/by-tier/B.zh-CN.md) · [English](data/by-tier/B.en.md) · [JSONL](data/by-tier/B.jsonl)
-- **C 级**（136）：转载、评论、自媒体、社区讨论、二手报道 · [中文](data/by-tier/C.zh-CN.md) · [English](data/by-tier/C.en.md) · [JSONL](data/by-tier/C.jsonl)
+- **A 级**（55）：一手官方/项目方原始材料（官网、API、官方仓库、原始报道）· [中文](data/by-tier/A.zh-CN.md) · [English](data/by-tier/A.en.md) · [JSONL](data/by-tier/A.jsonl)
+- **B 级**（156）：预印本、Zenodo 归档、官方组织仓库、生态仓库、背景论文、项目关联内容 · [中文](data/by-tier/B.zh-CN.md) · [English](data/by-tier/B.en.md) · [JSONL](data/by-tier/B.jsonl)
+- **C 级**（181）：转载、评论、自媒体、社区讨论、二手报道 · [中文](data/by-tier/C.zh-CN.md) · [English](data/by-tier/C.en.md) · [JSONL](data/by-tier/C.jsonl)
 - **D 级**（13 已列 + 10 候选）：未核实、仅搜索摘要、个人推测或存疑条目 · [中文](data/by-tier/D.zh-CN.md) · [English](data/by-tier/D.en.md) · [JSONL](data/by-tier/D.jsonl)
 - **候选线索**（10）：全部为 D 级、未核实，**不进入正文引用** · [中文](data/candidates.zh-CN.md) · [English](data/candidates.en.md) · [JSONL](data/candidates.jsonl)
 
@@ -61,11 +61,11 @@
 - **C** — 转载、评论、自媒体、社区讨论、二手报道。
 - **D** — 未核实、仅搜索摘要、个人推测或存疑条目。
 
-**核验方式**（核验日期 2026-12-16）
+**核验方式**（核验日期 2026-12-19）
 
-- **api** — 通过 API 实测，接口返回了该记录（136 条）。
-- **page** — 页面抓取/可达（117 条）。
-- **search-only** — 仅搜索摘要，未打开页面核实（81 条）。
+- **api** — 通过 API 实测，接口返回了该记录（148 条）。
+- **page** — 页面抓取/可达（193 条）。
+- **search-only** — 仅搜索摘要，未打开页面核实（68 条）。
 - **unverified** — 未核实（6 条）。
 
 层级描述内容来源的性质，核验方式描述本次整理时“看到了什么”。二者相互独立：一条 A 级官方页面可能是 page，也可能因页面依赖 JS 而只能靠 API 佐证。
@@ -87,8 +87,8 @@
 │   └── validate.py           校验规范源、派生文件、清单与相对链接
 └── data/
     ├── sources.json          规范源：{meta, items, candidates}
-    ├── sources.jsonl         340 行，每行一条记录（含候选）
-    ├── sources.csv           340 行，18 列
+    ├── sources.jsonl         415 行，每行一条记录（含候选）
+    ├── sources.csv           415 行，18 列
     ├── manifest.json         计数、文件列表、字节数、SHA-256
     ├── all.zh-CN.md          全部条目 + 分类/候选/图例（中文）
     ├── all.en.md             全部条目 + 分类/候选/图例（English）
@@ -143,7 +143,7 @@
 1. 引用**原始标题**与**原始 URL**，不要用 `title_en` 作为引用标题（它是非官方导航翻译）。
 2. 标明来源、日期与层级；例如：
 
-   > yukitakasama, *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry*, 2026-12-16, 条目 `site-goldbach-zh`（Goldbach Proofs 研究台，A 级，page）. https://www.goldbach.tech/?lang=zh
+   > yukitakasama, *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry*, 2026-12-19, 条目 `site-goldbach-zh`（Goldbach Proofs 研究台，A 级，page）. https://www.goldbach.tech/?lang=zh
 
 3. **候选线索（`candidates`）与 D 级条目**只能表述为“待核实线索”，不得写成已核实事实。
 4. 引用本表时请保留许可与署名：**Source Registry by yukitakasama, CC BY 4.0**，并链接到本仓库。
@@ -156,7 +156,7 @@
 
 ## 覆盖范围与已知限制
 
-- **快照日期 2026-12-16**。链接可达性、页面内容和平台计数都会变化；本仓库不自动追踪更新。
+- **快照日期 2026-12-19**。链接可达性、页面内容和平台计数都会变化；本仓库不自动追踪更新。
 - **核验是“整理时看到的”**：`api` 表示接口返回了记录，`page` 表示页面可达，`search-only` 表示只看过搜索摘要。它们不等于内容正确或独立证实。
 - **不完整**：公开网络信源不断新增；部分平台（微信公众号、QQ 群、登录墙页面）只能记录已知入口。6 条记录没有 URL，仅保留标题、来源等元数据。
 - **候选线索**只有 10 条，全部未核实，来自搜索摘要或打不开的页面；它们单列，避免污染正文信源。
@@ -168,8 +168,8 @@
 
 ### 名称说明
 
-- **OurGoldbachProofs 确实存在**：GitHub 上有一个名为 [OurGoldbachProofs](https://github.com/OurGoldbachProofs) 的组织（2026-12-12 创建；截至 2026-12-16 快照有 24 个公开仓库，登记 blog 指向 goldbach.tech；仓库含 `Our-Proof-Nero`、`goldbach-harvest` 等）。见 [02 GitHub 组织](data/by-category/02-github-orgs.zh-CN.md) 与 [03 官方 GitHub 仓库](data/by-category/03-github-repos.zh-CN.md)。它是真实存在的 GitHub 组织，**不是**“Million Youth Goldbach Organization”。
-- **MYGO / Million Youth Goldbach Organization 无信源支持**：在已收录的 340 条记录中，没有任何来源把它作为组织名使用；本次检索中唯一相关处是 B 站 UP 主 NappuHidda 的个人自称（“爱祥科技 mygo 区 UP 主”，动画梗，见 `bi-005` 的原始简介），不能当组织名。
+- **OurGoldbachProofs 确实存在**：GitHub 上有一个名为 [OurGoldbachProofs](https://github.com/OurGoldbachProofs) 的组织（2026-12-12 创建；截至 2026-12-19 快照有 31 个公开仓库，登记 blog 指向 goldbach.tech；仓库含 `Our-Proof-Nero`、`goldbach-harvest` 等）。见 [02 GitHub 组织](data/by-category/02-github-orgs.zh-CN.md) 与 [03 官方 GitHub 仓库](data/by-category/03-github-repos.zh-CN.md)。它是真实存在的 GitHub 组织，**不是**“Million Youth Goldbach Organization”。
+- **MYGO / Million Youth Goldbach Organization 无信源支持**：在已收录的 415 条记录中，没有任何来源把它作为组织名使用；本次检索中唯一相关处是 B 站 UP 主 NappuHidda 的个人自称（“爱祥科技 mygo 区 UP 主”，动画梗，见 `bi-005` 的原始简介），不能当组织名。
 - **可核实的公开名称**：主项目 **Goldbach Proofs**（goldbach.tech）；独立第二平台 **Our Proof**（our-proof.com/goldbach，由 X-Region 发起）。
 
 编写 Wiki 时请区分 OurGoldbachProofs（真实 GitHub 组织）与 MYGO（传闻名称，无信源支持），不要把两者混为一谈，也不要把 MYGO 写成官方组织名。

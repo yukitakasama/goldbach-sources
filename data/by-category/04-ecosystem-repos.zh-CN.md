@@ -1,6 +1,6 @@
 # 生态与背景仓库（30 条）
 
-> 类别 `ecosystem-repos` · 30 条 · 编译日期 2026-12-16 · [English](04-ecosystem-repos.en.md)
+> 类别 `ecosystem-repos` · 30 条 · 编译日期 2026-12-19 · [English](04-ecosystem-repos.en.md)
 > [返回总表](../all.zh-CN.md) · [JSONL](04-ecosystem-repos.jsonl) · [README](../../README.md)
 
 > 只收录信源元数据，不含正文、摘要或分析。

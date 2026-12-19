@@ -1,7 +1,7 @@
 # 候选线索（未核实，10 条）
 
 > **未核实线索，不进入正文引用。** 均来自搜索摘要或未能打开的页面，层级均为 D。
-> 编译日期 2026-12-16 · [English](candidates.en.md) · [返回总表](all.zh-CN.md) · [JSONL](candidates.jsonl)
+> 编译日期 2026-12-19 · [English](candidates.en.md) · [返回总表](all.zh-CN.md) · [JSONL](candidates.jsonl)
 
 > 只收录信源元数据；候选线索不代表已核实事实。
 

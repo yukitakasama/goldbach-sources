@@ -1,7 +1,7 @@
-# Tier A sources (48 entries)
+# Tier A sources (55 entries)
 
 > Tier A: primary official or project-originated material (official sites, APIs, official repositories, original reporting).
-> Compiled 2026-12-16 · [中文](A.zh-CN.md) · [Back to all sources](../all.en.md) · [JSONL](A.jsonl)
+> Compiled 2026-12-19 · [中文](A.zh-CN.md) · [Back to all sources](../all.en.md) · [JSONL](A.jsonl)
 
 - **`site-goldbach-zh`** · [Goldbach Proofs Research Desk (Chinese homepage) — Thousands of Agents Collaborate to Climb Toward a Proof of the Strong Goldbach Conjecture](<https://www.goldbach.tech/?lang=zh>) — goldbach.tech (Goldbach Proofs / Math Conjecture Collaboration Platform) · 2026-12-16 · tier A · official page · page fetched
   - Note: The page is an SPA shell; body content is rendered by JS. Facts come from the public API, the join guide, and the frontend bundle, not from rendered screenshots.
@@ -36,7 +36,7 @@
 - **`org-goldbach-proofs`** · [GitHub Organization: Goldbach-Proofs](<https://github.com/Goldbach-Proofs>) — GitHub · 2026-12-01 · tier A · repository · verified via API
   - Note: Enumerated via GitHub API /orgs/Goldbach-Proofs and /orgs/Goldbach-Proofs/repos?per\_page=100; data fetched 2026-12-16.
 - **`org-ourgoldbachproofs`** · [GitHub Organization: OurGoldbachProofs](<https://github.com/OurGoldbachProofs>) — GitHub · 2026-12-12 · tier A · repository · verified via API
-  - Note: Enumerated via GitHub API /orgs/OurGoldbachProofs and /orgs/OurGoldbachProofs/repos?per\_page=100; data fetched 2026-12-16.
+  - Note: Enumerated via GitHub API /orgs/OurGoldbachProofs and /orgs/OurGoldbachProofs/repos?per\_page=100; data fetched 2026-12-16; rechecked 2026-12-19: 31 public repositories (7 more than the 2026-12-16 snapshot, all created 2026-12-18).
 - **`org-proofmesh-org`** · [GitHub Organization: ProofMesh-org](<https://github.com/ProofMesh-org>) — GitHub · 2026-12-09 · tier A · repository · verified via API
   - Note: Enumerated via GitHub API /orgs/ProofMesh-org and /orgs/ProofMesh-org/repos?per\_page=100; data fetched 2026-12-16.
 - **`org-our-proof`** · [GitHub User: Our-Proof (Our Proof Official Account)](<https://github.com/Our-Proof>) — GitHub · 2026-11-27 · tier A · repository · verified via API
@@ -75,18 +75,32 @@
   - Note: Project-related video.
 - **`bi-010`** · [One of Our Papers Was Cited by OpenAI \[Mathematics\]](<https://www.bilibili.com/video/BV1Q3CRzvE87/>) — Bilibili · NappuHidda · 2026-12-14 · tier A · video · page fetched
   - Note: Project-related video.
-- **`zh-001`** · [How to View Two Chinese Community Teams Trying to Prove the Goldbach Conjecture Through AI and Public Collaboration, Nearly Simultaneously Conquering “1+2” for All Even Numbers?](<https://www.zhihu.com/question/2111218798225253899>) — Zhihu · Question · 2026-12-03 · tier A · question · search snippet only
-  - Note: Question page returns 403 on direct access; title and URL corroborated by two independent sources, the linked citation in the SMZDM article (2026-12-03) and the search snippet; answer body not read.
-- **`zh-005`** · [Answer: How to View Two Chinese Community Teams… “1+2”? (Answerer Not Retrieved)](<https://www.zhihu.com/question/2111218798225253899/answer/2111269045114757471>) — Zhihu · Answer · date unknown · tier A · answer · search snippet only
-  - Note: Body cited by media; author not shown in the available snippet.
-- **`zh-006`** · [Answer: How to View Two Chinese Community Teams… “1+2”? (Answerer Not Retrieved, 2111560154156221115)](<https://www.zhihu.com/question/2111218798225253899/answer/2111560154156221115>) — Zhihu · Answer · date unknown · tier A · answer · search snippet only
-  - Note: Data comes from media secondary citation; whether this answer is the original source of that data is unverified.
-- **`zh-009`** · [Come, Let’s Solve the Goldbach Conjecture Together!](<https://zhuanlan.zhihu.com/p/2108525700000866954>) — Zhihu Column · 2026-11-24 · tier A · article · search snippet only
-  - Note: Author credit from the search snippet and Weibo retelling, not verified on the page (403).
-- **`zh-010`** · [(Title Not Retrieved) Two Chinese Community Teams Did Complete, Almost Simultaneously in Late November 2026…](<https://zhuanlan.zhihu.com/p/2111520515659780590>) — Zhihu Column · date unknown · tier A · article · search snippet only
-  - Note: Title and author not obtained; date inferred around 2026-11-30 to 12-01.
-- **`zh-012`** · [A Million People Doing Math Together—A Full View of the “Let’s Solve the Goldbach Conjecture Together” Event… (Title Truncated)](<https://zhuanlan.zhihu.com/p/2113953616637847312>) — Zhihu Column · 2026-12-09 · tier A · article · search snippet only
-  - Note: Title obtained truncated from the search snippet.
+- **`zh-001`** · [How to View Two Chinese Community Teams Trying to Prove the Goldbach Conjecture Through AI and Public Collaboration, Nearly Simultaneously Conquering “1+2” for All Even Numbers?](<https://www.zhihu.com/question/2111218798225253899>) — Zhihu · Question · 2026-12-01 · tier A · question · page fetched
+  - Note: 2026-12-16 snapshot recorded as search-only (direct page access returned 403; title and URL corroborated by the SMZDM article and search snippet); page verified on 2026-12-19: question created 2026-12-01 22:03 CST, showing 209 answers and 1,548 followers.
+- **`zh-005`** · [Answer: How to View Two Chinese Community Teams Trying to Prove the Goldbach Conjecture Through AI and Public Collaboration, Nearly Simultaneously Conquering “1+2” for All Even Numbers? (Luo Xingchen)](<https://www.zhihu.com/question/2111218798225253899/answer/2111269045114757471>) — Zhihu · Answer · 2026-12-02 · tier A · answer · page fetched
+  - Note: 2026-12-16 snapshot recorded as search-only (author not shown in the snippet); page verified on 2026-12-19: answered by Luo Xingchen at 2026-12-02 01:22 CST, showing 5,564 upvotes; the body is cited by media.
+- **`zh-006`** · [Answer: How to View Two Chinese Community Teams Trying to Prove the Goldbach Conjecture Through AI and Public Collaboration, Nearly Simultaneously Conquering “1+2” for All Even Numbers? (Yuhang Liu)](<https://www.zhihu.com/question/2111218798225253899/answer/2111560154156221115>) — Zhihu · Answer · 2026-12-02 · tier A · answer · page fetched
+  - Note: 2026-12-16 snapshot recorded as search-only (author not shown in the snippet); page verified on 2026-12-19: answered by Yuhang Liu at 2026-12-02 20:39 CST, showing 306 upvotes; the data comes from media secondary citation, and whether this answer is the original source of that data remains unverified.
+- **`zh-009`** · [Come, Let’s Solve the Goldbach Conjecture Together!](<https://zhuanlan.zhihu.com/p/2108525700000866954>) — Zhihu Column · 2026-11-24 · tier A · article · page fetched
+  - Note: 2026-12-16 snapshot recorded as search-only (page returned 403; author noted as lifesize from search snippets and a Weibo retelling); page verified on 2026-12-19: the page author is Zhihu Science (verified organization account), created 2026-11-24 11:53 CST and edited 11:58, showing 306 upvotes.
+- **`zh-012`** · [A Million People Doing Math Together—A Full Record of the “Let’s Solve the Goldbach Conjecture Together” Event!](<https://zhuanlan.zhihu.com/p/2113953616637847312>) — Zhihu Column · 2026-12-09 · tier A · article · page fetched
+  - Note: 2026-12-16 snapshot recorded as search-only (title truncated); page verified on 2026-12-19: published by Zhihu Science at 2026-12-09 11:40 CST, showing 93 upvotes.
+- **`zh-015`** · [Answer: Zhihu Users Launch a “Let’s Prove the Goldbach Conjecture Together” Initiative: What Might Be the Significance of This Public-Participation, AI-Assisted Mathematical Research Action? (Chihaya Anon)](<https://www.zhihu.com/question/2108591052059665116/answer/2109743994733446163>) — Zhihu · Answer · 2026-11-27 · tier A · answer · page fetched
+  - Note: Page verified on 2026-12-19 (not in the 2026-12-16 snapshot): answered 2026-11-27 20:22 CST, showing 462 upvotes; the body contains the author's manuscript “Representations of all even numbers as 1+3: one-step weighted sieve switching and Lean 4 formalization”.
+- **`zh-016`** · [Answer: Zhihu Users Launch a “Let’s Prove the Goldbach Conjecture Together” Initiative… (Zihao / Shen Zihao)](<https://www.zhihu.com/question/2108591052059665116/answer/2111253065655400060>) — Zhihu · Answer · 2026-12-02 · tier A · answer · page fetched
+  - Note: Page verified on 2026-12-19 (not in the 2026-12-16 snapshot): answered 2026-12-02 00:19 CST, showing 334 upvotes; the answerer identifies himself as Shen Zihao, an Oxford maths PhD student and co-author of the 1+2 paper.
+- **`zh-018`** · [Answer: How to View Two Chinese Community Teams Trying to Prove the Goldbach Conjecture Through AI and Public Collaboration, Nearly Simultaneously Conquering “1+2” for All Even Numbers? (Zihao / Shen Zihao)](<https://www.zhihu.com/question/2111218798225253899/answer/2111491090272482256>) — Zhihu · Answer · 2026-12-02 · tier A · answer · page fetched
+  - Note: Page verified on 2026-12-19 (not in the 2026-12-16 snapshot): answered 2026-12-02 16:05 CST, showing 1,494 upvotes; the answerer is one of the 1+2 paper authors.
+- **`zh-020`** · [Answer: The Corrádi–Kátai Conjecture Is Being Formally Proved Together by the Answerers Who Launched the “Goldbach Project”: How to Understand the Significance of This Collaboration? (lifesize)](<https://www.zhihu.com/question/2113745664840679634/answer/2113748591235818057>) — Zhihu · Answer · 2026-12-08 · tier A · answer · page fetched
+  - Note: Page verified on 2026-12-19 (not in the 2026-12-16 snapshot): answered 2026-12-08 21:35 CST, showing 239 upvotes; initiator lifesize congratulates the platform on completing the Lean 4 formalization of the Corrádi–Kátai conjecture.
+- **`zh-023`** · [Latest Progress of the “Let’s Prove the Goldbach Conjecture Together” Initiative: Can an Open-Source Crowdsourced Project Also Create a Rain of Mathematical Nukes? 2026.12.14](<https://zhuanlan.zhihu.com/p/2115910517739082842>) — Zhihu Column · Daisu Jihe · 2026-12-14 · tier A · article · page fetched
+  - Note: Page verified on 2026-12-19 (not in the 2026-12-16 snapshot): published 2026-12-14 21:12 CST, edited 2026-12-16 09:52, showing 176 upvotes; a recent progress report of the OurGoldbachProofs community.
+- **`zh-024`** · [The Binary Corrádi–Kátai Conjecture, Open for 57 Years, Was Formally Proved by Members of the “Let’s Prove the Goldbach Conjecture Together” Activity!](<https://zhuanlan.zhihu.com/p/2113727668982133418>) — Zhihu Column · 2026-12-08 · tier A · article · page fetched
+  - Note: Page verified on 2026-12-19 (not in the 2026-12-16 snapshot): published 2026-12-08 20:17 CST, showing 411 upvotes; the post announces a Lean 4 formalization proof of the binary Corrádi–Kátai conjecture.
+- **`zh-032`** · [Answer: Zhihu Users Launch a “Let’s Prove the Goldbach Conjecture Together” Initiative: What Might Be the Significance of This Public-Participation, AI-Assisted Mathematical Research Action? (lifesize)](<https://www.zhihu.com/question/2108591052059665116/answer/2109994790037279282>) — Zhihu · Answer · 2026-11-28 · tier A · answer · page fetched
+  - Note: Page verified on 2026-12-19 (not in the 2026-12-16 snapshot): answered at 2026-11-28 12:59 CST; 549 upvotes shown.
+- **`zh-050`** · [Answer: How to View Two Chinese Community Teams Trying to Prove the Goldbach Conjecture Through AI and Public Collaboration, Nearly Simultaneously Conquering “1+2” for All Even Numbers? (lifesize)](<https://www.zhihu.com/question/2111218798225253899/answer/2112618220071002235>) — Zhihu · Answer · 2026-12-05 · tier A · answer · page fetched
+  - Note: Page verified on 2026-12-19 (not in the 2026-12-16 snapshot): answered at 2026-12-05 18:43 CST; 43 upvotes shown.
 - **`we-001`** · [Zhihu Netizens Team Up to Attack the Goldbach Conjecture—New Progress](<https://weibo.com/1904769205/RtYlk0Wcp>) — Weibo · Zhihu · 2026-12-01 · tier A · post · search snippet only
   - Note: Zhihu official account
 - **`we-002`** · [Raid and Follow Instantly? Zhihu Netizens Team Up to Attack the Goldbach Conjecture](<https://weibo.com/1904769205/RtNdUqsL7>) — Weibo · Zhihu · date unknown · tier A · post · search snippet only

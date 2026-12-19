@@ -1,6 +1,6 @@
 # Background papers & literature (21 entries)
 
-> Category `background-papers` · 21 entries · compiled 2026-12-16 · [中文](06-background-papers.zh-CN.md)
+> Category `background-papers` · 21 entries · compiled 2026-12-19 · [中文](06-background-papers.zh-CN.md)
 > [Back to all sources](../all.en.md) · [JSONL](06-background-papers.jsonl) · [README](../../README.en.md)
 
 > Metadata only; no article bodies, abstracts, or analysis.

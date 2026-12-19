@@ -1,6 +1,6 @@
 # 项目预印本（4 条）
 
-> 类别 `papers` · 4 条 · 编译日期 2026-12-16 · [English](05-papers.en.md)
+> 类别 `papers` · 4 条 · 编译日期 2026-12-19 · [English](05-papers.en.md)
 > [返回总表](../all.zh-CN.md) · [JSONL](05-papers.jsonl) · [README](../../README.md)
 
 > 只收录信源元数据，不含正文、摘要或分析。

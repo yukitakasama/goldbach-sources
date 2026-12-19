@@ -1,6 +1,6 @@
 # 背景论文与文献（21 条）
 
-> 类别 `background-papers` · 21 条 · 编译日期 2026-12-16 · [English](06-background-papers.en.md)
+> 类别 `background-papers` · 21 条 · 编译日期 2026-12-19 · [English](06-background-papers.en.md)
 > [返回总表](../all.zh-CN.md) · [JSONL](06-background-papers.jsonl) · [README](../../README.md)
 
 > 只收录信源元数据，不含正文、摘要或分析。

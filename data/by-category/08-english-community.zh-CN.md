@@ -1,6 +1,6 @@
 # 英文社区（Hacker News）（4 条）
 
-> 类别 `english-community` · 4 条 · 编译日期 2026-12-16 · [English](08-english-community.en.md)
+> 类别 `english-community` · 4 条 · 编译日期 2026-12-19 · [English](08-english-community.en.md)
 > [返回总表](../all.zh-CN.md) · [JSONL](08-english-community.jsonl) · [README](../../README.md)
 
 > 只收录信源元数据，不含正文、摘要或分析。

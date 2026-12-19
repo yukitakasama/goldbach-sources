@@ -1,6 +1,6 @@
 # Project preprints (4 entries)
 
-> Category `papers` · 4 entries · compiled 2026-12-16 · [中文](05-papers.zh-CN.md)
+> Category `papers` · 4 entries · compiled 2026-12-19 · [中文](05-papers.zh-CN.md)
 > [Back to all sources](../all.en.md) · [JSONL](05-papers.jsonl) · [README](../../README.en.md)
 
 > Metadata only; no article bodies, abstracts, or analysis.

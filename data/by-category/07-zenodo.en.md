@@ -1,6 +1,6 @@
-# Zenodo archives (34 entries)
+# Zenodo archives (39 entries)
 
-> Category `zenodo` · 34 entries · compiled 2026-12-16 · [中文](07-zenodo.zh-CN.md)
+> Category `zenodo` · 39 entries · compiled 2026-12-19 · [中文](07-zenodo.zh-CN.md)
 > [Back to all sources](../all.en.md) · [JSONL](07-zenodo.jsonl) · [README](../../README.en.md)
 
 > Metadata only; no article bodies, abstracts, or analysis.
@@ -73,3 +73,13 @@
   - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25247742) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
 - **`zenodo-25247743`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）](<https://doi.org/10.5281/zenodo.25247743>) — Zenodo · 2026-12-15 · tier B · dataset · verified via API
   - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25247743) fetch; concept/version attribution to be checked against relatedIdentifiers, as noted in the summary.
+- **`zenodo-25158371`** · [Number Theory Tools and Formal Reductions（vv1.0.0）](<https://doi.org/10.5281/zenodo.25158371>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25158371) fetch (2026-12-19); version v1.0.0, relatedIdentifiers show HasVersion 10.5281/zenodo.25158372; not in the 2026-12-16 snapshot.
+- **`zenodo-25158372`** · [Number Theory Tools and Formal Reductions（vv1.0.0）](<https://doi.org/10.5281/zenodo.25158372>) — Zenodo · 2026-12-13 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25158372) fetch (2026-12-19); version v1.0.0, relatedIdentifiers show IsVersionOf 10.5281/zenodo.25158371; not in the 2026-12-16 snapshot.
+- **`zenodo-25311285`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-17）](<https://doi.org/10.5281/zenodo.25311285>) — Zenodo · 2026-12-17 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25311285) fetch (2026-12-19); version daily-2026-12-17, IsVersionOf 10.5281/zenodo.25247742; not in the 2026-12-16 snapshot.
+- **`zenodo-25361163`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-18）](<https://doi.org/10.5281/zenodo.25361163>) — Zenodo · 2026-12-17 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25361163) fetch (2026-12-19); version daily-2026-12-18, IsVersionOf 10.5281/zenodo.25247742; not in the 2026-12-16 snapshot.
+- **`zenodo-25400259`** · [Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-19）](<https://doi.org/10.5281/zenodo.25400259>) — Zenodo · 2026-12-18 · tier B · dataset · verified via API
+  - Note: DataCite API (api.datacite.org/dois/10.5281/zenodo.25400259) fetch (2026-12-19); version daily-2026-12-19, IsVersionOf 10.5281/zenodo.25247742; not in the 2026-12-16 snapshot.
