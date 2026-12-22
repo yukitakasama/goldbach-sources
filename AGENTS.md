@@ -46,7 +46,7 @@ A **source registry**: metadata for 415 sources about the Goldbach Conjecture AI
 - `scripts/build.py` uses `BT = chr(96)` for Markdown backticks and must not emit timestamps; output must stay deterministic. The manifest lists every data file except `data/manifest.json` itself.
 - Update the READMEs' counts if counts change (they are hand-written numbers, not generated); `validate.py` does not check README counts, so grep for counts yourself. Bump `meta.schema_version` and `CITATION.cff` version only for schema-level/breaking changes.
 - Do not fetch/scrape article bodies into this repo. Adding a source means adding metadata (plus evidence URL) only.
-- Preserve the license split: data/docs CC BY 4.0, scripts MIT. Keep attribution to yukitakasama.
+- Preserve the license split: data/docs CC BY 4.0, current scripts YKPL 1.0 (earlier scripts MIT). Keep attribution to yukitakasama.
 
 ## Environment notes
 

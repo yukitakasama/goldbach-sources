@@ -1,0 +1,10 @@
+Copyright (C) 2026 yukitakasama
+
+本仓库采用混合许可，具体如下：
+中文正式文本：https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE
+英文参考译本：https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE.en.md
+
+适用范围：scripts/ 目录中由 yukitakasama 享有著作权的脚本（当前版本）采用 Yukitakasama 公共许可证 1.0（YKPL-1.0）；本仓库中的副本见 LICENSE-YKPL。
+数据与文档：data/、README*.md、AGENTS.md、llms.txt、CITATION.cff、schema/ 等按 CC BY 4.0 发布，见 LICENSE。
+第三方内容：数据索引中的外部来源保留各自署名和引用说明；本仓库是独立整理，不代表外部来源权利人认可本仓库或本许可证。
+旧版本：此前的 scripts 脚本按 MIT 发布，见 LICENSE-MIT。已发布旧版本继续适用其原许可；当前及后续版本按 YKPL 1.0 发布。

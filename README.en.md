@@ -82,7 +82,8 @@ Tier describes the nature of the source; verification describes what the compile
 ├── llms.txt                  One-page index for LLMs
 ├── CITATION.cff              GitHub citation metadata
 ├── LICENSE                   CC BY 4.0 (data and docs)
-├── LICENSE-MIT               MIT (scripts/)
+├── LICENSE-YKPL              YKPL 1.0 (current scripts/)
+├── LICENSE-MIT               MIT (old scripts/)
 ├── schema/source.schema.json JSON Schema 2020-12
 ├── scripts/
 │   ├── build.py              Regenerates every derived file from data/sources.json
@@ -154,7 +155,7 @@ Candidate leads are fixed to `status=candidate`, `category=candidates`, `tier=D`
 ## License
 
 - **Data and docs** (`data/`, `README*.md`, `AGENTS.md`, `llms.txt`, `CITATION.cff`, `schema/`): [CC BY 4.0](LICENSE). Reuse requires attribution to **yukitakasama**, a license notice, and a link to this repository.
-- **Scripts** (`scripts/build.py`, `scripts/validate.py`): [MIT](LICENSE-MIT).
+- **Scripts** (`scripts/build.py`, `scripts/validate.py`): current versions are under [YKPL 1.0](LICENSE-YKPL); earlier versions are under [MIT](LICENSE-MIT). See the [license text](https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE) for the paid-distribution and AI-training restrictions.
 
 ## Coverage and known limitations
 

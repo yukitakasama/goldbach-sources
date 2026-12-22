@@ -3,7 +3,7 @@
 > A citable, bilingual source index about the "thousands of agents" Goldbach-conjecture project: the main platform Goldbach Proofs (goldbach.tech) and the independent second platform Our Proof (our-proof.com/goldbach), plus related papers, preprints, Zenodo archives, GitHub repositories, media coverage, and video/social posts.
 > Snapshot: 2026-12-19. 415 records = 405 listed sources + 10 unverified candidate leads. Metadata only; no article bodies, abstracts, or analysis.
 > Repository: https://github.com/yukitakasama/goldbach-sources
-> Compiled by yukitakasama. Data and docs: CC BY 4.0. Scripts: MIT.
+> Compiled by yukitakasama. Data and docs: CC BY 4.0. Scripts: YKPL 1.0 (earlier versions MIT).
 
 ## Machine-readable (preferred)
 
@@ -44,4 +44,4 @@ OurGoldbachProofs is a real GitHub organization (https://github.com/OurGoldbachP
 
 ## License
 
-Data and docs: CC BY 4.0 (https://github.com/yukitakasama/goldbach-sources/blob/main/LICENSE). Scripts: MIT (https://github.com/yukitakasama/goldbach-sources/blob/main/LICENSE-MIT). Independent index; not affiliated with or endorsed by the listed platforms, outlets, or authors.
+Data and docs: CC BY 4.0 (https://github.com/yukitakasama/goldbach-sources/blob/main/LICENSE). Scripts: YKPL 1.0 (https://github.com/yukitakasama/goldbach-sources/blob/main/LICENSE-YKPL); earlier scripts: MIT (https://github.com/yukitakasama/goldbach-sources/blob/main/LICENSE-MIT). Independent index; not affiliated with or endorsed by the listed platforms, outlets, or authors.

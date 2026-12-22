@@ -80,7 +80,8 @@
 ├── llms.txt                  给 LLM 的一页式索引
 ├── CITATION.cff              GitHub 引用元数据
 ├── LICENSE                   CC BY 4.0（数据与文档）
-├── LICENSE-MIT               MIT（scripts/）
+├── LICENSE-YKPL              YKPL 1.0（当前 scripts/）
+├── LICENSE-MIT               MIT（旧版 scripts/）
 ├── schema/source.schema.json JSON Schema 2020-12
 ├── scripts/
 │   ├── build.py              从 data/sources.json 重新生成全部派生文件
@@ -152,7 +153,7 @@
 ## 许可
 
 - **数据与文档**（`data/`、`README*.md`、`AGENTS.md`、`llms.txt`、`CITATION.cff`、`schema/`）：[CC BY 4.0](LICENSE)。转载/改编请署名 **yukitakasama**、注明许可并附仓库链接。
-- **脚本**（`scripts/build.py`、`scripts/validate.py`）：[MIT](LICENSE-MIT)。
+- **脚本**（`scripts/build.py`、`scripts/validate.py`）：当前版本按 [YKPL 1.0](LICENSE-YKPL) 发布；旧版本按 [MIT](LICENSE-MIT) 发布。YKPL 的收费分发与 AI 训练限制见[协议正文](https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE)。
 
 ## 覆盖范围与已知限制
 
